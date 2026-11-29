@@ -1,622 +1,4490 @@
 [
   {
-    "id": "asus-rog-strix-scar-18-2026-rtx5090",
-    "example": true,
-    "name": "ASUS ROG Strix SCAR 18 (2026)",
-    "shortName": "SCAR 18 5090",
-    "brand": "ASUS",
+    "id": "acemagic-am08-pro",
+    "name": "ACEMAGIC AM08 Pro (32GB/1TB)",
+    "shortName": "AM08 Pro",
+    "brand": "ACEMAGIC",
+    "seller": "ACEMAGIC",
+    "formFactor": "mini-pc",
     "platform": "windows",
-    "buyUrl": "https://rog.asus.com/us/laptops/rog-strix/rog-strix-scar-18-2026/",
-    "price": 4499,
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": true,
+    "topPickLabel": "Sweet spot under $500",
+    "buyUrl": "https://acemagic.com/products/am08-pro-mini-pc",
+    "price": 299.0,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
     "currency": "USD",
-    "onSale": false,
-    "salePrice": "unknown",
-    "priceNote": "Example price — not a live listing",
+    "wasPrice": 499.0,
+    "onSale": true,
+    "salePrice": 299.0,
+    "priceStatus": "live",
+    "priceDate": "2026-11-28",
+    "priceDateLabel": "Nov 28, 2026",
+    "priceConfidence": "live",
+    "priceConfidenceNote": "Live price read on the official product page on Nov 28, 2026. Official Black Friday sale runs through Dec 8, 2026.",
+    "priceNote": "",
     "cpu": {
-      "model": "Intel Core Ultra 9 Processor 290HX Plus",
-      "cores": 24,
-      "threads": 24,
+      "model": "AMD Ryzen 7 8845HS",
+      "cores": 8,
+      "threads": 16,
       "performanceCores": 8,
-      "efficiencyCores": 16,
-      "baseClockGHz": 2.7,
-      "boostClockGHz": 5.5,
-      "notes": "36MB cache; 8 P-cores + 16 E-cores"
+      "efficiencyCores": 0,
+      "baseClockGHz": 3.8,
+      "boostClockGHz": 5.1,
+      "notes": "Zen 4, 24MB cache; official AMD base 3.8 GHz, boost 5.1 GHz, 45W default TDP (35–54W cTDP)."
     },
     "gpu": {
-      "model": "NVIDIA GeForce RTX 5090 Laptop GPU",
-      "type": "discrete",
-      "vramGB": 24,
-      "vramType": "GDDR7",
-      "gpuCores": "unknown",
+      "model": "AMD Radeon 780M",
+      "type": "integrated",
+      "vramGB": "unknown",
+      "vramType": "Shared system memory",
+      "gpuCores": 12,
       "unifiedMemoryGB": "unknown",
       "memoryBandwidthGBps": "unknown",
-      "tgpWatts": 175,
-      "gpuAiTops": 1824,
-      "notes": "ROG Boost 1647MHz at 175W max TGP (150W + 25W Dynamic Boost, +50MHz OC)"
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "12 RDNA 3 cores, up to 2700 MHz (AMD). No dedicated VRAM — uses system RAM. VRAM field is unknown as a fixed amount."
     },
     "ram": {
-      "amountGB": 64,
-      "type": "DDR5-6400 SO-DIMM",
+      "amountGB": 32,
+      "type": "DDR5-5600 dual-channel",
       "upgradeable": true,
-      "maxGB": 128,
-      "notes": "32GB × 2; two SO-DIMM slots, tool-less access"
+      "maxGB": 64,
+      "notes": "Official AM08 Pro 32GB config is DDR5-5600 dual-channel. Manufacturer materials also mention support up to 64GB."
     },
     "storage": {
-      "sizeGB": 4096,
-      "type": "PCIe 4.0 NVMe M.2 SSD (RAID 0)",
+      "sizeGB": 1024,
+      "type": "M.2 NVMe PCIe 4.0 x4 SSD",
       "upgradeable": true,
-      "notes": "2TB + 2TB; manufacturer lists up to 8TB (4TB + 4TB) PCIe 5.0 RAID 0"
+      "notes": "1TB official config; dual M.2 PCIe 4.0 slots are described in ACEMAGIC materials."
     },
     "npu": {
-      "model": "Intel AI Boost",
-      "tops": 13,
-      "notes": "CPU NPU only. GPU separately advertises 1824 AI TOPS."
+      "model": "AMD XDNA (Ryzen AI)",
+      "tops": 16,
+      "notes": "AMD lists the 8845HS NPU at up to 16 TOPS (overall platform up to 38 TOPS)."
     },
     "display": {
-      "sizeInches": 18,
-      "resolution": "3840 x 2400",
-      "refreshHz": 240,
-      "colorAccuracy": "100% DCI-P3, Pantone Validated",
-      "panel": "ROG Nebula HDR Mini LED, 500 nits SDR / 1600 nits HDR peak, 2000+ dimming zones, 3ms, G-SYNC, Dolby Vision",
-      "notes": ""
+      "sizeInches": "unknown",
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "Mini PC — no built-in display."
     },
     "battery": {
-      "sizeWh": 90,
+      "sizeWh": "unknown",
       "ratedLife": "unknown",
       "ratedLifeHours": "unknown",
-      "notes": "90WHrs, 4S1P 4-cell Li-ion; USB-C Power Delivery up to 100W"
+      "notes": "Mini PC — no built-in battery."
     },
-    "weightLbs": 8.22,
-    "weightKg": 3.73,
+    "weightLbs": 3.31,
+    "weightKg": 1.5,
     "ports": {
-      "thunderboltUsb4": "2x Thunderbolt 5 USB-C (DisplayPort 2.1, Power Delivery 3.1, G-SYNC)",
-      "hdmi": "1x HDMI 2.1 FRL",
+      "thunderboltUsb4": "1x USB4 Type-C (8K@60Hz)",
+      "hdmi": "2x HDMI 2.0 (4K@60Hz)",
       "sdCard": "none",
-      "other": "3x USB 3.2 Gen 2 Type-A, 1x 2.5G LAN, 1x DC-in, 1x audio combo jack",
-      "wifi": "Wi-Fi 7"
+      "other": "Front 2x USB 3.2 Gen2 Type-A (10Gbps); rear 2x USB 3.2 Gen1 Type-A (5Gbps); 2.5GbE RJ45; 3.5mm audio; DC-in",
+      "wifi": "Wi-Fi 6, Bluetooth 5.2"
     },
-    "cooling": "Manufacturer rates 320W sustained maximum total system power. Independent review thermal measurements: unknown.",
+    "cooling": "Manufacturer describes upgraded dual-fan cooling with added vents and a fan for SSD cooling.",
     "inBox": {
-      "charger": "450W AC adapter",
+      "charger": "DC 19V 6.3A adapter included",
       "cables": "unknown",
       "accessories": "unknown"
     },
     "preinstalled": {
-      "os": "Windows 11 (Home or Pro, varies by region and SKU)",
-      "apps": ["Armoury Crate", "Microsoft Copilot (Copilot key)"]
+      "os": "Windows 11 (a reviewer wanted Pro; edition not confirmed as Pro on the official page)",
+      "apps": []
     },
     "images": [],
-    "headline": "The desktop-class AI workhorse",
+    "headline": "The cheap Hermes sweet spot",
     "bestQualities": [
-      "24GB GDDR7 on a 175W RTX 5090 — ideal-tier VRAM for large local models",
-      "64GB DDR5-6400, upgradeable to 128GB without tools",
-      "4TB of fast SSD storage (RAID 0), expandable up to 8TB",
-      "18-inch 4K 240Hz Mini LED panel, 100% DCI-P3",
-      "Flagship 24-core Intel Core Ultra 9 290HX Plus"
+      "32GB DDR5 and 1TB SSD in a complete box at $299",
+      "8-core / 16-thread Ryzen 7 8845HS with Radeon 780M",
+      "16 TOPS NPU and USB4",
+      "In stock on the brand site Nov 28, with free US shipping in 3–5 business days",
+      "Official sale through Dec 8, 2026 (was $499)"
     ],
-    "perfectFor": "People who want to run 70B-class local models, multi-agent stacks, and heavy 4K AI video on Windows CUDA tools — and don't mind a big chassis and a 450W brick.",
+    "perfectFor": "A cheap box that can run Hermes plus Cursor today — 8B comfortable, 14B Q4 workable, per the Nov 28 shortlist.",
     "pros": [
-      "24GB dedicated VRAM meets the ideal AI tier",
-      "Huge, upgradeable RAM and storage headroom",
-      "Stunning 18-inch 4K Mini LED display for color-critical work",
-      "Maximum GPU power (175W TGP) for CUDA AI tools and rendering",
-      "Tool-less upgrades for RAM and SSDs"
+      "Complete 32GB/1TB system well under $500",
+      "Strong 8-core Hawk Point CPU for local 8B/14B Q4 work",
+      "Upgradeable RAM and storage",
+      "USB4 plus dual HDMI"
     ],
     "cons": [
-      "Very heavy at 8.22 lbs and bulky to travel with",
-      "450W charger; official battery life in hours is unpublished",
-      "CPU NPU is only 13 TOPS, well below the 40 TOPS recommended tier",
-      "No SD card reader",
-      "Example price sits at the top of this list"
+      "iGPU only — no dedicated NVIDIA VRAM",
+      "Not a laptop (needs a display and keyboard)",
+      "Windows edition (Home vs Pro) was questioned by a reviewer"
+    ],
+    "hermesFit": "8B comfortable; 14B Q4 workable",
+    "researchNotes": "In stock on the brand site Nov 28. Amazon listing for this config was unavailable that day. Windows 11 preinstalled.",
+    "rounds": [
+      "R4 cheap Hermes",
+      "R2 $500–700 new"
     ],
     "sources": [
-      "https://rog.asus.com/us/laptops/rog-strix/rog-strix-scar-18-2026/",
-      "https://press.asus.com/news/press-releases/rog-strix-scar-18-gaming-laptop-4k-240hz-mini-led/",
-      "https://www.asus.com/ca-en/news/asus-rog-strix-scar-18-canada-launch-2026/"
+      "https://acemagic.com/products/am08-pro-mini-pc",
+      "https://www.amd.com/en/products/processors/laptop/ryzen/8000-series/amd-ryzen-7-8845hs.html",
+      "https://acemagic.com/pages/sales"
     ]
   },
   {
-    "id": "lenovo-legion-5i-gen11-rtx5060",
-    "example": true,
-    "name": "Lenovo Legion 5i Gen 11 (15\")",
-    "shortName": "Legion 5i 5060",
-    "brand": "Lenovo",
+    "id": "gmktec-g10",
+    "name": "GMKtec G10 (16GB/512GB)",
+    "shortName": "GMKtec G10",
+    "brand": "GMKtec",
+    "seller": "Amazon",
+    "formFactor": "mini-pc",
     "platform": "windows",
-    "buyUrl": "https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-series/legion-5i-gen-11-15-inch-intel-laptop/83vk0003us",
-    "price": 1699,
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": true,
+    "topPickLabel": "16GB floor",
+    "buyUrl": "https://www.amazon.com/dp/B0FRFGG614",
+    "price": 288.79,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
     "currency": "USD",
-    "onSale": false,
-    "salePrice": "unknown",
-    "priceNote": "Example price — not a live listing",
+    "wasPrice": 399.99,
+    "onSale": true,
+    "salePrice": 288.79,
+    "priceStatus": "live",
+    "priceDate": "2026-11-28",
+    "priceDateLabel": "Nov 28, 2026",
+    "priceConfidence": "live",
+    "priceConfidenceNote": "Live in-stock price confirmed on the Amazon page on Nov 28, 2026. List/was price is from the catalog, not printed on the PDP fetch.",
+    "priceNote": "",
     "cpu": {
-      "model": "Intel Core Ultra 7 251HX",
-      "cores": 18,
-      "threads": 18,
-      "performanceCores": 6,
-      "efficiencyCores": 12,
-      "baseClockGHz": 2.9,
-      "boostClockGHz": 5.1,
-      "notes": "30MB Intel Smart Cache; P-cores 2.9–5.1 GHz, E-cores 2.5–4.5 GHz"
+      "model": "AMD Ryzen 5 3500U",
+      "cores": 4,
+      "threads": 8,
+      "performanceCores": 4,
+      "efficiencyCores": 0,
+      "baseClockGHz": "unknown",
+      "boostClockGHz": 3.7,
+      "notes": "Quad-core, eight-thread, up to 3.7 GHz, 12nm, 25W TDP (max 35W) per GMKtec."
     },
     "gpu": {
-      "model": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "model": "AMD Radeon Vega 8",
+      "type": "integrated",
+      "vramGB": "unknown",
+      "vramType": "Shared system memory",
+      "gpuCores": 8,
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "8 cores, up to 1200 MHz. No dedicated VRAM."
+    },
+    "ram": {
+      "amountGB": 16,
+      "type": "DDR4-2400 SO-DIMM",
+      "upgradeable": true,
+      "maxGB": 64,
+      "notes": "Official: 2× DDR4 SO-DIMM, up to 64GB. This listing is the 16GB/512GB config. One unofficial manual said a 32GB cap — official GMKtec page lists 64GB."
+    },
+    "storage": {
+      "sizeGB": 512,
+      "type": "M.2 2280 PCIe 3.0 x4 SSD",
+      "upgradeable": true,
+      "notes": "Dual M.2 2280 slots; 512GB in this config."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "Ryzen 5 3500U (2019 Picasso) has no NPU."
+    },
+    "display": {
+      "sizeInches": "unknown",
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "Mini PC — no built-in display."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "Mini PC — no built-in battery."
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "1x USB-C (DP 1.4 / USB 3.2 Gen1 / PD) plus a PD-only USB-C",
+      "hdmi": "1x HDMI 2.1 (4K60)",
+      "sdCard": "none",
+      "other": "2x USB-A 3.2 Gen1, 1x USB-A 2.0, 1x DisplayPort 1.4, 2.5GbE RJ45, 3.5mm audio",
+      "wifi": "Wi-Fi 5, Bluetooth 5.0 (official GMKtec page). A third-party manual listed Bluetooth 5.2."
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "19V/3.42A USB-C charger (supports PD and non-PD) per official page",
+      "cables": "HDMI cable",
+      "accessories": "VESA stand, user manual, warranty card"
+    },
+    "preinstalled": {
+      "os": "Windows 11 Pro",
+      "apps": []
+    },
+    "images": [],
+    "headline": "The 16GB floor for Hermes",
+    "bestQualities": [
+      "Lowest complete-system price on the Nov 28 cheap Hermes hunt ($288.79)",
+      "In stock, 16GB/512GB config confirmed on the page",
+      "Upgradeable RAM (up to 64GB) and a second M.2 slot",
+      "Windows 11 Pro"
+    ],
+    "perfectFor": "A floor 16GB box: 3B comfortable; 8B Q4 is tight with Cursor, per the shortlist.",
+    "pros": [
+      "Cheapest complete box in the cheap Hermes round",
+      "Upgradeable memory and storage",
+      "Windows 11 Pro preinstalled"
+    ],
+    "cons": [
+      "Only 4 cores and no NPU",
+      "16GB is tight for an 8B model plus Cursor",
+      "Vega 8 iGPU, no dedicated NVIDIA VRAM",
+      "Older Wi-Fi 5"
+    ],
+    "hermesFit": "3B comfortable; 8B Q4 tight with Cursor",
+    "researchNotes": "In stock Nov 28. Page confirmed In Stock and the 3500U 16GB/512GB config. 4.4 stars (575).",
+    "rounds": [
+      "R4 cheap Hermes"
+    ],
+    "sources": [
+      "https://www.amazon.com/dp/B0FRFGG614",
+      "https://www.gmktec.com/products/gmktec-g10-amd-ryzen-5-3500u-mini-pc"
+    ]
+  },
+  {
+    "id": "mele-quieter-4c",
+    "name": "MeLE Quieter 4C (16GB/512GB)",
+    "shortName": "MeLE Quieter 4C",
+    "brand": "MeLE",
+    "seller": "Amazon",
+    "formFactor": "mini-pc",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.amazon.com/dp/B0HFHW3TBQ",
+    "price": 335.99,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": 419.99,
+    "onSale": true,
+    "salePrice": 335.99,
+    "priceStatus": "live",
+    "priceDate": "2026-11-28",
+    "priceDateLabel": "Nov 28, 2026",
+    "priceConfidence": "live",
+    "priceConfidenceNote": "Live in-stock price confirmed on the Amazon page on Nov 28, 2026. List/was price is from the catalog.",
+    "priceNote": "",
+    "cpu": {
+      "model": "Intel Processor N100",
+      "cores": 4,
+      "threads": 4,
+      "performanceCores": 4,
+      "efficiencyCores": 0,
+      "baseClockGHz": "unknown",
+      "boostClockGHz": 3.4,
+      "notes": "Alder Lake-N, 4 cores / 4 threads, up to 3.40 GHz, 6W TDP class."
+    },
+    "gpu": {
+      "model": "Intel UHD Graphics",
+      "type": "integrated",
+      "vramGB": "unknown",
+      "vramType": "Shared system memory",
+      "gpuCores": 24,
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "24 EUs, up to 750 MHz. No dedicated VRAM."
+    },
+    "ram": {
+      "amountGB": 16,
+      "type": "LPDDR4X-4266 (typical N100 builds are soldered)",
+      "upgradeable": false,
+      "maxGB": 16,
+      "notes": "Shortlist lists 16GB. Official N100 Quieter 4C builds use soldered 8GB or 16GB LPDDR4X; RAM is not upgradeable on those builds. Exact module type for this Amazon SKU was not opened beyond the shortlist."
+    },
+    "storage": {
+      "sizeGB": 512,
+      "type": "unknown",
+      "upgradeable": true,
+      "notes": "Shortlist lists 512GB. Official units combine eMMC with an M.2 2280 slot (PCIe 3.0 x4). The exact 512GB mix (eMMC vs NVMe) for this SKU is unknown."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "Intel N100 has no NPU."
+    },
+    "display": {
+      "sizeInches": "unknown",
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "Mini PC — no built-in display."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "Mini PC — no built-in battery."
+    },
+    "weightLbs": 0.44,
+    "weightKg": 0.203,
+    "ports": {
+      "thunderboltUsb4": "1x full-function USB-C 3.2 Gen2 (10Gbps, DP, PD)",
+      "hdmi": "2x HDMI 2.0 (4K@60Hz)",
+      "sdCard": "microSD (SD3.0)",
+      "other": "1x USB-A 3.2 Gen1 (5Gbps), 1x USB-A 3.2 Gen2 (10Gbps), 1x USB-A 2.0, Gigabit Ethernet, 3.5mm audio, separate USB-C 12V power input",
+      "wifi": "Wi-Fi 5 (802.11ac), Bluetooth 5.1"
+    },
+    "cooling": "Fanless.",
+    "inBox": {
+      "charger": "12V power adapter (USB-C PD also supported on official units)",
+      "cables": "unknown",
+      "accessories": "VESA/monitor mount is listed on official materials; inclusion on this Amazon SKU is unknown."
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "Fanless and quiet, but a weaker CPU",
+    "bestQualities": [
+      "Fanless and very small (about 0.44 lb)",
+      "In stock Nov 28",
+      "microSD plus an M.2 slot for storage"
+    ],
+    "perfectFor": "A quiet 16GB box for 3B-class Hermes; 8B will be slow and tight, per the shortlist.",
+    "pros": [
+      "Silent fanless design",
+      "Tiny and light",
+      "Triple 4K display support"
+    ],
+    "cons": [
+      "Only 4 cores / 4 threads — slower local inference",
+      "16GB typically soldered",
+      "No NPU and no discrete GPU",
+      "Very few reviews"
+    ],
+    "hermesFit": "3B comfortable; 8B slow and tight",
+    "researchNotes": "In stock Nov 28. Weaker CPU than the Ryzen boxes, so local inference will be slower. 5.0 stars from only 5 reviews; full review text could not be read.",
+    "rounds": [
+      "R4 cheap Hermes"
+    ],
+    "sources": [
+      "https://www.amazon.com/dp/B0HFHW3TBQ",
+      "https://store.mele.cn/en-cn/pages/quieter-series"
+    ]
+  },
+  {
+    "id": "gmktec-m5s",
+    "name": "GMKtec M5S (16GB/512GB)",
+    "shortName": "GMKtec M5S",
+    "brand": "GMKtec",
+    "seller": "Amazon",
+    "formFactor": "mini-pc",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.amazon.com/dp/B0CD7Y4C5Y",
+    "price": 360.97,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": 379.98,
+    "onSale": true,
+    "salePrice": 360.97,
+    "priceStatus": "live",
+    "priceDate": "2026-11-28",
+    "priceDateLabel": "Nov 28, 2026",
+    "priceConfidence": "live",
+    "priceConfidenceNote": "Live in-stock price confirmed on the Amazon page on Nov 28, 2026. List/was price is from the catalog.",
+    "priceNote": "",
+    "cpu": {
+      "model": "AMD Ryzen 3 5400U",
+      "cores": 4,
+      "threads": 8,
+      "performanceCores": 4,
+      "efficiencyCores": 0,
+      "baseClockGHz": 2.6,
+      "boostClockGHz": 4.0,
+      "notes": "Cezanne, 2.6 GHz base, up to 4.0 GHz, 15W default TDP."
+    },
+    "gpu": {
+      "model": "AMD Radeon Graphics",
+      "type": "integrated",
+      "vramGB": "unknown",
+      "vramType": "Shared system memory",
+      "gpuCores": 6,
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "6 GPU cores, up to 1600 MHz. No dedicated VRAM."
+    },
+    "ram": {
+      "amountGB": 16,
+      "type": "DDR4-3200 SO-DIMM",
+      "upgradeable": true,
+      "maxGB": 64,
+      "notes": "Official: two SO-DIMM slots, up to 64GB (32GB×2). This listing is 16GB DDR4."
+    },
+    "storage": {
+      "sizeGB": 512,
+      "type": "M.2 2280 PCIe 3.0 x4 SSD",
+      "upgradeable": true,
+      "notes": "Two M.2 2280 slots; 512GB in this config. Extra NVMe slot noted in the shortlist."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "Ryzen 3 5400U has no NPU."
+    },
+    "display": {
+      "sizeInches": "unknown",
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "Mini PC — no built-in display."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "Mini PC — no built-in battery."
+    },
+    "weightLbs": 1.16,
+    "weightKg": 0.528,
+    "ports": {
+      "thunderboltUsb4": "1x USB-C 3.2 Gen2 (10Gbps, 100W PD, DP 4K)",
+      "hdmi": "1x HDMI 2.0 (4K@60Hz)",
+      "sdCard": "none",
+      "other": "2x USB-A 3.2 Gen2 (10Gbps) front, 2x USB-A 2.0 rear, 1x DisplayPort 1.4 (up to 8K@60Hz), dual 2.5GbE, 3.5mm audio",
+      "wifi": "Wi-Fi 6E, Bluetooth 5.2"
+    },
+    "cooling": "Official: copper heat pipe and dual-fan cooling.",
+    "inBox": {
+      "charger": "19V / 3.42A adapter (~65W)",
+      "cables": "HDMI cable",
+      "accessories": "VESA mount, user manual, warranty card"
+    },
+    "preinstalled": {
+      "os": "Windows 11 Pro",
+      "apps": []
+    },
+    "images": [],
+    "headline": "Upgradeable 16GB Ryzen 3 box",
+    "bestQualities": [
+      "Upgradeable RAM to 64GB and a second NVMe slot",
+      "Wi-Fi 6E and dual 2.5GbE",
+      "Windows 11 Pro",
+      "In stock Nov 28"
+    ],
+    "perfectFor": "A slightly more expandable 16GB floor machine; 3B comfortable, 8B Q4 tight with Cursor.",
+    "pros": [
+      "Upgradeable RAM and dual SSD slots",
+      "Dual 2.5G LAN and Wi-Fi 6E"
+    ],
+    "cons": [
+      "Only 4 cores and no NPU",
+      "16GB starting point is tight for 8B + Cursor",
+      "Mixed reliability comments in reviews"
+    ],
+    "hermesFit": "3B comfortable; 8B Q4 tight with Cursor",
+    "researchNotes": "In stock Nov 28. 4.3 stars (608). Reliability mentions were mixed: 108 positive / 91 negative, including early failures.",
+    "rounds": [
+      "R4 cheap Hermes"
+    ],
+    "sources": [
+      "https://www.amazon.com/dp/B0CD7Y4C5Y",
+      "https://www.gmktec.com/products/gmktec-m5s-amd-ryzen-3-5400u-mini-pc"
+    ]
+  },
+  {
+    "id": "gmktec-m6-ultra",
+    "name": "GMKtec M6 Ultra (32GB/1TB)",
+    "shortName": "M6 Ultra",
+    "brand": "GMKtec",
+    "seller": "Amazon",
+    "formFactor": "mini-pc",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": true,
+    "topPickLabel": "Mid-budget 32GB Windows box",
+    "buyUrl": "https://www.amazon.com/dp/B0FLJQW1RD",
+    "price": 679.99,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": 799.99,
+    "onSale": true,
+    "salePrice": 679.99,
+    "priceStatus": "earlier",
+    "priceDate": "2026-11-26",
+    "priceDateLabel": "Nov 26, 2026",
+    "priceConfidence": "live",
+    "priceConfidenceNote": "Price as of November 26, 2026, when the listing was in stock. Recorded as an earlier figure in the combined shortlist (not re-checked as a live fetch on Nov 28).",
+    "priceNote": "",
+    "cpu": {
+      "model": "AMD Ryzen 5 7640HS",
+      "cores": 6,
+      "threads": 12,
+      "performanceCores": 6,
+      "efficiencyCores": 0,
+      "baseClockGHz": 4.3,
+      "boostClockGHz": 5.0,
+      "notes": "Phoenix, 4.3 GHz base, up to 5.0 GHz, 35–50/54W cTDP."
+    },
+    "gpu": {
+      "model": "AMD Radeon 760M",
+      "type": "integrated",
+      "vramGB": "unknown",
+      "vramType": "Shared system memory",
+      "gpuCores": 8,
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "8 RDNA 3 cores, 2600 MHz. No dedicated VRAM."
+    },
+    "ram": {
+      "amountGB": 32,
+      "type": "DDR5-4800 SO-DIMM",
+      "upgradeable": true,
+      "maxGB": 128,
+      "notes": "Official: two SO-DIMM slots, DDR5-4800, max 128GB. This listing is 32GB."
+    },
+    "storage": {
+      "sizeGB": 1024,
+      "type": "M.2 2280 NVMe (PCIe 3.0 typically ships; slots support PCIe 4.0)",
+      "upgradeable": true,
+      "notes": "Dual M.2 slots; 1TB in this config."
+    },
+    "npu": {
+      "model": "AMD Ryzen AI",
+      "tops": 10,
+      "notes": "AMD lists the 7640HS AI engine at up to 10 TOPS."
+    },
+    "display": {
+      "sizeInches": "unknown",
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "Mini PC — no built-in display."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "Mini PC — no built-in battery."
+    },
+    "weightLbs": 1.16,
+    "weightKg": 0.528,
+    "ports": {
+      "thunderboltUsb4": "1x USB4 (40Gbps, DP/PD, eGPU-ready per manufacturer)",
+      "hdmi": "1x HDMI 2.0 (4K@60Hz)",
+      "sdCard": "none",
+      "other": "Front 2x USB 3.2 Gen2; rear 1x USB 3.2 Gen2 + 1x USB 2.0; DisplayPort (up to 8K listed); dual 2.5GbE; 3.5mm audio",
+      "wifi": "Wi-Fi 6E, Bluetooth 5.2"
+    },
+    "cooling": "Dual-fan design with separate zones for CPU and SSD/memory (manufacturer).",
+    "inBox": {
+      "charger": "19V / 6.32A 120W adapter",
+      "cables": "HDMI cable",
+      "accessories": "VESA mount, manual, warranty card"
+    },
+    "preinstalled": {
+      "os": "Windows 11 Pro (reviewers described a clean Windows 11 Pro install)",
+      "apps": []
+    },
+    "images": [],
+    "headline": "The first-list mid-budget 32GB box",
+    "bestQualities": [
+      "32GB DDR5 / 1TB complete system at $679.99",
+      "Expandable to 128GB RAM",
+      "USB4 and dual 2.5GbE",
+      "Windows 11 Pro"
+    ],
+    "perfectFor": "The best complete 32GB Windows box from the original mid-budget range: 8B comfortable, 14B Q4 workable.",
+    "pros": [
+      "Complete 32GB/1TB system with a clear upgrade path",
+      "USB4 and strong I/O",
+      "Clean Windows 11 Pro reports"
+    ],
+    "cons": [
+      "iGPU only (760M), no NVIDIA VRAM",
+      "Reliability was the most common review complaint",
+      "Price is an earlier Nov 26 figure"
+    ],
+    "hermesFit": "8B comfortable; 14B Q4 workable",
+    "researchNotes": "In stock on Nov 26. Round 1 budget pick and a Round 2 in-budget complete system. 4.3 stars (585). Reliability was the most common complaint.",
+    "rounds": [
+      "R1 best value",
+      "R2 $500–700 new"
+    ],
+    "sources": [
+      "https://www.amazon.com/dp/B0FLJQW1RD",
+      "https://www.gmktec.uk/products/gmktec-nucbox-m6-ultra-amd-ryzen-5-7640hs-mini-pc",
+      "https://www.amd.com/en/products/processors/laptop/ryzen/7000-series/amd-ryzen-5-7640hs.html"
+    ]
+  },
+  {
+    "id": "minisforum-um870-slim-32-1tb",
+    "name": "Minisforum UM870 Slim (32GB/1TB)",
+    "shortName": "UM870 Slim 32/1TB",
+    "brand": "Minisforum",
+    "seller": "Micro Center",
+    "formFactor": "mini-pc",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.microcenter.com/product/689898/minisforum-um870-slim-mini-pc",
+    "price": 699.99,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": 999.99,
+    "onSale": true,
+    "salePrice": 699.99,
+    "priceStatus": "earlier",
+    "priceDate": "2026-11-26",
+    "priceDateLabel": "Nov 26, 2026",
+    "priceConfidence": "live",
+    "priceConfidenceNote": "Price as of Nov 26, 2026. Pickup only that day; shipping was not available. Local stock was not checked against Casey's ZIP. Recorded as an earlier figure in the combined shortlist.",
+    "priceNote": "",
+    "cpu": {
+      "model": "AMD Ryzen 7 8745H",
+      "cores": 8,
+      "threads": 16,
+      "performanceCores": 8,
+      "efficiencyCores": 0,
+      "baseClockGHz": "unknown",
+      "boostClockGHz": "unknown",
+      "notes": "8-core Hawk Point-class chip with Radeon 780M. Official clock speeds were not copied from the product page into the shortlist."
+    },
+    "gpu": {
+      "model": "AMD Radeon 780M",
+      "type": "integrated",
+      "vramGB": "unknown",
+      "vramType": "Shared system memory",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "No dedicated VRAM."
+    },
+    "ram": {
+      "amountGB": 32,
+      "type": "DDR5-5600",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "Shortlist: 32GB DDR5-5600. Maximum capacity not recorded here."
+    },
+    "storage": {
+      "sizeGB": 1024,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "1TB as listed on the Micro Center config."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "Reviews and spec databases report the 8745H has no NPU (unlike 8845HS)."
+    },
+    "display": {
+      "sizeInches": "unknown",
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "Mini PC — no built-in display."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "Mini PC — no built-in battery."
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "Stronger 8-core 780M chip — if you can pick it up",
+    "bestQualities": [
+      "32GB DDR5-5600 / 1TB",
+      "8-core Ryzen 7 8745H + 780M, stronger than the M6 Ultra's 6-core 7640HS per the shortlist",
+      "Round 2 in-budget complete system"
+    ],
+    "perfectFor": "8B comfortable; 14B Q4 workable — if Micro Center pickup is an option.",
+    "pros": [
+      "8-core 780M vs the M6 Ultra's 6-core 760M",
+      "32GB/1TB complete system"
+    ],
+    "cons": [
+      "Pickup only when checked; shipping unavailable",
+      "No NPU on 8745H",
+      "iGPU only",
+      "Several I/O details left unknown because the page was not fully copied into the shortlist"
+    ],
+    "hermesFit": "8B comfortable; 14B Q4 workable",
+    "researchNotes": "Pickup only on Nov 26. Shipping was not available. Local stock was not checked against Casey's ZIP. No reviews on the PDP.",
+    "rounds": [
+      "R2 $500–700 new"
+    ],
+    "sources": [
+      "https://www.microcenter.com/product/689898/minisforum-um870-slim-mini-pc"
+    ]
+  },
+  {
+    "id": "bosgame-m4",
+    "name": "BOSGAME M4 (32GB/1TB)",
+    "shortName": "BOSGAME M4",
+    "brand": "BOSGAME",
+    "seller": "Bosgame",
+    "formFactor": "mini-pc",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": true,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.bosgame.com/products/bosgame-m4",
+    "price": 659.99,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": 759.99,
+    "onSale": true,
+    "salePrice": 659.99,
+    "priceStatus": "earlier",
+    "priceDate": "2026-11-26",
+    "priceDateLabel": "Nov 26, 2026",
+    "priceConfidence": "live",
+    "priceConfidenceNote": "Sold out on the official store when checked on Nov 26, 2026. Price recorded that day.",
+    "priceNote": "",
+    "cpu": {
+      "model": "AMD Ryzen 7 8745HS",
+      "cores": 8,
+      "threads": 16,
+      "performanceCores": 8,
+      "efficiencyCores": 0,
+      "baseClockGHz": "unknown",
+      "boostClockGHz": "unknown",
+      "notes": "8-core / 16-thread with Radeon 780M. Official clocks not recorded in the shortlist."
+    },
+    "gpu": {
+      "model": "AMD Radeon 780M",
+      "type": "integrated",
+      "vramGB": "unknown",
+      "vramType": "Shared system memory",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "No dedicated VRAM."
+    },
+    "ram": {
+      "amountGB": 32,
+      "type": "DDR5",
+      "upgradeable": true,
+      "maxGB": 64,
+      "notes": "Shortlist: 32GB DDR5, max 64GB."
+    },
+    "storage": {
+      "sizeGB": 1024,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "1TB as listed. A second M.2 slot is mentioned in reviews; not independently re-verified here."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "The 8745HS is widely described as having no NPU."
+    },
+    "display": {
+      "sizeInches": "unknown",
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "Mini PC — no built-in display."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "Mini PC — no built-in battery."
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "The right machine — sold out",
+    "bestQualities": [
+      "32GB DDR5, max 64GB, and 1TB",
+      "8-core 8745HS + 780M",
+      "Was in the $500–700 new band at $659.99"
+    ],
+    "perfectFor": "8B comfortable; 14B Q4 workable — but it was sold out on Nov 26.",
+    "pros": [
+      "Complete 32GB/1TB 8-core box in budget when it was listed"
+    ],
+    "cons": [
+      "Sold out on Nov 26",
+      "No NPU",
+      "iGPU only",
+      "Very few reviews"
+    ],
+    "hermesFit": "8B comfortable; 14B Q4 workable",
+    "researchNotes": "Sold out on the official store when checked Nov 26. Only 3 reviews, all 5-star.",
+    "rounds": [
+      "R2 $500–700 new"
+    ],
+    "sources": [
+      "https://www.bosgame.com/products/bosgame-m4"
+    ]
+  },
+  {
+    "id": "minisforum-um870-slim-barebone",
+    "name": "Minisforum UM870 Slim barebone",
+    "shortName": "UM870 Slim barebone",
+    "brand": "Minisforum",
+    "seller": "Newegg",
+    "formFactor": "mini-pc",
+    "platform": "windows",
+    "condition": "barebone",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": true,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.newegg.com/p/2SW-002G-000P3",
+    "price": 319.0,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": 569.0,
+    "onSale": true,
+    "salePrice": 319.0,
+    "priceStatus": "earlier",
+    "priceDate": "2026-11-26",
+    "priceDateLabel": "Nov 26, 2026",
+    "priceConfidence": "live",
+    "priceConfidenceNote": "Price as of Nov 26, 2026 for the barebone kit (no RAM or SSD installed).",
+    "priceNote": "",
+    "cpu": {
+      "model": "AMD Ryzen 7 8745H",
+      "cores": 8,
+      "threads": 16,
+      "performanceCores": 8,
+      "efficiencyCores": 0,
+      "baseClockGHz": "unknown",
+      "boostClockGHz": "unknown",
+      "notes": "Same 8-core 8745H + 780M as the complete UM870 Slim. Clocks not recorded here."
+    },
+    "gpu": {
+      "model": "AMD Radeon 780M",
+      "type": "integrated",
+      "vramGB": "unknown",
+      "vramType": "Shared system memory",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "No dedicated VRAM."
+    },
+    "ram": {
+      "amountGB": 0,
+      "type": "unknown",
+      "upgradeable": true,
+      "maxGB": "unknown",
+      "notes": "None installed. A 32GB DDR5 SODIMM kit alone was $514.99 at B&H when checked, so a finished 32GB build could not stay near $700."
+    },
+    "storage": {
+      "sizeGB": 0,
+      "type": "unknown",
+      "upgradeable": true,
+      "notes": "None installed."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "8745H is described as having no NPU."
+    },
+    "display": {
+      "sizeInches": "unknown",
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "Mini PC — no built-in display."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "Mini PC — no built-in battery."
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "No OS included (barebone)",
+      "apps": []
+    },
+    "images": [],
+    "headline": "Barebone — cannot finish near $700 with 32GB",
+    "bestQualities": [
+      "Low kit price",
+      "Same 8-core 8745H + 780M as the complete SKU"
+    ],
+    "perfectFor": "Only after you add RAM and an SSD. Hermes fit then depends on the RAM you install.",
+    "pros": [
+      "Inexpensive chassis and CPU if you already have DDR5 SODIMMs and an SSD"
+    ],
+    "cons": [
+      "No RAM or SSD included",
+      "Finishing the build with 32GB RAM blew past the $700 target when checked",
+      "No NPU"
+    ],
+    "hermesFit": "Depends on RAM added; 32GB SODIMM kits were ~$515",
+    "researchNotes": "Barebone. Cannot be finished near $700 with 32GB right now. A 32GB DDR5 SODIMM kit alone was $514.99 at B&H.",
+    "rounds": [
+      "R2 $500–700 new"
+    ],
+    "sources": [
+      "https://www.newegg.com/p/2SW-002G-000P3"
+    ]
+  },
+  {
+    "id": "minisforum-895d7-barebone",
+    "name": "MINISFORUM 895D7 barebone",
+    "shortName": "895D7 barebone",
+    "brand": "Minisforum",
+    "seller": "B&H",
+    "formFactor": "mini-pc",
+    "platform": "windows",
+    "condition": "barebone",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": true,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.bhphotovideo.com/c/product/2001188-REG/minisforum_895d7_0_0_895d7_mini_pc_amd.html",
+    "price": 619.0,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "earlier",
+    "priceDate": "2026-11-26",
+    "priceDateLabel": "Nov 26, 2026",
+    "priceConfidence": "live",
+    "priceConfidenceNote": "In stock on Nov 26, 2026, as a barebone. Price recorded that day.",
+    "priceNote": "",
+    "cpu": {
+      "model": "AMD Ryzen 9 8945HX",
+      "cores": 16,
+      "threads": 32,
+      "performanceCores": "unknown",
+      "efficiencyCores": "unknown",
+      "baseClockGHz": "unknown",
+      "boostClockGHz": "unknown",
+      "notes": "16-core / 32-thread HX chip. Official clocks not recorded in the shortlist."
+    },
+    "gpu": {
+      "model": "AMD Radeon 610M",
+      "type": "integrated",
+      "vramGB": "unknown",
+      "vramType": "Shared system memory",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "Weak iGPU for offload, per the shortlist. A native PCIe x16 slot is available for a discrete GPU (not included)."
+    },
+    "ram": {
+      "amountGB": 0,
+      "type": "DDR5 SO-DIMM (none installed)",
+      "upgradeable": true,
+      "maxGB": 96,
+      "notes": "None installed. Official support up to 96GB across two DDR5 SO-DIMM slots."
+    },
+    "storage": {
+      "sizeGB": 0,
+      "type": "unknown",
+      "upgradeable": true,
+      "notes": "None installed."
+    },
+    "npu": {
+      "model": "unknown",
+      "tops": "unknown",
+      "notes": "NPU TOPS for the 8945HX were not confirmed here."
+    },
+    "display": {
+      "sizeInches": "unknown",
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "Mini PC — no built-in display."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "Mini PC — no built-in battery."
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "Includes a PCIe x16 slot for a discrete GPU (card not included).",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "Specs said no OS; one overview line contradicted that. Treated as unknown / barebone.",
+      "apps": []
+    },
+    "images": [],
+    "headline": "16-core barebone with a PCIe x16 slot",
+    "bestQualities": [
+      "16-core Ryzen 9 8945HX",
+      "PCIe x16 slot for a discrete GPU",
+      "Up to 96GB DDR5"
+    ],
+    "perfectFor": "A DIY build only — RAM alone pushed the project past $700 when checked.",
+    "pros": [
+      "16-core HX CPU and a real PCIe x16 slot"
+    ],
+    "cons": [
+      "Barebone — no RAM, SSD, or GPU card",
+      "Finished cost was over $700 once RAM was added",
+      "610M iGPU is weak until you add a card"
+    ],
+    "hermesFit": "Depends on RAM added; weak iGPU for offload until a dGPU is installed",
+    "researchNotes": "In stock on Nov 26, barebone. RAM alone pushes the build past $700. Specs said no OS; one overview line contradicted that.",
+    "rounds": [
+      "R2 $500–700 new"
+    ],
+    "sources": [
+      "https://www.bhphotovideo.com/c/product/2001188-REG/minisforum_895d7_0_0_895d7_mini_pc_amd.html",
+      "https://store.minisforum.com/products/minisforum-895d7-mini-pc"
+    ]
+  },
+  {
+    "id": "lenovo-ideapad-slim-3-15-6684928",
+    "name": "Lenovo IdeaPad Slim 3 15.3\" (8840HS, 16GB/512GB)",
+    "shortName": "IdeaPad Slim 3 15.3",
+    "brand": "Lenovo",
+    "seller": "Best Buy",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.bestbuy.com/site/6684928.p",
+    "price": 599.99,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": 949.99,
+    "onSale": true,
+    "salePrice": 599.99,
+    "priceStatus": "catalog",
+    "priceDate": "2026-11-27",
+    "priceDateLabel": "Nov 27, 2026",
+    "priceConfidence": "catalog",
+    "priceConfidenceNote": "Catalog price from the Best Buy search/index on Nov 27, 2026. Confirm the price at checkout — the product page fetch hid the price (common at Best Buy).",
+    "priceNote": "",
+    "cpu": {
+      "model": "AMD Ryzen 7 8840HS",
+      "cores": 8,
+      "threads": 16,
+      "performanceCores": 8,
+      "efficiencyCores": 0,
+      "baseClockGHz": "unknown",
+      "boostClockGHz": 5.1,
+      "notes": "Hawk Point, 8-core / 16-thread, boost up to 5.1 GHz (AMD). Official base clock not recorded in the shortlist."
+    },
+    "gpu": {
+      "model": "AMD Radeon 780M",
+      "type": "integrated",
+      "vramGB": "unknown",
+      "vramType": "Shared system memory",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "No dedicated VRAM."
+    },
+    "ram": {
+      "amountGB": 16,
+      "type": "DDR5",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "Shortlist: 16GB DDR5. Upgrade limit not recorded."
+    },
+    "storage": {
+      "sizeGB": 512,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "512GB as listed."
+    },
+    "npu": {
+      "model": "AMD XDNA (Ryzen AI)",
+      "tops": 16,
+      "notes": "AMD lists the 8840HS NPU at up to 16 TOPS (overall platform up to 38 TOPS)."
+    },
+    "display": {
+      "sizeInches": 15.3,
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "15.3-inch panel; resolution and refresh were not recorded in the shortlist."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": ""
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "Cheapest complete 16GB laptop from the Black Friday round",
+    "bestQualities": [
+      "$599.99 catalog, was $949.99",
+      "8-core 8840HS + 780M and a 16 TOPS NPU",
+      "Complete 16GB / 512GB laptop"
+    ],
+    "perfectFor": "A portable 16GB laptop for 3B comfortable / 8B Q4 tight-with-Cursor Hermes work.",
+    "pros": [
+      "Lowest-priced complete laptop in the Nov 27 Black Friday laptop round",
+      "16 TOPS NPU"
+    ],
+    "cons": [
+      "Only 16GB RAM",
+      "iGPU only — no NVIDIA VRAM",
+      "Catalog price needs checkout confirmation",
+      "Display, battery, and weight left unknown"
+    ],
+    "hermesFit": "3B comfortable; 8B Q4 tight with Cursor",
+    "researchNotes": "Catalog price Nov 27. Confirm at checkout. iGPU only.",
+    "rounds": [
+      "R3 Black Friday laptops"
+    ],
+    "sources": [
+      "https://www.bestbuy.com/site/6684928.p",
+      "https://www.amd.com/en/products/processors/laptop/ryzen/8000-series/amd-ryzen-7-8840hs.html"
+    ]
+  },
+  {
+    "id": "acer-aspire-16-ai",
+    "name": "Acer Aspire 16 AI (Core Ultra 5 226V, 16GB/512GB)",
+    "shortName": "Aspire 16 AI",
+    "brand": "Acer",
+    "seller": "Amazon",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.amazon.com/dp/B0GZ8KCPJL",
+    "price": 599.99,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "live",
+    "priceDate": "2026-11-27",
+    "priceDateLabel": "Nov 27, 2026",
+    "priceConfidence": "live",
+    "priceConfidenceNote": "Live price confirmed on the Amazon product page on Nov 27, 2026.",
+    "priceNote": "",
+    "cpu": {
+      "model": "Intel Core Ultra 5 226V",
+      "cores": "unknown",
+      "threads": "unknown",
+      "performanceCores": "unknown",
+      "efficiencyCores": "unknown",
+      "baseClockGHz": "unknown",
+      "boostClockGHz": "unknown",
+      "notes": "Lunar Lake Core Ultra 5. Official core/thread counts were not copied into the shortlist."
+    },
+    "gpu": {
+      "model": "Intel Arc Graphics (Lunar Lake iGPU)",
+      "type": "integrated",
+      "vramGB": "unknown",
+      "vramType": "Shared system memory",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "Exact iGPU name and core count not recorded in the shortlist. No dedicated VRAM."
+    },
+    "ram": {
+      "amountGB": 16,
+      "type": "LPDDR5X soldered",
+      "upgradeable": false,
+      "maxGB": 16,
+      "notes": "Shortlist: 16GB LPDDR5X soldered, max 16GB."
+    },
+    "storage": {
+      "sizeGB": 512,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "512GB as listed."
+    },
+    "npu": {
+      "model": "Intel AI Boost (Lunar Lake NPU)",
+      "tops": 40,
+      "notes": "Shortlist and Intel Lunar Lake materials list a 40 TOPS NPU on the 226V."
+    },
+    "display": {
+      "sizeInches": 16,
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "16-inch class; resolution and refresh not recorded in the shortlist."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": ""
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "The 40 TOPS NPU laptop at $599.99",
+    "bestQualities": [
+      "Live $599.99 on Nov 27",
+      "40 TOPS NPU (Core Ultra 5 226V)",
+      "16-inch class chassis"
+    ],
+    "perfectFor": "Copilot+ NPU work and 3B Hermes; 8B Q4 is tight with Cursor and RAM is soldered at 16GB.",
+    "pros": [
+      "Strong 40 TOPS NPU at a $599.99 live price"
+    ],
+    "cons": [
+      "RAM is soldered at 16GB",
+      "iGPU only",
+      "Display, battery, and many I/O details left unknown"
+    ],
+    "hermesFit": "3B comfortable; 8B Q4 tight with Cursor",
+    "researchNotes": "Live price Nov 27. 16GB LPDDR5X is soldered (max 16GB).",
+    "rounds": [
+      "R3 Black Friday laptops"
+    ],
+    "sources": [
+      "https://www.amazon.com/dp/B0GZ8KCPJL"
+    ]
+  },
+  {
+    "id": "gigabyte-gaming-a16-bestbuy",
+    "name": "GIGABYTE GAMING A16 (Ryzen 7 170, RTX 5050, 16GB/512GB)",
+    "shortName": "GIGABYTE A16 RTX 5050",
+    "brand": "GIGABYTE",
+    "seller": "Best Buy",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.bestbuy.com/product/gigabyte-gaming-a16-gaming-laptop-165hz-1920x1200-wuxga-rtx-5050-amd-ryzen-7-170-512gb-ssd-16gb-ddr5-ram-black-steel/J3GWPQCG5K/sku/6675473",
+    "price": 799.99,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": 1100.0,
+    "onSale": true,
+    "salePrice": 799.99,
+    "priceStatus": "catalog",
+    "priceDate": "2026-11-28",
+    "priceDateLabel": "Nov 27–28, 2026",
+    "priceConfidence": "catalog",
+    "priceConfidenceNote": "Same Best Buy SKU 6675473 appears in the Nov 27 PDF (catalog $799.99, was $1,100; VRAM not printed on the then-open PDP) and the Nov 28 shopper list (new $799.99, stretch pick, official 8GB VRAM). Merged as one listing. Use this Nov 28 URL. Confirm the price at checkout — catalog price, PDP fetch hid the price on Nov 27.",
+    "priceNote": "",
+    "cpu": {
+      "model": "AMD Ryzen 7 170",
+      "cores": 8,
+      "threads": 16,
+      "performanceCores": 8,
+      "efficiencyCores": 0,
+      "baseClockGHz": "unknown",
+      "boostClockGHz": "unknown",
+      "notes": "Official 8-core / 16-thread. No NPU is listed for this CPU."
+    },
+    "gpu": {
+      "model": "NVIDIA GeForce RTX 5050 Laptop",
       "type": "discrete",
       "vramGB": 8,
       "vramType": "GDDR7",
       "gpuCores": "unknown",
       "unifiedMemoryGB": "unknown",
       "memoryBandwidthGBps": "unknown",
-      "tgpWatts": 115,
-      "gpuAiTops": 572,
-      "notes": "115W TGP including 15W Dynamic Boost; 2497 MHz boost clock"
-    },
-    "ram": {
-      "amountGB": 32,
-      "type": "DDR5-5600 SO-DIMM",
-      "upgradeable": true,
-      "maxGB": 32,
-      "notes": "2× 16GB; two SODIMM slots but manufacturer max offering is 32GB"
-    },
-    "storage": {
-      "sizeGB": 1024,
-      "type": "PCIe 4.0 NVMe M.2 2242 SSD",
-      "upgradeable": true,
-      "notes": "Second M.2 2280 PCIe 4.0 slot available for user expansion"
-    },
-    "npu": {
-      "model": "Intel AI Boost",
-      "tops": 13,
-      "notes": "CPU NPU only. GPU separately advertises 572 AI TOPS. Lenovo AI Engine+ (LA1) is also onboard."
-    },
-    "display": {
-      "sizeInches": 15.3,
-      "resolution": "2560 x 1600",
-      "refreshHz": 165,
-      "colorAccuracy": "100% DCI-P3, Pantone and X-Rite validated, TÜV Rheinland certified",
-      "panel": "PureSight OLED, 500 nits typical, up to VESA True Black 1000, 1ms, G-SYNC, 16:10",
-      "notes": ""
-    },
-    "battery": {
-      "sizeWh": 80,
-      "ratedLife": "unknown",
-      "ratedLifeHours": "unknown",
-      "notes": "80WHr rechargeable Li-ion"
-    },
-    "weightLbs": 4.25,
-    "weightKg": 1.93,
-    "ports": {
-      "thunderboltUsb4": "1x Thunderbolt 4 USB-C (40Gbps, PD 65–100W, DisplayPort 2.1) plus 1x USB-C 10Gbps (PD 65–100W, DisplayPort 2.1)",
-      "hdmi": "1x HDMI 2.1",
-      "sdCard": "none",
-      "other": "3x USB-A 3.2 5Gbps (one always-on), 1x RJ-45, 1x audio combo jack, 1x DC-in",
-      "wifi": "Wi-Fi 7 (802.11be) 2x2 160MHz, Bluetooth 5.4"
-    },
-    "cooling": "Legion Coldfront: Hyper — manufacturer describes Falcon Fans, 3D copper heat pipes, and a hyperchamber. Independent review thermal measurements: unknown.",
-    "inBox": {
-      "charger": "245W slim adapter (rectangle / slim-tip connector)",
-      "cables": "unknown",
-      "accessories": "unknown"
-    },
-    "preinstalled": {
-      "os": "Windows 11 Home (Pro available on some SKUs)",
-      "apps": [
-        "Legion Space",
-        "Lenovo AI Now",
-        "X-Rite Color Assistant",
-        "Microsoft 365 trial",
-        "Xbox Game Pass 2-month trial",
-        "McAfee LiveSafe 30-day trial",
-        "Dropbox"
-      ]
-    },
-    "images": [],
-    "headline": "The balanced mid-range creator",
-    "bestQualities": [
-      "15.3-inch 165Hz OLED with 100% DCI-P3, Pantone validated",
-      "32GB DDR5 and a second M.2 slot for more storage",
-      "Relatively light for a discrete-GPU laptop, starting at 4.25 lbs",
-      "Wi-Fi 7 and Thunderbolt 4 plus USB-C charging",
-      "RTX 5060 8GB GDDR7 — hits the minimum AI VRAM tier"
-    ],
-    "perfectFor": "Everyday AI tools, 7B–13B local models, and 1080p or light 4K AI-assisted editing without flagship spending.",
-    "pros": [
-      "Excellent OLED display for color work",
-      "32GB RAM in a mid-range chassis",
-      "Upgradeable storage via a second M.2 slot",
-      "Lighter and more portable than desktop-replacement flagships",
-      "Strong official cooling design (Coldfront: Hyper)"
-    ],
-    "cons": [
-      "8GB VRAM is only the minimum AI tier — tight for larger local models",
-      "RAM is officially capped at 32GB, so no recommended-tier upgrade path",
-      "NPU is 13 TOPS, below the 40 TOPS recommended tier",
-      "No SD card reader",
-      "Rated battery life in hours is unpublished"
-    ],
-    "sources": [
-      "https://psrefstuff.lenovo.com/syspool/Sys/PDF/datasheet/Legion_5_15IAX11_Datasheet_EN.pdf",
-      "https://psref.lenovo.com/syspool/Sys/PDF/Legion/Legion_5_15IAX11/Legion_5_15IAX11_Spec.pdf",
-      "https://www.bhphotovideo.com/c/product/1976537-REG/lenovo_83vk0004us_15_3_wqxga_legion_5.html",
-      "https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-series/legion-5i-gen-11-15-inch-intel-laptop/83vk0003us"
-    ]
-  },
-  {
-    "id": "asus-tuf-gaming-f16-2024-rtx4050",
-    "example": true,
-    "name": "ASUS TUF Gaming F16 (2024)",
-    "shortName": "TUF F16 4050",
-    "brand": "ASUS",
-    "platform": "windows",
-    "buyUrl": "https://www.asus.com/us/laptops/for-gaming/tuf-gaming/asus-tuf-gaming-f16-2024/",
-    "price": 1099,
-    "currency": "USD",
-    "onSale": false,
-    "salePrice": "unknown",
-    "priceNote": "Example price — not a live listing",
-    "cpu": {
-      "model": "Intel Core 5 Processor 210H",
-      "cores": 8,
-      "threads": 12,
-      "performanceCores": "unknown",
-      "efficiencyCores": "unknown",
-      "baseClockGHz": 2.2,
-      "boostClockGHz": 4.8,
-      "notes": "12MB cache; FX607VU configuration"
-    },
-    "gpu": {
-      "model": "NVIDIA GeForce RTX 4050 Laptop GPU",
-      "type": "discrete",
-      "vramGB": 6,
-      "vramType": "GDDR6",
-      "gpuCores": "unknown",
-      "unifiedMemoryGB": "unknown",
-      "memoryBandwidthGBps": "unknown",
-      "tgpWatts": 140,
-      "gpuAiTops": 194,
-      "notes": "2420MHz at 140W (115W + 25W Dynamic Boost, +50MHz OC)"
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "Nov 28 shopper list and official Gigabyte materials: 8GB GDDR7. The Nov 27 PDF noted VRAM was not printed on the then-open Best Buy PDP."
     },
     "ram": {
       "amountGB": 16,
-      "type": "DDR5-5600 SO-DIMM",
-      "upgradeable": true,
-      "maxGB": 64,
-      "notes": "Two DDR5 SO-DIMM slots; dual-channel supported"
+      "type": "DDR5",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "16GB DDR5 as listed."
     },
     "storage": {
       "sizeGB": 512,
-      "type": "PCIe 4.0 NVMe M.2 SSD",
-      "upgradeable": true,
-      "notes": "Two M.2 PCIe slots (one occupied)"
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "512GB SSD as listed."
     },
     "npu": {
-      "model": "unknown",
-      "tops": "unknown",
-      "notes": "Not listed on the official FX607VU tech spec."
+      "model": "none",
+      "tops": 0,
+      "notes": "No NPU is listed for the Ryzen 7 170."
     },
     "display": {
       "sizeInches": 16,
-      "resolution": "1920 x 1200",
-      "refreshHz": 144,
-      "colorAccuracy": "NTSC 45% (Value IPS-level panel)",
-      "panel": "16:10 FHD+ anti-glare, 7ms, G-SYNC, MUX switch + NVIDIA Advanced Optimus",
-      "notes": "This FX607VU SKU uses the lower-gamut 144Hz panel, not the 165Hz 100% sRGB option."
+      "resolution": "1920x1200 WUXGA",
+      "refreshHz": 165,
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "16-inch 165Hz 1920×1200 as listed on the Best Buy / official product info."
     },
     "battery": {
-      "sizeWh": 56,
+      "sizeWh": 76,
       "ratedLife": "unknown",
       "ratedLifeHours": "unknown",
-      "notes": "56WHrs, 4S1P 4-cell Li-ion (FX607VU). A different F16 SKU uses a 90Wh pack — do not mix them up."
+      "notes": "Official 76Wh battery."
     },
-    "weightLbs": 4.85,
+    "weightLbs": "unknown",
     "weightKg": 2.2,
     "ports": {
-      "thunderboltUsb4": "1x Thunderbolt 4 (DisplayPort, up to 40Gbps) plus 1x USB-C 3.2 Gen 2 (DisplayPort, Power Delivery, G-SYNC, 10Gbps)",
-      "hdmi": "1x HDMI 2.1 FRL",
-      "sdCard": "none",
-      "other": "2x USB 3.2 Gen 1 Type-A, 1x RJ45, 1x 3.5mm combo audio jack",
-      "wifi": "Wi-Fi 6 (802.11ax) 2x2, Bluetooth 5.2"
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
     },
-    "cooling": "Manufacturer describes dual Arc Flow Fans and a full-width heatsink on the F16 line. Independent review thermal measurements: unknown.",
+    "cooling": "unknown",
     "inBox": {
-      "charger": "240W AC adapter (ø6.0, 20V 12A). Inclusion can vary by country and SKU.",
+      "charger": "150W adapter (official)",
       "cables": "unknown",
       "accessories": "unknown"
     },
     "preinstalled": {
-      "os": "Windows 11 Home",
-      "apps": [
-        "Microsoft 365 1-month trial (credit card required)",
-        "McAfee 30-day trial",
-        "Microsoft Copilot (Copilot key on some SKUs)"
-      ]
+      "os": "unknown",
+      "apps": []
     },
     "images": [],
-    "headline": "A starting point, not the finish line",
+    "headline": "Stretch pick — first RTX 5050 8GB laptop at $799.99",
     "bestQualities": [
-      "The lowest example price on this list",
-      "RAM upgradeable to 64GB and a second M.2 slot",
-      "Thunderbolt 4 plus USB-C charging and HDMI 2.1",
-      "16-inch 144Hz 16:10 display in a tougher TUF chassis",
-      "240W adapter in the box on typical SKUs"
+      "RTX 5050 8GB GDDR7",
+      "16-inch 165Hz WUXGA",
+      "Ryzen 7 170 8-core / 16-thread",
+      "Black Friday catalog $799.99, was $1,100"
     ],
-    "perfectFor": "Trying cloud or hybrid AI agents and light AI tools before spending more — not for comfortable local LLMs or 4K AI video.",
+    "perfectFor": "Local CUDA work and gaming with 8GB VRAM. 16GB system RAM is still tight for larger Hermes models plus Cursor.",
     "pros": [
-      "Most affordable example in the set",
-      "Upgradeable RAM (to 64GB) and storage",
-      "Thunderbolt 4 is uncommon at this price",
-      "Military-grade TUF durability messaging",
-      "Discrete NVIDIA GPU still helps some CUDA tools vs. iGPU-only machines"
+      "Dedicated RTX 5050 8GB at a mid-$800 catalog price",
+      "165Hz 16-inch WUXGA"
     ],
     "cons": [
-      "6GB VRAM is below the 8GB AI minimum — tight even for small local models",
-      "16GB starting RAM is only the minimum tier",
-      "56Wh battery is small; rated life in hours is unpublished",
-      "Value IPS panel is only NTSC 45% — poor color accuracy for creative work",
-      "NPU TOPS are unlisted, so they are scored as unknown"
+      "Catalog price needs checkout confirmation",
+      "Only 16GB system RAM and 512GB storage",
+      "No NPU"
+    ],
+    "hermesFit": "CUDA-capable 8GB VRAM helps offload; 16GB system RAM still limits 14B+ work with Cursor",
+    "researchNotes": "Stretch pick on the Nov 28 shopper list. Official weight is about 2.2 kg. Merged Nov 27 catalog sighting with the Nov 28 shopper URL.",
+    "rounds": [
+      "R3 Black Friday laptops",
+      "Nov 28 shopper list"
     ],
     "sources": [
-      "https://www.asus.com/uk/laptops/for-gaming/tuf-gaming/asus-tuf-gaming-f16-2024/techspec/",
-      "https://au.store.asus.com/asus-tuf-gaming-f16-fx607vu-rl102w.html"
+      "https://www.bestbuy.com/product/gigabyte-gaming-a16-gaming-laptop-165hz-1920x1200-wuxga-rtx-5050-amd-ryzen-7-170-512gb-ssd-16gb-ddr5-ram-black-steel/J3GWPQCG5K/sku/6675473"
     ]
   },
   {
-    "id": "macbook-pro-16-m4-max",
-    "example": true,
-    "name": "MacBook Pro 16-inch (M4 Max)",
-    "shortName": "MacBook Pro M4 Max",
-    "brand": "Apple",
-    "platform": "mac",
-    "buyUrl": "https://www.apple.com/shop/buy-mac/macbook-pro/16-inch",
-    "price": 3899,
+    "id": "acer-nitro-v-16",
+    "name": "Acer Nitro V 16 (Core 7 240H, RTX 5060, 16GB/512GB)",
+    "shortName": "Nitro V 16 RTX 5060",
+    "brand": "Acer",
+    "seller": "Best Buy",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.bestbuy.com/site/6675842.p",
+    "price": 1049.99,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
     "currency": "USD",
-    "onSale": false,
-    "salePrice": "unknown",
-    "priceNote": "Example price — not a live listing",
+    "wasPrice": 1799.99,
+    "onSale": true,
+    "salePrice": 1049.99,
+    "priceStatus": "catalog",
+    "priceDate": "2026-11-27",
+    "priceDateLabel": "Nov 27, 2026",
+    "priceConfidence": "catalog",
+    "priceConfidenceNote": "Catalog price from the Best Buy search/index on Nov 27, 2026 (was $1,799.99). Confirm at checkout. VRAM was not stated in the PDF — left unknown.",
+    "priceNote": "",
     "cpu": {
-      "model": "Apple M4 Max (16-core CPU)",
-      "cores": 16,
+      "model": "Intel Core 7 240H",
+      "cores": 10,
       "threads": 16,
-      "performanceCores": 12,
+      "performanceCores": 6,
       "efficiencyCores": 4,
       "baseClockGHz": "unknown",
-      "boostClockGHz": "unknown",
-      "notes": "Apple does not publish official clock speeds. 546GB/s memory bandwidth on the 16-core / 40-core GPU configuration."
+      "boostClockGHz": 5.2,
+      "notes": "Official: 10 cores (6P+4E) / 16 threads, boost 5.2 GHz. No modern NPU."
     },
     "gpu": {
-      "model": "Apple M4 Max 40-core GPU",
-      "type": "unified",
+      "model": "NVIDIA GeForce RTX 5060 Laptop",
+      "type": "discrete",
       "vramGB": "unknown",
-      "vramType": "Unified LPDDR5X",
-      "gpuCores": 40,
-      "unifiedMemoryGB": 48,
-      "memoryBandwidthGBps": 546,
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
       "tgpWatts": "unknown",
       "gpuAiTops": "unknown",
-      "notes": "Unified memory is shared with the CPU and Neural Engine. Hardware-accelerated ray tracing; dual ProRes encode/decode engines; AV1 decode."
+      "notes": "VRAM was not stated in the shortlist. Laptop RTX 5060 is often 8GB, but that is not used here."
     },
     "ram": {
-      "amountGB": 48,
-      "type": "Unified LPDDR5X (soldered)",
-      "upgradeable": false,
-      "maxGB": 48,
-      "notes": "48GB unified memory in this example configuration. The 16-core M4 Max can be configured up to 128GB at purchase, but it is not upgradeable later."
+      "amountGB": 16,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "16GB as listed."
+    },
+    "storage": {
+      "sizeGB": 512,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "512GB as listed."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "Core 7 240H has no modern NPU."
+    },
+    "display": {
+      "sizeInches": 16,
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "16-inch class; resolution and refresh not recorded in the shortlist."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": ""
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "RTX 5060 laptop — VRAM not printed",
+    "bestQualities": [
+      "RTX 5060 Laptop GPU",
+      "Core 7 240H 10-core / 16-thread",
+      "Catalog $1,049.99, was $1,799.99"
+    ],
+    "perfectFor": "CUDA-capable gaming/AI laptop if the VRAM on the exact SKU is enough; VRAM is unknown here.",
+    "pros": [
+      "Higher-tier RTX 5060 at a cut catalog price"
+    ],
+    "cons": [
+      "VRAM unknown",
+      "Only 16GB RAM / 512GB storage",
+      "Catalog price needs checkout confirmation",
+      "No NPU"
+    ],
+    "hermesFit": "CUDA-capable if VRAM is sufficient — VRAM unknown on this listing",
+    "researchNotes": "Catalog price Nov 27. VRAM not stated in the PDF and is left unknown.",
+    "rounds": [
+      "R3 Black Friday laptops"
+    ],
+    "sources": [
+      "https://www.bestbuy.com/site/6675842.p"
+    ]
+  },
+  {
+    "id": "lenovo-legion-5i-oled-walmart",
+    "name": "Lenovo Legion 5i OLED (i7-14700HX, RTX 5060, 16GB/1TB)",
+    "shortName": "Legion 5i OLED",
+    "brand": "Lenovo",
+    "seller": "Walmart",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.walmart.com/ip/14618706354",
+    "price": 1499.0,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": 2299.99,
+    "onSale": true,
+    "salePrice": 1499.0,
+    "priceStatus": "live",
+    "priceDate": "2026-11-27",
+    "priceDateLabel": "Nov 27, 2026",
+    "priceConfidence": "live",
+    "priceConfidenceNote": "Live price confirmed on the Walmart product page on Nov 27, 2026 (was $2,299.99).",
+    "priceNote": "",
+    "cpu": {
+      "model": "Intel Core i7-14700HX",
+      "cores": 20,
+      "threads": 28,
+      "performanceCores": 8,
+      "efficiencyCores": 12,
+      "baseClockGHz": "unknown",
+      "boostClockGHz": 5.5,
+      "notes": "Official: 20 cores (8P+12E) / 28 threads, boost up to 5.5 GHz."
+    },
+    "gpu": {
+      "model": "NVIDIA GeForce RTX 5060 Laptop",
+      "type": "discrete",
+      "vramGB": "unknown",
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "VRAM was not stated in the shortlist and is left unknown."
+    },
+    "ram": {
+      "amountGB": 16,
+      "type": "DDR5",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "16GB DDR5 as listed."
     },
     "storage": {
       "sizeGB": 1024,
-      "type": "Apple SSD",
-      "upgradeable": false,
-      "notes": "1TB starting SSD for M4 Max; configurable at purchase up to 8TB, not upgradeable later."
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "1TB as listed."
     },
     "npu": {
-      "model": "16-core Apple Neural Engine",
-      "tops": 38,
-      "notes": "38 TOPS is the widely published figure for the M4 family Neural Engine (e.g. Notebookcheck). Apple’s own tech specs page lists the 16-core Neural Engine but does not print a TOPS number."
+      "model": "none",
+      "tops": 0,
+      "notes": "14th-gen Intel HX has no modern NPU."
     },
     "display": {
-      "sizeInches": 16.2,
-      "resolution": "3456 x 2234",
-      "refreshHz": 120,
-      "colorAccuracy": "Wide color (P3), 1 billion colors, True Tone",
-      "panel": "Liquid Retina XDR (Mini LED), 1000 nits sustained / 1600 nits peak HDR, 1000 nits SDR outdoor, 1,000,000:1 contrast, ProMotion up to 120Hz",
-      "notes": "Nano-texture display is a configure-to-order option."
+      "sizeInches": 15.1,
+      "resolution": "WQXGA",
+      "refreshHz": 165,
+      "colorAccuracy": "unknown",
+      "panel": "OLED",
+      "notes": "15.1-inch WQXGA 165Hz OLED as listed."
     },
     "battery": {
-      "sizeWh": 100,
-      "ratedLife": "Up to 21 hours video streaming; up to 14 hours wireless web",
-      "ratedLifeHours": 21,
-      "notes": "Official rating is 99.6Wh. 140W USB-C Power Adapter, fast-charge capable. USB-C to MagSafe 3 cable included."
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": ""
     },
-    "weightLbs": 4.7,
-    "weightKg": 2.14,
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
     "ports": {
-      "thunderboltUsb4": "3x Thunderbolt 5 (USB-C) up to 120Gb/s, charging and DisplayPort",
-      "hdmi": "1x HDMI",
-      "sdCard": "1x SDXC card slot",
-      "other": "MagSafe 3 charging port, 3.5mm headphone jack",
-      "wifi": "Wi-Fi 6E (802.11ax), Bluetooth 5.3"
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
     },
-    "cooling": "Active cooling. Reviews commonly describe the 16-inch M4 Max as staying quiet under sustained creative and on-device AI workloads.",
+    "cooling": "unknown",
     "inBox": {
-      "charger": "140W USB-C Power Adapter",
-      "cables": "USB-C to MagSafe 3 Cable (2m)",
-      "accessories": "Polishing cloth included only with the nano-texture display option"
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
     },
     "preinstalled": {
-      "os": "macOS",
-      "apps": [
-        "Apple Intelligence",
-        "Safari",
-        "Photos",
-        "iMovie",
-        "GarageBand",
-        "Final Cut Pro and Logic Pro are not included (sold separately)",
-        "Pages, Numbers, Keynote",
-        "Preview, QuickTime Player, Shortcuts, FaceTime, Messages, Notes, Freeform, iPhone Mirroring"
-      ]
+      "os": "unknown",
+      "apps": []
     },
-    "images": [
-      {
-        "url": "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/mbp16-2024.png",
-        "alt": "16-inch MacBook Pro (2024) official product image, front view",
-        "angle": "front"
-      }
-    ],
-    "headline": "The all-day AI studio",
+    "images": [],
+    "headline": "OLED Legion with a 20-core HX chip",
     "bestQualities": [
-      "48GB of unified memory — ideal-tier capacity for large local models",
-      "40-core GPU plus a dual ProRes media engine for 4K/ProRes work",
-      "38 TOPS Neural Engine and Apple Intelligence",
-      "Up to 21 hours of official video-streaming battery life",
-      "Thunderbolt 5, HDMI, and an SDXC slot in a 4.7 lb body"
+      "15.1-inch WQXGA 165Hz OLED",
+      "i7-14700HX 20-core / 28-thread",
+      "RTX 5060 Laptop",
+      "Live $1,499, was $2,299.99"
     ],
-    "perfectFor": "Running large local models, Apple-native AI agents, and serious 4K / ProRes AI video — including on battery — if your tools run well on Apple Silicon.",
+    "perfectFor": "A higher-end Windows laptop for CUDA work and a strong CPU; 16GB RAM is still modest and VRAM is unknown.",
     "pros": [
-      "48GB unified memory is enough for large on-device models (Apple cites nearly 200B parameters at 128GB)",
-      "Class-leading efficiency, display, and battery life in this set",
-      "Full pro I/O: three Thunderbolt 5 ports, HDMI, and SDXC",
-      "Quiet under sustained loads compared with 175W GPU laptops",
-      "Strong built-in creative and Apple Intelligence software"
+      "High-quality OLED panel",
+      "Very strong 20-core CPU",
+      "1TB storage"
     ],
     "cons": [
-      "RAM and SSD are soldered — buy the configuration you need the first time",
-      "Example price is high",
-      "Windows-only or CUDA-only AI tools will not run natively",
-      "38 TOPS NPU is just shy of the 40 TOPS 'recommended' Copilot+ style mark",
-      "Official CPU clock speeds are unpublished"
+      "VRAM unknown",
+      "Only 16GB RAM",
+      "No NPU",
+      "Highest laptop price in the Black Friday round"
+    ],
+    "hermesFit": "Strong CPU; CUDA-capable if VRAM is sufficient — VRAM unknown on this listing",
+    "researchNotes": "Live price Nov 27. VRAM unknown.",
+    "rounds": [
+      "R3 Black Friday laptops"
     ],
     "sources": [
-      "https://support.apple.com/en-us/121554",
-      "https://www.apple.com/newsroom/2024/10/new-macbook-pro-features-m4-family-of-chips-and-apple-intelligence/",
-      "https://www.notebookcheck.net/Apple-M4-Max-16-cores-Processor-Benchmarks-and-Specs.920458.0.html"
+      "https://www.walmart.com/ip/14618706354"
     ]
   },
   {
-    "id": "macbook-air-15-m4",
-    "example": true,
-    "name": "MacBook Air 15-inch (M4)",
-    "shortName": "MacBook Air M4",
-    "brand": "Apple",
-    "platform": "mac",
-    "buyUrl": "https://www.apple.com/shop/buy-mac/macbook-air/15-inch-m4",
-    "price": 1499,
+    "id": "alienware-16-aurora",
+    "name": "Alienware 16 Aurora (Core 7 240H, RTX 5050, 16GB/1TB)",
+    "shortName": "Alienware 16 Aurora",
+    "brand": "Alienware",
+    "seller": "Amazon",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.amazon.com/dp/B0BXFKXG6N",
+    "price": 1179.0,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
     "currency": "USD",
+    "wasPrice": "unknown",
     "onSale": false,
     "salePrice": "unknown",
-    "priceNote": "Example price — not a live listing",
+    "priceStatus": "live",
+    "priceDate": "2026-11-27",
+    "priceDateLabel": "Nov 27, 2026",
+    "priceConfidence": "live",
+    "priceConfidenceNote": "Live price confirmed on the Amazon product page on Nov 27, 2026. Use the shortlist specs; the ASIN may look older than the described config, so do not assume other catalog details.",
+    "priceNote": "",
     "cpu": {
-      "model": "Apple M4 (10-core CPU)",
+      "model": "Intel Core 7 240H",
       "cores": 10,
-      "threads": 10,
-      "performanceCores": 4,
-      "efficiencyCores": 6,
+      "threads": 16,
+      "performanceCores": 6,
+      "efficiencyCores": 4,
       "baseClockGHz": "unknown",
-      "boostClockGHz": "unknown",
-      "notes": "Apple does not publish official clock speeds. 120GB/s memory bandwidth."
+      "boostClockGHz": 5.2,
+      "notes": "Official: 10 cores (6P+4E) / 16 threads, boost 5.2 GHz. No modern NPU."
     },
     "gpu": {
-      "model": "Apple M4 10-core GPU",
+      "model": "NVIDIA GeForce RTX 5050 Laptop",
+      "type": "discrete",
+      "vramGB": "unknown",
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "VRAM was not stated in the shortlist and is left unknown."
+    },
+    "ram": {
+      "amountGB": 16,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "16GB as listed."
+    },
+    "storage": {
+      "sizeGB": 1024,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "1TB as listed."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "Core 7 240H has no modern NPU."
+    },
+    "display": {
+      "sizeInches": 16,
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "16-inch class; resolution and refresh not recorded in the shortlist."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": ""
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "Alienware 16 with RTX 5050",
+    "bestQualities": [
+      "16-inch Alienware chassis",
+      "Core 7 240H",
+      "RTX 5050 Laptop",
+      "Live $1,179 and 1TB storage"
+    ],
+    "perfectFor": "A mid-premium CUDA laptop if the VRAM on this SKU is enough; VRAM is unknown here.",
+    "pros": [
+      "1TB storage",
+      "Dedicated RTX 5050"
+    ],
+    "cons": [
+      "VRAM unknown",
+      "Only 16GB RAM",
+      "No NPU"
+    ],
+    "hermesFit": "CUDA-capable if VRAM is sufficient — VRAM unknown on this listing",
+    "researchNotes": "Live price Nov 27. The Amazon ASIN may look older than the described config; the shortlist specs are used as given.",
+    "rounds": [
+      "R3 Black Friday laptops"
+    ],
+    "sources": [
+      "https://www.amazon.com/dp/B0BXFKXG6N"
+    ]
+  },
+  {
+    "id": "apple-mac-mini-m4-24-512-refurb",
+    "name": "Apple Mac mini M4 (24GB/512GB, refurbished)",
+    "shortName": "Mac mini M4 24/512 refurb",
+    "brand": "Apple",
+    "seller": "unknown",
+    "formFactor": "mini-pc",
+    "platform": "mac",
+    "condition": "refurbished",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": true,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "",
+    "price": 1019.0,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "earlier",
+    "priceDate": "2026-11-26",
+    "priceDateLabel": "Nov 26, 2026",
+    "priceConfidence": "unverified",
+    "priceConfidenceNote": "Price as of Nov 26, 2026. The URL was not re-opened in later rounds. Seller/storefront is unknown.",
+    "priceNote": "",
+    "cpu": {
+      "model": "Apple M4",
+      "cores": 10,
+      "threads": "unknown",
+      "performanceCores": "unknown",
+      "efficiencyCores": "unknown",
+      "baseClockGHz": "unknown",
+      "boostClockGHz": "unknown",
+      "notes": "Standard M4: 10-core CPU. Exact P/E split for this refurbished 24/512 config was not re-checked."
+    },
+    "gpu": {
+      "model": "Apple M4 GPU",
       "type": "unified",
       "vramGB": "unknown",
       "vramType": "Unified memory",
       "gpuCores": 10,
-      "unifiedMemoryGB": 16,
-      "memoryBandwidthGBps": 120,
+      "unifiedMemoryGB": 24,
+      "memoryBandwidthGBps": "unknown",
       "tgpWatts": "unknown",
       "gpuAiTops": "unknown",
-      "notes": "15-inch M4 Air uses the 10-core GPU. Unified memory is shared with the CPU and Neural Engine."
+      "notes": "10-core GPU on a standard M4. 24GB unified memory is shared by CPU and GPU."
     },
     "ram": {
-      "amountGB": 16,
-      "type": "Unified memory (soldered)",
+      "amountGB": 24,
+      "type": "Unified memory",
       "upgradeable": false,
-      "maxGB": 16,
-      "notes": "16GB unified in this example configuration. Configurable at purchase to 24GB or 32GB, not upgradeable later."
+      "maxGB": 24,
+      "notes": "24GB unified, not upgradeable."
     },
     "storage": {
       "sizeGB": 512,
-      "type": "Apple SSD",
+      "type": "unknown",
       "upgradeable": false,
-      "notes": "512GB example configuration (base 15-inch Air starts at 256GB). Configurable at purchase up to 2TB, not upgradeable later."
+      "notes": "512GB. Not user-upgradeable."
     },
     "npu": {
-      "model": "16-core Apple Neural Engine",
+      "model": "Apple 16-core Neural Engine",
       "tops": 38,
-      "notes": "Same 38 TOPS M4-family Neural Engine figure as the MacBook Pro. Apple’s tech specs page does not print a TOPS number."
+      "notes": "38 TOPS is widely published for the M4 Neural Engine. Apple's tech-specs page may not print the TOPS figure."
     },
     "display": {
-      "sizeInches": 15.3,
-      "resolution": "2880 x 1864",
-      "refreshHz": 60,
-      "colorAccuracy": "Wide color (P3), 1 billion colors, True Tone",
-      "panel": "Liquid Retina LED-backlit IPS, 500 nits",
-      "notes": "No ProMotion; 60Hz."
+      "sizeInches": "unknown",
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "Mini PC — no built-in display."
     },
     "battery": {
-      "sizeWh": 66.5,
-      "ratedLife": "Up to 18 hours video streaming; up to 15 hours wireless web",
-      "ratedLifeHours": 18,
-      "notes": "Built-in 66.5Wh lithium-polymer battery. Fast-charge capable with a 70W USB-C adapter (sold as a configure option)."
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "Mini PC — no built-in battery."
     },
-    "weightLbs": 3.3,
-    "weightKg": 1.51,
+    "weightLbs": 1.5,
+    "weightKg": 0.67,
     "ports": {
-      "thunderboltUsb4": "2x Thunderbolt 4 (USB-C) up to 40Gb/s, charging and DisplayPort",
-      "hdmi": "none",
+      "thunderboltUsb4": "Thunderbolt 4",
+      "hdmi": "HDMI",
       "sdCard": "none",
-      "other": "MagSafe 3 charging port, 3.5mm headphone jack",
-      "wifi": "Wi-Fi 6E (802.11ax), Bluetooth 5.3"
+      "other": "Gigabit Ethernet; exact port layout for this refurbished unit was not re-opened.",
+      "wifi": "unknown"
     },
-    "cooling": "Fanless. Reviews commonly note thermal throttling under sustained heavy loads because there is no fan.",
+    "cooling": "unknown",
     "inBox": {
-      "charger": "35W Dual USB-C Port Compact Power Adapter",
-      "cables": "USB-C to MagSafe 3 Cable (2m)",
-      "accessories": "none listed"
+      "charger": "Power cord (typical Mac mini box; not re-verified for this refurb unit)",
+      "cables": "unknown",
+      "accessories": "unknown"
     },
     "preinstalled": {
       "os": "macOS",
-      "apps": [
-        "Apple Intelligence",
-        "Safari",
-        "Photos",
-        "iMovie",
-        "GarageBand",
-        "Pages, Numbers, Keynote",
-        "Preview, QuickTime Player, Shortcuts, FaceTime, Messages, Notes, Freeform, iPhone Mirroring"
-      ]
+      "apps": []
     },
-    "images": [
-      {
-        "url": "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/mba-13inch-15inch.png",
-        "alt": "MacBook Air 13-inch and 15-inch official product image, front view",
-        "angle": "front"
-      }
-    ],
-    "headline": "The ultra-portable AI companion",
+    "images": [],
+    "headline": "Refurbished M4 mini with 24GB unified memory",
     "bestQualities": [
-      "Lightest machine here at 3.3 lbs, and completely silent",
-      "Up to 18 hours of official video-streaming battery life",
-      "38 TOPS Neural Engine with Apple Intelligence",
-      "Beautiful 15.3-inch Liquid Retina display in a thin chassis",
-      "The most affordable Mac example on this list"
+      "24GB unified memory",
+      "10-core M4 CPU and 10-core GPU",
+      "16-core Neural Engine (38 TOPS widely published)"
     ],
-    "perfectFor": "On-the-go AI agents that call the cloud or run small on-device models, writing, and light 1080p AI-assisted editing — not heavy local LLMs or 4K AI video.",
+    "perfectFor": "On-device Apple Silicon inference and everyday Mac work. Not CUDA. 24GB unified helps medium local models.",
     "pros": [
-      "Best portability and battery life in this set",
-      "Silent fanless design for travel and everyday work",
-      "38 TOPS NPU is close to the recommended 40 TOPS tier",
-      "Strong everyday display and built-in Apple Intelligence software",
-      "Lower example price than the other Mac"
+      "24GB unified memory in a compact Mac",
+      "Neural Engine for on-device AI"
     ],
     "cons": [
-      "Only 16GB of unified memory, and it is shared — tight for local models and video at the same time",
-      "RAM and SSD are soldered",
-      "No HDMI and no SD card slot (dongles required)",
-      "Fanless design can throttle under sustained heavy AI or export loads",
-      "60Hz display; official CPU clocks are unpublished"
+      "Refurbished; URL not re-opened",
+      "Seller unknown",
+      "No CUDA — not for NVIDIA LoRA training or CUDA gaming",
+      "Storage and RAM not upgradeable"
+    ],
+    "hermesFit": "Unified 24GB helps mid-size local models; no CUDA",
+    "researchNotes": "Refurbished. Price as of Nov 26; URL not re-opened later. Seller unknown.",
+    "rounds": [
+      "R1 best value"
+    ],
+    "sources": []
+  },
+  {
+    "id": "apple-mac-mini-m6-32-512",
+    "name": "Apple Mac mini M6 (32GB/512GB)",
+    "shortName": "Mac mini M6 32/512",
+    "brand": "Apple",
+    "seller": "Apple Store",
+    "formFactor": "mini-pc",
+    "platform": "mac",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "",
+    "price": 1499.0,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "earlier",
+    "priceDate": "2026-11-26",
+    "priceDateLabel": "Nov 26, 2026",
+    "priceConfidence": "unverified",
+    "priceConfidenceNote": "Price as of Nov 26, 2026 from the new configurator. The URL was not re-opened later. An earlier $1,299 figure was for a 32GB/256GB config, not this 32/512 page.",
+    "priceNote": "",
+    "cpu": {
+      "model": "Apple M6",
+      "cores": 12,
+      "threads": "unknown",
+      "performanceCores": "unknown",
+      "efficiencyCores": "unknown",
+      "baseClockGHz": "unknown",
+      "boostClockGHz": "unknown",
+      "notes": "Apple support document for Mac mini (2026): 12-core CPU (2 super + 4 performance + 6 efficiency)."
+    },
+    "gpu": {
+      "model": "Apple M6 GPU",
+      "type": "unified",
+      "vramGB": "unknown",
+      "vramType": "Unified memory",
+      "gpuCores": 12,
+      "unifiedMemoryGB": 32,
+      "memoryBandwidthGBps": 170,
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "12-core GPU. This config is 32GB unified at 170GB/s (Apple)."
+    },
+    "ram": {
+      "amountGB": 32,
+      "type": "Unified memory (170GB/s on this config)",
+      "upgradeable": false,
+      "maxGB": 32,
+      "notes": "32GB unified, not upgradeable. Bandwidth 170GB/s on this config."
+    },
+    "storage": {
+      "sizeGB": 512,
+      "type": "unknown",
+      "upgradeable": false,
+      "notes": "512GB. Not user-upgradeable."
+    },
+    "npu": {
+      "model": "Dual 16-core Neural Engine",
+      "tops": "unknown",
+      "notes": "Apple lists a Dual 16-core Neural Engine. TOPS is not printed on the support page and is left unknown."
+    },
+    "display": {
+      "sizeInches": "unknown",
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "Mini PC — no built-in display."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "Mini PC — no built-in battery."
+    },
+    "weightLbs": 1.5,
+    "weightKg": 0.67,
+    "ports": {
+      "thunderboltUsb4": "3x Thunderbolt 4",
+      "hdmi": "HDMI",
+      "sdCard": "none",
+      "other": "2.5GbE, 2 front USB-C 10Gbps, 3.5mm headphone",
+      "wifi": "Wi-Fi 7, Bluetooth 6"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "Power cord 1.8 m",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "macOS",
+      "apps": []
+    },
+    "images": [],
+    "headline": "New M6 mini with 32GB unified memory",
+    "bestQualities": [
+      "32GB unified at 170GB/s",
+      "12-core CPU and 12-core GPU",
+      "Dual 16-core Neural Engine",
+      "Wi-Fi 7, Bluetooth 6, 2.5GbE, three Thunderbolt 4 ports"
+    ],
+    "perfectFor": "A current Apple Silicon desktop for on-device models. Not CUDA. Neural Engine TOPS are unknown.",
+    "pros": [
+      "32GB unified memory and a 12-core M6",
+      "Modern I/O (Wi-Fi 7, 2.5GbE, TB4)"
+    ],
+    "cons": [
+      "URL not re-opened; price is an earlier figure",
+      "No CUDA",
+      "RAM and storage not upgradeable",
+      "Neural Engine TOPS unknown"
+    ],
+    "hermesFit": "Unified 32GB is comfortable for mid-size local models; no CUDA. NPU TOPS unknown.",
+    "researchNotes": "Price as of Nov 26 from the new configurator; URL not re-opened. The earlier $1,299 was a 32/256 config, not this 32/512 page.",
+    "rounds": [
+      "R1 best value"
     ],
     "sources": [
-      "https://support.apple.com/en-us/122210",
-      "https://www.apple.com/newsroom/2025/03/apple-introduces-the-new-macbook-air-with-the-m4-chip-and-a-sky-blue-color/"
+      "https://support.apple.com/en-us/128108"
+    ]
+  },
+  {
+    "id": "gmktec-evo-x2-64-1tb",
+    "name": "GMKtec EVO-X2 (64GB/1TB)",
+    "shortName": "EVO-X2 64/1TB",
+    "brand": "GMKtec",
+    "seller": "unknown",
+    "formFactor": "mini-pc",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "",
+    "price": 2199.99,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "earlier",
+    "priceDate": "2026-11-26",
+    "priceDateLabel": "Nov 26, 2026",
+    "priceConfidence": "catalog",
+    "priceConfidenceNote": "Earlier catalog price as of Nov 26, 2026. URL was not re-opened later. Seller/storefront is unknown.",
+    "priceNote": "",
+    "cpu": {
+      "model": "Ryzen AI Max+ class (exact SKU unknown)",
+      "cores": "unknown",
+      "threads": "unknown",
+      "performanceCores": "unknown",
+      "efficiencyCores": "unknown",
+      "baseClockGHz": "unknown",
+      "boostClockGHz": "unknown",
+      "notes": "Shortlist describes this as Ryzen AI Max+ class. The exact CPU model was not re-checked."
+    },
+    "gpu": {
+      "model": "unknown",
+      "type": "integrated",
+      "vramGB": "unknown",
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "Exact GPU not re-checked. Expected to use a large unified/shared memory pool on this class, but not confirmed here."
+    },
+    "ram": {
+      "amountGB": 64,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "64GB as listed. Type and upgrade path not re-checked."
+    },
+    "storage": {
+      "sizeGB": 1024,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "1TB as listed."
+    },
+    "npu": {
+      "model": "unknown",
+      "tops": "unknown",
+      "notes": "NPU TOPS not re-checked."
+    },
+    "display": {
+      "sizeInches": "unknown",
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "Mini PC — no built-in display."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "Mini PC — no built-in battery."
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "High-end 64GB Ryzen AI Max+ class box",
+    "bestQualities": [
+      "64GB memory and 1TB storage",
+      "Ryzen AI Max+ class"
+    ],
+    "perfectFor": "A high-end Windows box for large local models — exact CPU, NPU, and GPU details were not re-checked.",
+    "pros": [
+      "64GB / 1TB class capacity"
+    ],
+    "cons": [
+      "URL not re-opened; many official specs unknown",
+      "Much more expensive than the mid-budget picks"
+    ],
+    "hermesFit": "64GB should be comfortable for larger local models; exact GPU/NPU unknown",
+    "researchNotes": "Earlier catalog price Nov 26. URL not re-opened. Many specs left unknown.",
+    "rounds": [
+      "R1 best value"
+    ],
+    "sources": []
+  },
+  {
+    "id": "acemagic-m1a-pro-plus",
+    "name": "ACEMAGIC M1A PRO+",
+    "shortName": "M1A PRO+",
+    "brand": "ACEMAGIC",
+    "seller": "unknown",
+    "formFactor": "mini-pc",
+    "platform": "windows",
+    "condition": "preorder",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": true,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "",
+    "price": 2999.0,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "earlier",
+    "priceDate": "2026-11-26",
+    "priceDateLabel": "Nov 26, 2026",
+    "priceConfidence": "unverified",
+    "priceConfidenceNote": "Price as of Nov 26, 2026. URL was not re-opened later. Preorder; estimated ship date Dec 10, 2026.",
+    "priceNote": "",
+    "cpu": {
+      "model": "unknown",
+      "cores": "unknown",
+      "threads": "unknown",
+      "performanceCores": "unknown",
+      "efficiencyCores": "unknown",
+      "baseClockGHz": "unknown",
+      "boostClockGHz": "unknown",
+      "notes": "CPU model was not re-checked."
+    },
+    "gpu": {
+      "model": "unknown",
+      "type": "unknown",
+      "vramGB": "unknown",
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "GPU not re-checked."
+    },
+    "ram": {
+      "amountGB": 128,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "128GB as listed. Type and upgrade path not re-checked."
+    },
+    "storage": {
+      "sizeGB": "unknown",
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "Storage was not re-checked."
+    },
+    "npu": {
+      "model": "unknown",
+      "tops": "unknown",
+      "notes": "NPU TOPS not re-checked."
+    },
+    "display": {
+      "sizeInches": "unknown",
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "Mini PC — no built-in display."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "Mini PC — no built-in battery."
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "128GB preorder box — ships mid-December",
+    "bestQualities": [
+      "128GB memory listed",
+      "Preorder estimated to ship Dec 10, 2026"
+    ],
+    "perfectFor": "A very large-memory Windows box if the preorder lands as advertised; most other specs were not re-checked.",
+    "pros": [
+      "Listed 128GB memory"
+    ],
+    "cons": [
+      "Preorder, not in hand",
+      "URL not re-opened",
+      "Storage and almost all other official specs unknown"
+    ],
+    "hermesFit": "128GB would be comfortable for large local models if the listing is accurate; other specs unknown",
+    "researchNotes": "Preorder, estimated ship Dec 10, 2026. Price as of Nov 26; URL not re-opened. Storage was not re-checked.",
+    "rounds": [
+      "R1 best value"
+    ],
+    "sources": []
+  },
+  {
+    "id": "morefine-h1",
+    "name": "MOREFINE H1 (64GB or 128GB configs)",
+    "shortName": "MOREFINE H1",
+    "brand": "MOREFINE",
+    "seller": "unknown",
+    "formFactor": "mini-pc",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "",
+    "price": "unknown",
+    "priceMin": 2199.0,
+    "priceMax": 3499.0,
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "catalog",
+    "priceDate": "2026-11-26",
+    "priceDateLabel": "Nov 26, 2026",
+    "priceConfidence": "unverified",
+    "priceConfidenceNote": "Catalog range as of Nov 26, 2026: from $2,199 / $3,499. Not re-verified later. No single price is used on the charts. The $3,499 config listed up to 2TB storage. 64GB or 128GB RAM configs.",
+    "priceNote": "",
+    "cpu": {
+      "model": "Strix Halo class (exact SKU unknown)",
+      "cores": "unknown",
+      "threads": "unknown",
+      "performanceCores": "unknown",
+      "efficiencyCores": "unknown",
+      "baseClockGHz": "unknown",
+      "boostClockGHz": "unknown",
+      "notes": "Shortlist describes this as Strix Halo class. Exact CPU model was not re-verified."
+    },
+    "gpu": {
+      "model": "unknown",
+      "type": "unknown",
+      "vramGB": "unknown",
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "Exact GPU not re-verified."
+    },
+    "ram": {
+      "amountGB": "unknown",
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "Configs listed as 64GB or 128GB. A single amount is not assigned because this is a range entry."
+    },
+    "storage": {
+      "sizeGB": "unknown",
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "Up to 2TB on the $3,499 config. Exact storage on the $2,199 config was not re-verified."
+    },
+    "npu": {
+      "model": "unknown",
+      "tops": "unknown",
+      "notes": "NPU TOPS not re-verified."
+    },
+    "display": {
+      "sizeInches": "unknown",
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "Mini PC — no built-in display."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "Mini PC — no built-in battery."
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "Strix Halo class — priced as a range",
+    "bestQualities": [
+      "Strix Halo class",
+      "64GB or 128GB configs",
+      "Up to 2TB storage on the $3,499 config"
+    ],
+    "perfectFor": "A high-end Windows box if a specific config is confirmed later. Shown as a price range, not a single buy price.",
+    "pros": [
+      "High-end memory configs listed"
+    ],
+    "cons": [
+      "Not re-verified",
+      "No single price",
+      "Exact CPU, GPU, NPU, and storage for each config unknown"
+    ],
+    "hermesFit": "64GB or 128GB would suit large local models if those configs are accurate; exact specs unknown",
+    "researchNotes": "Catalog, not re-verified. Added as one range entry with no single price. Charts exclude range prices.",
+    "rounds": [
+      "R1 best value"
+    ],
+    "sources": []
+  },
+  {
+    "id": "uptrade-mac-mini-intel-2018",
+    "name": "UpTrade Mac Mini advertised as 2024 M4 32GB/1TB (actually 2018 Intel)",
+    "shortName": "UpTrade Mac Mini (mislabeled)",
+    "brand": "Apple",
+    "seller": "Amazon (UpTrade)",
+    "formFactor": "mini-pc",
+    "platform": "mac",
+    "condition": "refurbished",
+    "flags": {
+      "doNotBuy": true,
+      "barebone": false,
+      "refurbished": true,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": true
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.amazon.com/dp/B08XBMP119",
+    "price": 474.0,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "earlier",
+    "priceDate": "2026-11-26",
+    "priceDateLabel": "Nov 26, 2026",
+    "priceConfidence": "live",
+    "priceConfidenceNote": "Price as of Nov 26, 2026. Advertised as a 2024 M4 32GB/1TB, but the listing is actually a 2018 Intel Core i5 Renewed unit. Do not buy.",
+    "priceNote": "",
+    "cpu": {
+      "model": "Intel Core i5 (2018 Mac mini, exact SKU unknown)",
+      "cores": "unknown",
+      "threads": "unknown",
+      "performanceCores": "unknown",
+      "efficiencyCores": "unknown",
+      "baseClockGHz": "unknown",
+      "boostClockGHz": "unknown",
+      "notes": "The actual machine is a 2018 Intel Core i5 Mac mini (Renewed). It is not an M4."
+    },
+    "gpu": {
+      "model": "Intel UHD Graphics 630 (typical 2018 Mac mini i5; exact GPU not independently re-verified)",
+      "type": "integrated",
+      "vramGB": "unknown",
+      "vramType": "Shared system memory",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "This is an Intel Mac. Unified-memory scoring does not apply."
+    },
+    "ram": {
+      "amountGB": "unknown",
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "Advertised 32GB is not trusted because the listing is mislabeled. Actual RAM is unknown."
+    },
+    "storage": {
+      "sizeGB": "unknown",
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "Advertised 1TB is not trusted because the listing is mislabeled. Actual storage is unknown."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "2018 Intel Mac mini has no Neural Engine / NPU."
+    },
+    "display": {
+      "sizeInches": "unknown",
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "Mini PC — no built-in display."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "Mini PC — no built-in battery."
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "Do not buy — mislabeled 2018 Intel mini",
+    "bestQualities": [],
+    "perfectFor": "Not a recommendation. The listing does not match the advertised 2024 M4 32GB/1TB machine.",
+    "pros": [],
+    "cons": [
+      "Mislabeled — advertised as 2024 M4 32/1TB, actually 2018 Intel Core i5",
+      "Do not buy",
+      "Actual RAM, storage, and GPU of the unit on offer are unknown"
+    ],
+    "hermesFit": "Do not buy. The advertised M4 32GB/1TB specs are not the actual machine.",
+    "researchNotes": "DO NOT BUY. Advertised as a 2024 M4 32GB/1TB, actually a 2018 Intel Core i5 Renewed unit.",
+    "rounds": [
+      "R1 best value"
+    ],
+    "sources": [
+      "https://www.amazon.com/dp/B08XBMP119"
+    ]
+  },
+  {
+    "id": "acer-nitro-v15-r2y3-bestbuy",
+    "name": "Acer Nitro V 15 ANV15-41-R2Y3 (Ryzen 5 7535HS, RTX 4050, 16GB/512GB) — Best Buy refurbished",
+    "shortName": "Nitro V 15 Best Buy refurb",
+    "brand": "Acer",
+    "seller": "Best Buy",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "refurbished",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": true,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": true,
+    "topPickLabel": "Top pick (laptop)",
+    "buyUrl": "https://www.bestbuy.com/product/acer-nitro-v-anv15-41-r2y3-gaming-laptop-15-6-full-hd-144hz-amd-ryzen-5-7535hs-geforce-rtx-4050-16gb-ddr5-512gb-ssd-obsidian-black/JJ8V8HCQKK/sku/13183368",
+    "price": 606.66,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "live",
+    "priceDate": "2026-11-28",
+    "priceDateLabel": "Nov 28, 2026",
+    "priceConfidence": "verified-link",
+    "priceConfidenceNote": "Verified product link. Refurbished price $606.66 on Nov 28, 2026 at Best Buy SKU 13183368.",
+    "priceNote": "",
+    "cpu": {
+      "model": "AMD Ryzen 5 7535HS",
+      "cores": 6,
+      "threads": 12,
+      "performanceCores": 6,
+      "efficiencyCores": 0,
+      "baseClockGHz": "unknown",
+      "boostClockGHz": 4.55,
+      "notes": "Official: 6 cores / 12 threads, boost up to 4.55 GHz. No NPU."
+    },
+    "gpu": {
+      "model": "NVIDIA GeForce RTX 4050 Laptop",
+      "type": "discrete",
+      "vramGB": 6,
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "6GB VRAM as listed on this SKU."
+    },
+    "ram": {
+      "amountGB": 16,
+      "type": "DDR5 (up to 32GB)",
+      "upgradeable": true,
+      "maxGB": 32,
+      "notes": "16GB DDR5 as listed; officially upgradable to 32GB on this model."
+    },
+    "storage": {
+      "sizeGB": 512,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "512GB as listed."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "Ryzen 5 7535HS has no NPU."
+    },
+    "display": {
+      "sizeInches": 15.6,
+      "resolution": "1920x1080 FHD",
+      "refreshHz": 144,
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "15.6-inch Full HD 144Hz."
+    },
+    "battery": {
+      "sizeWh": 57,
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "57Wh 4-cell (spec sheet / reviews for this model)."
+    },
+    "weightLbs": 4.6,
+    "weightKg": 2.1,
+    "ports": {
+      "thunderboltUsb4": "USB-C / USB4 (exact Thunderbolt branding unknown)",
+      "hdmi": "HDMI 2.1",
+      "sdCard": "unknown",
+      "other": "3x USB-A, Gigabit Ethernet, headset jack",
+      "wifi": "Wi-Fi 6"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "Laptop top pick — refurbished RTX 4050 for $606.66",
+    "bestQualities": [
+      "RTX 4050 6GB",
+      "16GB DDR5, upgradable to 32GB",
+      "15.6-inch FHD 144Hz",
+      "Verified Best Buy refurbished price $606.66"
+    ],
+    "perfectFor": "The Nov 28 laptop top pick for CUDA work and gaming on a budget. 6GB VRAM is modest; RAM can grow to 32GB.",
+    "pros": [
+      "Dedicated RTX 4050 at a mid-$600 refurbished price",
+      "RAM upgrade path to 32GB",
+      "144Hz FHD panel"
+    ],
+    "cons": [
+      "Refurbished, not new",
+      "Only 6GB VRAM",
+      "No NPU"
+    ],
+    "hermesFit": "CUDA-capable 6GB VRAM; 16GB system RAM, upgradable to 32GB",
+    "researchNotes": "Laptop top pick on the Nov 28 shopper list. Refurbished. Verified Best Buy link, SKU 13183368.",
+    "rounds": [
+      "Nov 28 shopper list"
+    ],
+    "sources": [
+      "https://www.bestbuy.com/product/acer-nitro-v-anv15-41-r2y3-gaming-laptop-15-6-full-hd-144hz-amd-ryzen-5-7535hs-geforce-rtx-4050-16gb-ddr5-512gb-ssd-obsidian-black/JJ8V8HCQKK/sku/13183368"
+    ]
+  },
+  {
+    "id": "acer-nitro-v15-r2y3-walmart",
+    "name": "Acer Nitro V 15 ANV15-41-R2Y3 (Ryzen 5 7535HS, RTX 4050, 16GB/512GB) — Walmart Restored",
+    "shortName": "Nitro V 15 Walmart Restored",
+    "brand": "Acer",
+    "seller": "Walmart",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "refurbished",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": true,
+      "soldOut": true,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.walmart.com/ip/14972268009",
+    "price": 536.12,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "live",
+    "priceDate": "2026-11-28",
+    "priceDateLabel": "Nov 28, 2026",
+    "priceConfidence": "out-of-stock",
+    "priceConfidenceNote": "Verified product link. Walmart Restored price $536.12 on Nov 28, 2026, but the listing was out of stock.",
+    "priceNote": "",
+    "cpu": {
+      "model": "AMD Ryzen 5 7535HS",
+      "cores": 6,
+      "threads": 12,
+      "performanceCores": 6,
+      "efficiencyCores": 0,
+      "baseClockGHz": "unknown",
+      "boostClockGHz": 4.55,
+      "notes": "Official: 6 cores / 12 threads, boost up to 4.55 GHz. No NPU. Same model as the Best Buy refurbished listing."
+    },
+    "gpu": {
+      "model": "NVIDIA GeForce RTX 4050 Laptop",
+      "type": "discrete",
+      "vramGB": 6,
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "6GB VRAM as listed."
+    },
+    "ram": {
+      "amountGB": 16,
+      "type": "DDR5 (up to 32GB)",
+      "upgradeable": true,
+      "maxGB": 32,
+      "notes": "16GB DDR5 as listed; upgradable to 32GB on this model."
+    },
+    "storage": {
+      "sizeGB": 512,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "512GB as listed."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "Ryzen 5 7535HS has no NPU."
+    },
+    "display": {
+      "sizeInches": 15.6,
+      "resolution": "1920x1080 FHD",
+      "refreshHz": 144,
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "15.6-inch Full HD 144Hz."
+    },
+    "battery": {
+      "sizeWh": 57,
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "57Wh 4-cell (spec sheet / reviews for this model)."
+    },
+    "weightLbs": 4.6,
+    "weightKg": 2.1,
+    "ports": {
+      "thunderboltUsb4": "USB-C / USB4 (exact Thunderbolt branding unknown)",
+      "hdmi": "HDMI 2.1",
+      "sdCard": "unknown",
+      "other": "3x USB-A, Gigabit Ethernet, headset jack",
+      "wifi": "Wi-Fi 6"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "Same Nitro V 15, cheaper Restored — out of stock",
+    "bestQualities": [
+      "Same RTX 4050 6GB config as the Best Buy refurbished unit",
+      "Lower Restored price $536.12"
+    ],
+    "perfectFor": "The same laptop top-pick config at a lower Restored price — but it was out of stock on Nov 28.",
+    "pros": [
+      "Lower price than the in-stock Best Buy refurbished unit"
+    ],
+    "cons": [
+      "Out of stock on Nov 28",
+      "Refurbished / Restored",
+      "Only 6GB VRAM",
+      "No NPU"
+    ],
+    "hermesFit": "CUDA-capable 6GB VRAM; 16GB system RAM, upgradable to 32GB. Out of stock on Nov 28.",
+    "researchNotes": "Walmart Restored, out of stock on Nov 28. Same ANV15-41-R2Y3 config as the Best Buy refurbished listing.",
+    "rounds": [
+      "Nov 28 shopper list"
+    ],
+    "sources": [
+      "https://www.walmart.com/ip/14972268009"
+    ]
+  },
+  {
+    "id": "asus-v16-rtx3050-bestbuy",
+    "name": "ASUS V16 (Core 5 210H, RTX 3050 6GB, 8GB/512GB)",
+    "shortName": "ASUS V16 RTX 3050",
+    "brand": "ASUS",
+    "seller": "Best Buy",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.bestbuy.com/product/asus-v16-16-2k-gaming-laptop-intel-core-5-processor-210h-with-nvidia-geforce-rtx-3050-8gb-memory-512gb-ssd-black/JJGHGS624Z/sku/6683981",
+    "price": 649.99,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "live",
+    "priceDate": "2026-11-28",
+    "priceDateLabel": "Nov 28, 2026",
+    "priceConfidence": "verified-link",
+    "priceConfidenceNote": "Verified product link. New $649.99 at Best Buy SKU 6683981 on Nov 28, 2026. Best Buy's title says '8GB Memory' — that is system RAM, not VRAM. Shopper list: RTX 3050 6GB VRAM and 8GB DDR5.",
+    "priceNote": "",
+    "cpu": {
+      "model": "Intel Core 5 210H",
+      "cores": "unknown",
+      "threads": "unknown",
+      "performanceCores": "unknown",
+      "efficiencyCores": "unknown",
+      "baseClockGHz": "unknown",
+      "boostClockGHz": "unknown",
+      "notes": "Core 5 processor 210H as listed. Official core/thread counts were not copied into the shopper list."
+    },
+    "gpu": {
+      "model": "NVIDIA GeForce RTX 3050 Laptop",
+      "type": "discrete",
+      "vramGB": 6,
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "6GB VRAM per the shopper list. Do not read Best Buy's '8GB Memory' as VRAM."
+    },
+    "ram": {
+      "amountGB": 8,
+      "type": "DDR5",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "8GB DDR5 as listed. This is the weakest system-RAM config on the laptop shortlist."
+    },
+    "storage": {
+      "sizeGB": 512,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "512GB as listed."
+    },
+    "npu": {
+      "model": "unknown",
+      "tops": "unknown",
+      "notes": "NPU presence for the Core 5 210H was not confirmed here."
+    },
+    "display": {
+      "sizeInches": 16,
+      "resolution": "unknown",
+      "refreshHz": 144,
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "16-inch 144Hz. Best Buy title says 2K; exact pixel dimensions were not copied into the shopper list, so resolution is left unknown."
+    },
+    "battery": {
+      "sizeWh": 63,
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "63Wh (spec sheet for this model)."
+    },
+    "weightLbs": 4.3,
+    "weightKg": 1.95,
+    "ports": {
+      "thunderboltUsb4": "USB-C 3.2 Gen1 with DisplayPort and Power Delivery (not Thunderbolt; exact branding unknown)",
+      "hdmi": "HDMI 2.1 (FRL)",
+      "sdCard": "none",
+      "other": "2x USB-A 3.2 Gen1, combo audio jack, DC-in",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "Cheapest new laptop — but weak RAM",
+    "bestQualities": [
+      "Cheapest new laptop on the Nov 28 list ($649.99)",
+      "RTX 3050 6GB",
+      "16-inch 144Hz and HDMI 2.1"
+    ],
+    "perfectFor": "A cheap new CUDA laptop only if you can live with 8GB of system RAM. The shopper list flags this as weak.",
+    "pros": [
+      "Lowest new-laptop price on the Nov 28 list",
+      "HDMI 2.1 and a 144Hz 16-inch panel"
+    ],
+    "cons": [
+      "Only 8GB system RAM",
+      "Older RTX 3050 6GB",
+      "NPU unknown"
+    ],
+    "hermesFit": "CUDA-capable 6GB VRAM, but 8GB system RAM is tight even for 3B work with Cursor",
+    "researchNotes": "Cheapest new laptop on the Nov 28 shopper list, but called out as weak because of 8GB RAM.",
+    "rounds": [
+      "Nov 28 shopper list"
+    ],
+    "sources": [
+      "https://www.bestbuy.com/product/asus-v16-16-2k-gaming-laptop-intel-core-5-processor-210h-with-nvidia-geforce-rtx-3050-8gb-memory-512gb-ssd-black/JJGHGS624Z/sku/6683981"
+    ]
+  },
+  {
+    "id": "hp-victus-15-ebay",
+    "name": "HP Victus 15 (i5-13420H, RTX 4050, 16GB/512GB) — eBay refurbished",
+    "shortName": "Victus 15 eBay refurb",
+    "brand": "HP",
+    "seller": "eBay",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "refurbished",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": true,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.ebay.com/itm/226744942549",
+    "price": 649.45,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "catalog",
+    "priceDate": "2026-11-28",
+    "priceDateLabel": "Nov 28, 2026",
+    "priceConfidence": "search-snippet",
+    "priceConfidenceNote": "Search snippet only — the product page itself was not fully verified. Refurbished about $649.45 on eBay on Nov 28, 2026.",
+    "priceNote": "",
+    "cpu": {
+      "model": "Intel Core i5-13420H",
+      "cores": 8,
+      "threads": 12,
+      "performanceCores": 4,
+      "efficiencyCores": 4,
+      "baseClockGHz": "unknown",
+      "boostClockGHz": 4.6,
+      "notes": "Official: 8 cores (4P+4E) / 12 threads, boost up to 4.6 GHz. No NPU."
+    },
+    "gpu": {
+      "model": "NVIDIA GeForce RTX 4050 Laptop",
+      "type": "discrete",
+      "vramGB": 6,
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "6GB VRAM as listed."
+    },
+    "ram": {
+      "amountGB": 16,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "16GB as listed. Upgrade path unknown."
+    },
+    "storage": {
+      "sizeGB": 512,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "512GB as listed."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "13th-gen Intel H-series has no modern NPU."
+    },
+    "display": {
+      "sizeInches": 15,
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "15-inch class Victus 15; exact panel specs were not recorded."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": ""
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "Victus 15 refurbished — snippet-only price",
+    "bestQualities": [
+      "RTX 4050 6GB",
+      "16GB RAM",
+      "About $649.45 refurbished"
+    ],
+    "perfectFor": "A 16GB RTX 4050 laptop if the eBay listing still holds — the price comes from a search snippet only.",
+    "pros": [
+      "RTX 4050 6GB and 16GB RAM near $650"
+    ],
+    "cons": [
+      "Price is from a search snippet only",
+      "Refurbished",
+      "Display, battery, and weight unknown",
+      "No NPU"
+    ],
+    "hermesFit": "CUDA-capable 6GB VRAM; 16GB system RAM",
+    "researchNotes": "Refurbished about $649.45 on eBay. Search snippet only; page not fully verified.",
+    "rounds": [
+      "Nov 28 shopper list"
+    ],
+    "sources": [
+      "https://www.ebay.com/itm/226744942549"
+    ]
+  },
+  {
+    "id": "hp-victus-15-walmart",
+    "name": "HP Victus 15 (i5-13420H, RTX 4050, 16GB/512GB) — Walmart new",
+    "shortName": "Victus 15 Walmart new",
+    "brand": "HP",
+    "seller": "Walmart",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.walmart.com/ip/13987763030",
+    "price": 1025.0,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "live",
+    "priceDate": "2026-11-28",
+    "priceDateLabel": "Nov 28, 2026",
+    "priceConfidence": "verified-link",
+    "priceConfidenceNote": "Verified product link. New $1,025 at Walmart on Nov 28, 2026.",
+    "priceNote": "",
+    "cpu": {
+      "model": "Intel Core i5-13420H",
+      "cores": 8,
+      "threads": 12,
+      "performanceCores": 4,
+      "efficiencyCores": 4,
+      "baseClockGHz": "unknown",
+      "boostClockGHz": 4.6,
+      "notes": "Official: 8 cores (4P+4E) / 12 threads, boost up to 4.6 GHz. No NPU."
+    },
+    "gpu": {
+      "model": "NVIDIA GeForce RTX 4050 Laptop",
+      "type": "discrete",
+      "vramGB": 6,
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "6GB VRAM as listed."
+    },
+    "ram": {
+      "amountGB": 16,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "16GB as listed. Upgrade path unknown."
+    },
+    "storage": {
+      "sizeGB": 512,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "512GB as listed."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "13th-gen Intel H-series has no modern NPU."
+    },
+    "display": {
+      "sizeInches": 15,
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "15-inch class Victus 15; exact panel specs were not recorded."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": ""
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "Same Victus 15, new at $1,025",
+    "bestQualities": [
+      "New condition",
+      "RTX 4050 6GB",
+      "16GB / 512GB"
+    ],
+    "perfectFor": "The new-condition version of the Victus 15 — much more expensive than the eBay refurbished snippet.",
+    "pros": [
+      "New condition with a verified link"
+    ],
+    "cons": [
+      "$1,025 is far above the refurbished snippet price",
+      "Only 6GB VRAM",
+      "Display, battery, and weight unknown",
+      "No NPU"
+    ],
+    "hermesFit": "CUDA-capable 6GB VRAM; 16GB system RAM",
+    "researchNotes": "New $1,025 at Walmart on Nov 28. Same i5-13420H + RTX 4050 16/512 config as the eBay refurbished listing.",
+    "rounds": [
+      "Nov 28 shopper list"
+    ],
+    "sources": [
+      "https://www.walmart.com/ip/13987763030"
+    ]
+  },
+  {
+    "id": "lenovo-loq-15irh8-ebay",
+    "name": "Lenovo LOQ 15IRH8 (i5-13420H, RTX 3050, 16GB/512GB) — eBay certified refurbished",
+    "shortName": "LOQ 15IRH8 eBay refurb",
+    "brand": "Lenovo",
+    "seller": "eBay (vipoutlet)",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "refurbished",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": true,
+      "soldOut": true,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.ebay.com/itm/116224943912",
+    "price": 532.0,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "live",
+    "priceDate": "2026-11-28",
+    "priceDateLabel": "Nov 28, 2026",
+    "priceConfidence": "out-of-stock",
+    "priceConfidenceNote": "Certified refurbished $532 on eBay (seller vipoutlet) on Nov 28, 2026, out of stock.",
+    "priceNote": "",
+    "cpu": {
+      "model": "Intel Core i5-13420H",
+      "cores": 8,
+      "threads": 12,
+      "performanceCores": 4,
+      "efficiencyCores": 4,
+      "baseClockGHz": "unknown",
+      "boostClockGHz": 4.6,
+      "notes": "Official: 8 cores (4P+4E) / 12 threads, boost up to 4.6 GHz. No NPU."
+    },
+    "gpu": {
+      "model": "NVIDIA GeForce RTX 3050 Laptop",
+      "type": "discrete",
+      "vramGB": 6,
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "6GB VRAM as listed."
+    },
+    "ram": {
+      "amountGB": 16,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "16GB as listed."
+    },
+    "storage": {
+      "sizeGB": 512,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "512GB as listed."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "13th-gen Intel H-series has no modern NPU."
+    },
+    "display": {
+      "sizeInches": 15,
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "15-inch class LOQ; exact panel specs were not recorded."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": ""
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "Certified refurb LOQ — out of stock at $532",
+    "bestQualities": [
+      "Certified refurbished $532",
+      "16GB RAM",
+      "RTX 3050 6GB"
+    ],
+    "perfectFor": "A cheap certified-refurb CUDA laptop if it returns to stock. It was out of stock on Nov 28.",
+    "pros": [
+      "Low certified-refurb price with 16GB RAM"
+    ],
+    "cons": [
+      "Out of stock on Nov 28",
+      "Older RTX 3050 6GB",
+      "Display, battery, and weight unknown",
+      "No NPU"
+    ],
+    "hermesFit": "CUDA-capable 6GB VRAM; 16GB system RAM. Out of stock on Nov 28.",
+    "researchNotes": "Certified refurbished $532 from vipoutlet on eBay. Out of stock on Nov 28.",
+    "rounds": [
+      "Nov 28 shopper list"
+    ],
+    "sources": [
+      "https://www.ebay.com/itm/116224943912"
+    ]
+  },
+  {
+    "id": "dell-g15-5510-5511-ebay",
+    "name": "Dell G15 5510/5511 (RTX 3060 6GB, 2021 model) — eBay refurbished",
+    "shortName": "Dell G15 5510/5511",
+    "brand": "Dell",
+    "seller": "eBay",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "refurbished",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": true,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "",
+    "price": "unknown",
+    "priceMin": 599.99,
+    "priceMax": 619.99,
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "earlier",
+    "priceDate": "2026-11-28",
+    "priceDateLabel": "Nov 28, 2026",
+    "priceConfidence": "unverified",
+    "priceConfidenceNote": "Refurbished $599.99 to $619.99 on eBay on Nov 28, 2026. Unverified, no link. Shown as a price range with no single chart price.",
+    "priceNote": "",
+    "cpu": {
+      "model": "unknown",
+      "cores": "unknown",
+      "threads": "unknown",
+      "performanceCores": "unknown",
+      "efficiencyCores": "unknown",
+      "baseClockGHz": "unknown",
+      "boostClockGHz": "unknown",
+      "notes": "Exact CPU for the 5510 vs 5511 units on offer was not recorded."
+    },
+    "gpu": {
+      "model": "NVIDIA GeForce RTX 3060 Laptop",
+      "type": "discrete",
+      "vramGB": 6,
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "RTX 3060 6GB as listed. 2021-era laptop GPU."
+    },
+    "ram": {
+      "amountGB": "unknown",
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "System RAM was not recorded."
+    },
+    "storage": {
+      "sizeGB": "unknown",
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "Storage was not recorded."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "2021 Dell G15 Intel/AMD options do not have a modern NPU."
+    },
+    "display": {
+      "sizeInches": 15,
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "G15 15-inch class; exact panel for the units on offer is unknown."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": ""
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "2021 G15 with RTX 3060 — unverified eBay range",
+    "bestQualities": [
+      "RTX 3060 6GB",
+      "Refurbished around $600–$620"
+    ],
+    "perfectFor": "A 2021-era RTX 3060 laptop if a specific listing is confirmed. RAM, CPU, and a buy link are unknown.",
+    "pros": [
+      "Dedicated RTX 3060 6GB around $600"
+    ],
+    "cons": [
+      "Unverified, no link",
+      "2021-era machine",
+      "CPU, RAM, and storage unknown"
+    ],
+    "hermesFit": "CUDA-capable 6GB VRAM (2021). System RAM unknown. Listing unverified.",
+    "researchNotes": "2021 model. Refurbished $599.99–$619.99 on eBay, unverified, no link.",
+    "rounds": [
+      "Nov 28 shopper list"
+    ],
+    "sources": []
+  },
+  {
+    "id": "lenovo-loq-15-13450hx-bestbuy-refurb",
+    "name": "Lenovo LOQ 15 (i5-13450HX, RTX 5050) — Best Buy refurbished",
+    "shortName": "LOQ 15 13450HX BB refurb",
+    "brand": "Lenovo",
+    "seller": "Best Buy",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "refurbished",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": true,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "",
+    "price": 799.0,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "catalog",
+    "priceDate": "2026-11-28",
+    "priceDateLabel": "Nov 28, 2026",
+    "priceConfidence": "search-snippet",
+    "priceConfidenceNote": "Refurbished about $799 at Best Buy on Nov 28, 2026. Search snippet only; no verified product link.",
+    "priceNote": "",
+    "cpu": {
+      "model": "Intel Core i5-13450HX",
+      "cores": 10,
+      "threads": 16,
+      "performanceCores": 6,
+      "efficiencyCores": 4,
+      "baseClockGHz": "unknown",
+      "boostClockGHz": "unknown",
+      "notes": "Official: 10 cores (6P+4E) / 16 threads. Boost clock not recorded here."
+    },
+    "gpu": {
+      "model": "NVIDIA GeForce RTX 5050 Laptop",
+      "type": "discrete",
+      "vramGB": "unknown",
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "RTX 5050 as listed. VRAM was not stated on this shopper-list entry and is left unknown (a sibling listing, the Gigabyte A16, is 8GB)."
+    },
+    "ram": {
+      "amountGB": "unknown",
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "System RAM was not recorded on this shopper-list entry."
+    },
+    "storage": {
+      "sizeGB": "unknown",
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "Storage was not recorded on this shopper-list entry."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "13th-gen Intel HX has no modern NPU."
+    },
+    "display": {
+      "sizeInches": 15,
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "15-inch class LOQ; exact panel not recorded."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": ""
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "LOQ with RTX 5050, refurbished around $799",
+    "bestQualities": [
+      "RTX 5050",
+      "i5-13450HX 10-core / 16-thread",
+      "Refurbished about $799"
+    ],
+    "perfectFor": "A cheaper refurbished path to an RTX 5050 LOQ — price is from a search snippet only, and RAM/VRAM are unknown.",
+    "pros": [
+      "RTX 5050 at a sub-$800 refurbished snippet price",
+      "10-core HX CPU"
+    ],
+    "cons": [
+      "Search snippet only, no verified link",
+      "VRAM, RAM, and storage unknown",
+      "Refurbished"
+    ],
+    "hermesFit": "CUDA-capable RTX 5050; VRAM and system RAM unknown. Snippet-only price.",
+    "researchNotes": "Refurbished about $799 at Best Buy. Search snippet only. RAM, storage, and VRAM not given on this entry.",
+    "rounds": [
+      "Nov 28 shopper list"
+    ],
+    "sources": []
+  },
+  {
+    "id": "lenovo-loq-15-13450hx-new",
+    "name": "Lenovo LOQ 15 (i5-13450HX, RTX 5050) — new",
+    "shortName": "LOQ 15 13450HX new",
+    "brand": "Lenovo",
+    "seller": "unknown",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "",
+    "price": 999.99,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "catalog",
+    "priceDate": "2026-11-28",
+    "priceDateLabel": "Nov 28, 2026",
+    "priceConfidence": "unverified",
+    "priceConfidenceNote": "New $999.99 on Nov 28, 2026. No new-product link was given.",
+    "priceNote": "",
+    "cpu": {
+      "model": "Intel Core i5-13450HX",
+      "cores": 10,
+      "threads": 16,
+      "performanceCores": 6,
+      "efficiencyCores": 4,
+      "baseClockGHz": "unknown",
+      "boostClockGHz": "unknown",
+      "notes": "Official: 10 cores (6P+4E) / 16 threads. Boost clock not recorded here."
+    },
+    "gpu": {
+      "model": "NVIDIA GeForce RTX 5050 Laptop",
+      "type": "discrete",
+      "vramGB": "unknown",
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "RTX 5050 as listed. VRAM was not stated on this shopper-list entry and is left unknown."
+    },
+    "ram": {
+      "amountGB": "unknown",
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "System RAM was not recorded on this shopper-list entry."
+    },
+    "storage": {
+      "sizeGB": "unknown",
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "Storage was not recorded on this shopper-list entry."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "13th-gen Intel HX has no modern NPU."
+    },
+    "display": {
+      "sizeInches": 15,
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "15-inch class LOQ; exact panel not recorded."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": ""
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "Same LOQ RTX 5050, new at $999.99",
+    "bestQualities": [
+      "New condition",
+      "RTX 5050",
+      "i5-13450HX",
+      "$999.99"
+    ],
+    "perfectFor": "The new-condition version of the 13450HX + RTX 5050 LOQ. No product link was given.",
+    "pros": [
+      "New RTX 5050 LOQ at $999.99"
+    ],
+    "cons": [
+      "No product link",
+      "VRAM, RAM, and storage unknown"
+    ],
+    "hermesFit": "CUDA-capable RTX 5050; VRAM and system RAM unknown. No link.",
+    "researchNotes": "New $999.99. No new-product link was given. RAM, storage, and VRAM not given on this entry.",
+    "rounds": [
+      "Nov 28 shopper list"
+    ],
+    "sources": []
+  },
+  {
+    "id": "msi-cyborg-15-rtx5050-walmart",
+    "name": "MSI Cyborg 15 (2026) (i5-13420H, RTX 5050 8GB, 16GB/512GB)",
+    "shortName": "MSI Cyborg 15 RTX 5050",
+    "brand": "MSI",
+    "seller": "Walmart",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.walmart.com/ip/20071300256",
+    "price": 943.0,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "live",
+    "priceDate": "2026-11-28",
+    "priceDateLabel": "Nov 28, 2026",
+    "priceConfidence": "verified-link",
+    "priceConfidenceNote": "Verified product link. New $943 at Walmart on Nov 28, 2026. Shopper list calls this a 2026 Cyborg 15. The matching i5-13420H + RTX 5050 chassis is the C13W 13th-gen line; that model note is recorded here and is not treated as a confirmed 2026 official name.",
+    "priceNote": "",
+    "cpu": {
+      "model": "Intel Core i5-13420H",
+      "cores": 8,
+      "threads": 12,
+      "performanceCores": 4,
+      "efficiencyCores": 4,
+      "baseClockGHz": "unknown",
+      "boostClockGHz": 4.6,
+      "notes": "Official: 8 cores (4P+4E) / 12 threads, boost up to 4.6 GHz. No NPU."
+    },
+    "gpu": {
+      "model": "NVIDIA GeForce RTX 5050 Laptop",
+      "type": "discrete",
+      "vramGB": 8,
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "8GB VRAM as listed."
+    },
+    "ram": {
+      "amountGB": 16,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "16GB as listed."
+    },
+    "storage": {
+      "sizeGB": 512,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "512GB as listed."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "13th-gen Intel H-series has no modern NPU."
+    },
+    "display": {
+      "sizeInches": 15.6,
+      "resolution": "1920x1080 FHD",
+      "refreshHz": 144,
+      "colorAccuracy": "100% sRGB (C13W-class panel)",
+      "panel": "unknown",
+      "notes": "15.6-inch 1920×1080 144Hz 100% sRGB on the matching C13W-class chassis."
+    },
+    "battery": {
+      "sizeWh": 60,
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "60Wh 3-cell on the matching C13W-class chassis."
+    },
+    "weightLbs": 4.37,
+    "weightKg": 1.98,
+    "ports": {
+      "thunderboltUsb4": "USB-C 3.2 Gen2 with DisplayPort and Power Delivery (not confirmed as Thunderbolt)",
+      "hdmi": "HDMI 2.1",
+      "sdCard": "unknown",
+      "other": "2x USB-A 3.2 Gen2, RJ45, combo audio jack",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "New RTX 5050 8GB Cyborg at $943",
+    "bestQualities": [
+      "RTX 5050 8GB",
+      "16GB / 512GB",
+      "New $943 with a verified Walmart link",
+      "15.6-inch 144Hz FHD"
+    ],
+    "perfectFor": "A new 8GB RTX 5050 laptop under $1,000, with more VRAM than the RTX 4050 shortlist units.",
+    "pros": [
+      "Dedicated RTX 5050 8GB, new, under $1,000",
+      "Verified link"
+    ],
+    "cons": [
+      "No NPU",
+      "16GB / 512GB starting config",
+      "2026 naming vs C13W 13th-gen line is not independently reconfirmed"
+    ],
+    "hermesFit": "CUDA-capable 8GB VRAM; 16GB system RAM",
+    "researchNotes": "New $943 at Walmart on Nov 28. Shopper list labels it 2026; matching C13W 13th-gen line is noted above.",
+    "rounds": [
+      "Nov 28 shopper list"
+    ],
+    "sources": [
+      "https://www.walmart.com/ip/20071300256"
+    ]
+  },
+  {
+    "id": "acer-nitro-v14-anv14-61-bestbuy-refurb",
+    "name": "Acer Nitro V 14.5 ANV14-61 (Ryzen 7 8845HS, RTX 4050, 16GB/512GB) — Best Buy refurbished",
+    "shortName": "Nitro V 14.5 BB refurb",
+    "brand": "Acer",
+    "seller": "Best Buy",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "refurbished",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": true,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "",
+    "price": 729.99,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "catalog",
+    "priceDate": "2026-11-28",
+    "priceDateLabel": "Nov 28, 2026",
+    "priceConfidence": "page-404",
+    "priceConfidenceNote": "Refurbished about $729.99 at Best Buy on Nov 28, 2026, but the product page returned 404.",
+    "priceNote": "",
+    "cpu": {
+      "model": "AMD Ryzen 7 8845HS",
+      "cores": 8,
+      "threads": 16,
+      "performanceCores": 8,
+      "efficiencyCores": 0,
+      "baseClockGHz": 3.8,
+      "boostClockGHz": 5.1,
+      "notes": "Official: 8 cores / 16 threads, 3.8–5.1 GHz. 16 TOPS NPU."
+    },
+    "gpu": {
+      "model": "NVIDIA GeForce RTX 4050 Laptop",
+      "type": "discrete",
+      "vramGB": "unknown",
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "RTX 4050 as listed. VRAM was not stated on this shopper-list entry and is left unknown (the related Nitro V 15 R2Y3 is 6GB)."
+    },
+    "ram": {
+      "amountGB": 16,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "16GB as listed."
+    },
+    "storage": {
+      "sizeGB": 512,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "512GB as listed."
+    },
+    "npu": {
+      "model": "AMD XDNA (Ryzen AI)",
+      "tops": 16,
+      "notes": "AMD lists the 8845HS NPU at up to 16 TOPS."
+    },
+    "display": {
+      "sizeInches": 14.5,
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "14.5-inch class; exact panel specs were not recorded."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": ""
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "Nitro V 14.5 refurbished — Best Buy page 404",
+    "bestQualities": [
+      "Ryzen 7 8845HS 8-core with a 16 TOPS NPU",
+      "RTX 4050",
+      "16GB / 512GB",
+      "Refurbished about $729.99"
+    ],
+    "perfectFor": "A more compact Nitro with a stronger CPU than the V 15 — but the Best Buy page was 404 on Nov 28.",
+    "pros": [
+      "8-core 8845HS with a 16 TOPS NPU and a dedicated RTX 4050"
+    ],
+    "cons": [
+      "Best Buy product page was 404",
+      "No verified link",
+      "VRAM, display, battery, and weight unknown",
+      "Refurbished"
+    ],
+    "hermesFit": "CUDA-capable RTX 4050 (VRAM unknown) plus a 16 TOPS NPU; 16GB system RAM. Page was 404.",
+    "researchNotes": "Refurbished about $729.99 at Best Buy. Product page returned 404. No link kept.",
+    "rounds": [
+      "Nov 28 shopper list"
+    ],
+    "sources": []
+  },
+  {
+    "id": "acer-nitro-v14-anv14-61-new",
+    "name": "Acer Nitro V 14.5 ANV14-61 (Ryzen 7 8845HS, RTX 4050, 16GB/512GB) — new",
+    "shortName": "Nitro V 14.5 new",
+    "brand": "Acer",
+    "seller": "unknown",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "",
+    "price": "unknown",
+    "priceMin": 899.99,
+    "priceMax": 1099.99,
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "catalog",
+    "priceDate": "2026-11-28",
+    "priceDateLabel": "Nov 28, 2026",
+    "priceConfidence": "unverified",
+    "priceConfidenceNote": "New $899.99 to $1,099.99 on Nov 28, 2026. No product link was given. Shown as a price range with no single chart price.",
+    "priceNote": "",
+    "cpu": {
+      "model": "AMD Ryzen 7 8845HS",
+      "cores": 8,
+      "threads": 16,
+      "performanceCores": 8,
+      "efficiencyCores": 0,
+      "baseClockGHz": 3.8,
+      "boostClockGHz": 5.1,
+      "notes": "Official: 8 cores / 16 threads, 3.8–5.1 GHz. 16 TOPS NPU."
+    },
+    "gpu": {
+      "model": "NVIDIA GeForce RTX 4050 Laptop",
+      "type": "discrete",
+      "vramGB": "unknown",
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "RTX 4050 as listed. VRAM was not stated on this shopper-list entry and is left unknown."
+    },
+    "ram": {
+      "amountGB": 16,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "maxGB": "unknown",
+      "notes": "16GB as listed."
+    },
+    "storage": {
+      "sizeGB": 512,
+      "type": "unknown",
+      "upgradeable": "unknown",
+      "notes": "512GB as listed."
+    },
+    "npu": {
+      "model": "AMD XDNA (Ryzen AI)",
+      "tops": 16,
+      "notes": "AMD lists the 8845HS NPU at up to 16 TOPS."
+    },
+    "display": {
+      "sizeInches": 14.5,
+      "resolution": "unknown",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "unknown",
+      "notes": "14.5-inch class; exact panel specs were not recorded."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": ""
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "unknown",
+      "hdmi": "unknown",
+      "sdCard": "unknown",
+      "other": "unknown",
+      "wifi": "unknown"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "unknown",
+      "apps": []
+    },
+    "images": [],
+    "headline": "Same Nitro V 14.5, new in a $900–$1,100 range",
+    "bestQualities": [
+      "New condition",
+      "8845HS + RTX 4050",
+      "16GB / 512GB",
+      "Listed from $899.99 to $1,099.99"
+    ],
+    "perfectFor": "The new-condition version of the ANV14-61. No product link was given, and the price is a range.",
+    "pros": [
+      "New 8845HS + RTX 4050 laptop"
+    ],
+    "cons": [
+      "No product link",
+      "Price is a range",
+      "VRAM, display, battery, and weight unknown"
+    ],
+    "hermesFit": "CUDA-capable RTX 4050 (VRAM unknown) plus a 16 TOPS NPU; 16GB system RAM. No link.",
+    "researchNotes": "New $899.99–$1,099.99. No product link was given.",
+    "rounds": [
+      "Nov 28 shopper list"
+    ],
+    "sources": []
+  },
+  {
+    "id": "macbook-air-m2-13-walmart",
+    "name": "Apple MacBook Air M2 13.6\" (8GB/512GB) — Walmart Restored",
+    "shortName": "MacBook Air M2 13 Restored",
+    "brand": "Apple",
+    "seller": "Walmart",
+    "formFactor": "laptop",
+    "platform": "mac",
+    "condition": "refurbished",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": true,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.walmart.com/ip/1640006826",
+    "price": 703.89,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "live",
+    "priceDate": "2026-11-28",
+    "priceDateLabel": "Nov 28, 2026",
+    "priceConfidence": "verified-link",
+    "priceConfidenceNote": "Verified product link. Walmart Restored $703.89 on Nov 28, 2026.",
+    "priceNote": "",
+    "cpu": {
+      "model": "Apple M2",
+      "cores": 8,
+      "threads": "unknown",
+      "performanceCores": "unknown",
+      "efficiencyCores": "unknown",
+      "baseClockGHz": "unknown",
+      "boostClockGHz": "unknown",
+      "notes": "8-core CPU. Exact P/E split for this restored 8/512 unit follows the standard M2 8-core CPU; not independently re-verified on the Walmart page."
+    },
+    "gpu": {
+      "model": "Apple M2 GPU",
+      "type": "unified",
+      "vramGB": "unknown",
+      "vramType": "Unified memory",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": 8,
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "8GB unified memory is shared by CPU and GPU. The GPU is typically 8-core on 8GB M2 Air configs; that core count was not independently confirmed on this exact listing, so gpuCores is unknown."
+    },
+    "ram": {
+      "amountGB": 8,
+      "type": "Unified memory",
+      "upgradeable": false,
+      "maxGB": 8,
+      "notes": "8GB unified, not upgradeable."
+    },
+    "storage": {
+      "sizeGB": 512,
+      "type": "unknown",
+      "upgradeable": false,
+      "notes": "512GB. Not user-upgradeable."
+    },
+    "npu": {
+      "model": "Apple 16-core Neural Engine",
+      "tops": "unknown",
+      "notes": "M2 has a 16-core Neural Engine. TOPS is left unknown unless an official figure is printed for this listing."
+    },
+    "display": {
+      "sizeInches": 13.6,
+      "resolution": "2560x1664 Liquid Retina",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "Liquid Retina",
+      "notes": "13.6-inch 2560×1664 Liquid Retina (standard M2 Air 13)."
+    },
+    "battery": {
+      "sizeWh": 52.6,
+      "ratedLife": "Up to 18 hours video / 15 hours web (Apple, standard M2 Air 13)",
+      "ratedLifeHours": "unknown",
+      "notes": "52.6Wh (standard M2 Air 13)."
+    },
+    "weightLbs": 2.7,
+    "weightKg": 1.24,
+    "ports": {
+      "thunderboltUsb4": "2x Thunderbolt / USB 4",
+      "hdmi": "none",
+      "sdCard": "none",
+      "other": "MagSafe 3 charging. No HDMI and no SD card slot on the 13-inch Air.",
+      "wifi": "Wi-Fi and Bluetooth — exact versions not re-checked on this listing."
+    },
+    "cooling": "Fanless (standard M2 Air).",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "macOS",
+      "apps": []
+    },
+    "images": [],
+    "headline": "Restored M2 Air — no CUDA, 8GB unified",
+    "bestQualities": [
+      "Restored $703.89 with a verified Walmart link",
+      "13.6-inch Liquid Retina",
+      "512GB storage",
+      "Fanless and light (2.7 lb)"
+    ],
+    "perfectFor": "Everyday Mac work and light on-device AI. Not for LoRA training or CUDA gaming — there is no CUDA, and 8GB unified is tight for larger local models.",
+    "pros": [
+      "Light fanless Mac with 512GB storage at a Restored price"
+    ],
+    "cons": [
+      "Only 8GB unified memory",
+      "No CUDA — not for LoRA training or CUDA gaming",
+      "RAM and storage not upgradeable",
+      "Refurbished / Restored"
+    ],
+    "hermesFit": "No CUDA, so not for LoRA training or NVIDIA gaming. 8GB unified is tight even for small local models plus the OS.",
+    "researchNotes": "Walmart Restored $703.89 on Nov 28. No CUDA — not for LoRA training or gaming.",
+    "rounds": [
+      "Nov 28 shopper list"
+    ],
+    "sources": [
+      "https://www.walmart.com/ip/1640006826"
     ]
   }
 ]

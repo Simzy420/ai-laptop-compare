@@ -1,5 +1,5 @@
 /**
- * AI Laptop Compare
+ * AI Computer Compare
  *
  * laptops.json is a JSON array of laptop objects. Adding a laptop later should
  * only require a new object in that file — scores, ranks, color coding, charts,
@@ -7,15 +7,23 @@
  *
  * JSON schema (each item):
  *   id                string, unique slug
- *   example           boolean, true for placeholder machines (shows the banner)
- *   name, shortName, brand
+ *   name, shortName, brand, seller
+ *   formFactor        "laptop" | "mini-pc"
  *   platform          "windows" | "mac"
- *   buyUrl            string URL
- *   price             number (use the user-supplied price when the real list arrives)
+ *   condition         "new" | "refurbished" | "restored" | "barebone" | "unknown"
+ *   flags             { doNotBuy, barebone, refurbished, soldOut, preorder, mislabeled }
+ *   topPick           boolean; topPickLabel string
+ *   buyUrl            string URL or ""
+ *   price             number | "unknown"
+ *   priceMin, priceMax  numbers when only a range was recorded
  *   currency          "USD"
+ *   wasPrice          number | "unknown"  (prior list price, if recorded)
  *   onSale            boolean
  *   salePrice         number | "unknown"
- *   priceNote         string (use this to label example prices)
+ *   priceStatus       "live" | "catalog" | "earlier"
+ *   priceDate         "YYYY-MM-DD"; priceDateLabel e.g. "Nov 28, 2026"
+ *   priceConfidence   "verified-link" | "search-snippet" | "out-of-stock" | "page-404" | "unverified" | "catalog" | "live" | "url-not-reopened"
+ *   priceConfidenceNote, priceNote, researchNotes, hermesFit, rounds[]
  *   cpu               { model, cores, threads, performanceCores, efficiencyCores,
  *                       baseClockGHz, boostClockGHz, notes }
  *   gpu               { model, type: "discrete"|"unified", vramGB, vramType, gpuCores,
@@ -122,7 +130,9 @@
   const PALETTE = ["#3df0ff", "#b56bff", "#7dff6b", "#ff8a3d", "#ff4d9a", "#ffd84d", "#4d7dff"];
 
   const CHARTS = {};
+  let allLaptops = [];
   let laptops = [];
+  let formFilter = "all";
   let sortState = { key: "rank", dir: "asc" };
   let showcaseIndex = 0;
   let swipePointer = null;
@@ -145,16 +155,75 @@
       .replace(/"/g, "&quot;");
   }
 
+  function isUnified(laptop) {
+    return laptop.gpu && laptop.gpu.type === "unified";
+  }
+
+  function isMiniPc(laptop) {
+    return laptop.formFactor === "mini-pc";
+  }
+
   function gpuMemoryGB(laptop) {
-    if (laptop.platform === "mac") return num(laptop.gpu && laptop.gpu.unifiedMemoryGB);
+    if (isUnified(laptop)) return num(laptop.gpu && laptop.gpu.unifiedMemoryGB);
     return num(laptop.gpu && laptop.gpu.vramGB);
   }
 
   function ramGB(laptop) {
-    if (laptop.platform === "mac") {
+    if (isUnified(laptop)) {
       return num(laptop.gpu && laptop.gpu.unifiedMemoryGB) ?? num(laptop.ram && laptop.ram.amountGB);
     }
     return num(laptop.ram && laptop.ram.amountGB);
+  }
+
+  function flagsOf(l) {
+    return l.flags || {};
+  }
+
+  function isScoredCandidate(l) {
+    const f = flagsOf(l);
+    if (f.doNotBuy || f.barebone) return false;
+    const ram = ramGB(l);
+    if (ram == null || ram <= 0) return false;
+    return l._aiScore != null;
+  }
+
+  function priceHtml(laptop) {
+    const cur = laptop.currency;
+    let main;
+    if (laptop._price == null && !isUnknown(laptop.priceMin) && !isUnknown(laptop.priceMax)) {
+      main = formatMoney(num(laptop.priceMin), cur) + " – " + formatMoney(num(laptop.priceMax), cur);
+    } else {
+      main = formatMoney(laptop._price, cur);
+    }
+    const st = laptop.priceStatus || "";
+    const stLabel = st === "live" ? "Live" : st === "catalog" ? "Catalog" : st === "earlier" ? "Earlier" : st;
+    const date = laptop.priceDateLabel || laptop.priceDate || "";
+    const was = isUnknown(laptop.wasPrice) ? "" : " · was " + formatMoney(num(laptop.wasPrice), cur);
+    const conf = laptop.priceConfidenceNote || "";
+    const confClass = laptop.priceConfidence || "";
+    return { main, meta: `<span class="price-meta"><span class="${escapeHtml(st)} ${escapeHtml(confClass)}">${escapeHtml(stLabel)}</span>${date ? " · " + escapeHtml(date) : ""}${was}${conf ? "<br>" + escapeHtml(conf) : ""}${laptop.priceNote ? "<br>" + escapeHtml(laptop.priceNote) : ""}</span>` };
+  }
+
+  function buyButton(laptop, label) {
+    if (!laptop.buyUrl) return `<span class="muted">No listing link</span>`;
+    return `<a class="btn btn-primary buy-link" href="${escapeHtml(laptop.buyUrl)}" target="_blank" rel="noopener noreferrer">${label || "Buy / product page"}</a>`;
+  }
+
+  function flagPills(laptop, extra) {
+    const f = flagsOf(laptop);
+    const pills = [];
+    if (laptop.topPick) pills.push(`<span class="pill flag-top">${escapeHtml(laptop.topPickLabel || "Top pick")}</span>`);
+    if (f.doNotBuy) pills.push(`<span class="pill flag-dnb">Do not buy</span>`);
+    if (f.mislabeled) pills.push(`<span class="pill flag-dnb">Mislabeled</span>`);
+    if (f.barebone || laptop.condition === "barebone") pills.push(`<span class="pill flag-bare">Barebone</span>`);
+    if (f.refurbished || laptop.condition === "refurbished") pills.push(`<span class="pill flag-refurb">Refurbished</span>`);
+    if (laptop.condition === "restored") pills.push(`<span class="pill flag-refurb">Restored</span>`);
+    if (f.soldOut) pills.push(`<span class="pill flag-oos">Out of stock</span>`);
+    if (f.preorder) pills.push(`<span class="pill flag-pre">Preorder</span>`);
+    if (laptop.formFactor === "mini-pc") pills.push(`<span class="pill">Mini PC</span>`);
+    if (laptop.formFactor === "laptop") pills.push(`<span class="pill">Laptop</span>`);
+    if (extra) pills.push(extra);
+    return pills.join("");
   }
 
   function storageGB(laptop) {
@@ -196,6 +265,7 @@
   }
 
   function batteryScore(laptop) {
+    if (isMiniPc(laptop)) return null;
     const hours = num(laptop.battery && laptop.battery.ratedLifeHours);
     if (hours != null) return tierScore(hours, 6, 12, 18);
     const wh = num(laptop.battery && laptop.battery.sizeWh);
@@ -226,7 +296,9 @@
       weighted += s * SCORE_WEIGHTS[key];
       weightSum += SCORE_WEIGHTS[key];
     }
-    const score = weightSum === 0 ? null : Math.round(weighted / weightSum);
+    const known = Object.keys(SCORE_WEIGHTS).filter((key) => m[key] != null).length;
+    // Need at least 3 confirmed metrics so a single known field (e.g. 128GB RAM) cannot become a 100 overall.
+    const score = weightSum === 0 || known < 3 ? null : Math.round(weighted / weightSum);
     return { score, parts };
   }
 
@@ -241,7 +313,8 @@
       return new Intl.NumberFormat("en-US", {
         style: "currency",
         currency: currency || "USD",
-        maximumFractionDigits: 0,
+        minimumFractionDigits: Number.isInteger(n) ? 0 : 2,
+        maximumFractionDigits: 2,
       }).format(n);
     } catch {
       return "$" + n;
@@ -302,10 +375,11 @@
   }
 
   function recommendations(list) {
-    const scored = list.filter((l) => l._aiScore != null);
-    const top = [...scored].sort((a, b) => b._aiScore - a._aiScore || (a._price || 0) - (b._price || 0))[0] || null;
-    const macs = scored.filter((l) => l.platform === "mac").sort((a, b) => b._aiScore - a._aiScore);
+    const scored = list.filter(isScoredCandidate);
+    const top = [...scored].sort((a, b) => b._aiScore - a._aiScore || (a._price || Infinity) - (b._price || Infinity))[0] || null;
+    const macs = scored.filter((l) => l.platform === "mac" && isUnified(l)).sort((a, b) => b._aiScore - a._aiScore);
     const bestMac = macs[0] || null;
+    const bestLaptop = scored.filter((l) => l.formFactor === "laptop").sort((a, b) => b._aiScore - a._aiScore || (a._price || Infinity) - (b._price || Infinity))[0] || null;
 
     const withPrice = scored.filter((l) => l._price);
     let bestBudget = null;
@@ -315,13 +389,13 @@
         bestBudget = [...withPrice].filter((l) => l.id !== top.id).sort((a, b) => b._aiScore / b._price - a._aiScore / a._price)[0];
       }
     }
-    return { top, bestBudget, bestMac };
+    return { top, bestBudget, bestMac, bestLaptop };
   }
 
   function whyPick(laptop, kind, all) {
     if (!laptop) return "";
     const m = laptop._metrics;
-    const memLabel = laptop.platform === "mac" ? "unified memory" : "VRAM";
+    const memLabel = isUnified(laptop) ? "unified memory" : "VRAM";
     if (kind === "top") {
       return `${laptop.shortName} leads with an AI score of ${laptop._aiScore}/100. It has ${formatGb(m.gpuMemoryGB)} of ${memLabel} and ${formatGb(m.ramGB)} of system memory, which is what local models and AI video feel first.`;
     }
@@ -329,18 +403,51 @@
       return `Best score per dollar in this set (${laptop._aiScore} points at ${formatMoney(laptop._price, laptop.currency)}). ${laptop.headline}`;
     }
     if (kind === "mac") {
-      const otherMac = all.filter((l) => l.platform === "mac" && l.id !== laptop.id);
-      const extra = otherMac.length ? ` It outscores the other Mac${otherMac.length > 1 ? "s" : ""} on this list.` : "";
-      return `${laptop.shortName} is the strongest Mac here at ${laptop._aiScore}/100, with ${formatGb(m.gpuMemoryGB)} unified memory (shared).${extra}`;
+      const extra = " Memory is unified and shared.";
+      return `${laptop.shortName} is the strongest Mac in this view at ${laptop._aiScore}/100, with ${formatGb(m.gpuMemoryGB)} unified memory.${extra}`;
+    }
+    if (kind === "laptop") {
+      return `Highest AI score among laptops in this view (${laptop._aiScore}/100) at ${formatMoney(laptop._price, laptop.currency)}.`;
     }
     return "";
   }
 
-  function renderBanner(list) {
-    const banner = document.getElementById("example-banner");
-    const any = list.some((l) => l.example);
-    banner.hidden = !any;
-    document.body.classList.toggle("has-example", any);
+  function renderShortlist() {
+    const grid = document.getElementById("shortlist-grid");
+    const picks = allLaptops.filter((l) => l.topPick);
+    if (!picks.length) {
+      grid.innerHTML = "<p class='section-lead'>No shortlist picks are marked in the data.</p>";
+      return;
+    }
+    grid.innerHTML = picks
+      .map((l) => {
+        const pr = priceHtml(l);
+        return `
+      <article class="reco-card pick-1" data-open="${escapeHtml(l.id)}" role="button" tabindex="0">
+        <p class="reco-kicker">${escapeHtml(l.topPickLabel || "Top pick")}</p>
+        <h3>${escapeHtml(l.name)}</h3>
+        <div class="reco-meta">${flagPills(l)}<span class="pill score-orb">${l._aiScore ?? "—"}/100</span><span class="pill">${pr.main}</span></div>
+        <p>${escapeHtml(l.perfectFor || l.researchNotes || "")}</p>
+        <p class="price-note">${pr.meta}</p>
+      </article>`;
+      })
+      .join("");
+  }
+
+  function applyFilter() {
+    if (formFilter === "all") laptops = allLaptops;
+    else laptops = allLaptops.filter((l) => l.formFactor === formFilter);
+    showcaseIndex = 0;
+    const count = document.getElementById("filter-count");
+    if (count) count.textContent = laptops.length + (laptops.length === 1 ? " machine" : " machines");
+    document.querySelectorAll(".chip[data-filter]").forEach((b) => b.classList.toggle("on", b.dataset.filter === formFilter));
+    renderRecos(laptops);
+    const stage = document.getElementById("showcase-stage");
+    if (stage) renderShowcase(stage, false);
+    const fs = document.getElementById("swipe-fs");
+    if (fs && !fs.hidden) renderShowcase(fs, true);
+    renderCharts();
+    renderTable();
   }
 
   function renderRecos(list) {
@@ -350,7 +457,7 @@
       rec.top && {
         kind: "top",
         cls: "pick-1",
-        kicker: "#1 pick",
+        kicker: "Highest AI score",
         laptop: rec.top,
         why: whyPick(rec.top, "top", list),
       },
@@ -368,10 +475,17 @@
         laptop: rec.bestMac,
         why: whyPick(rec.bestMac, "mac", list),
       },
+      rec.bestLaptop && rec.bestLaptop.id !== (rec.top && rec.top.id) && {
+        kind: "laptop",
+        cls: "pick-budget",
+        kicker: "Best laptop score",
+        laptop: rec.bestLaptop,
+        why: whyPick(rec.bestLaptop, "laptop", list),
+      },
     ].filter(Boolean);
 
     if (!cards.length) {
-      grid.innerHTML = "<p class='section-lead'>No scored laptops yet.</p>";
+      grid.innerHTML = "<p class='section-lead'>No scored machines in this view.</p>";
       return;
     }
 
@@ -384,7 +498,7 @@
         <div class="reco-meta">
           <span class="pill score-orb">${c.laptop._aiScore ?? "—"}/100</span>
           <span class="pill">Rank #${c.laptop._rank}</span>
-          <span class="pill">${formatMoney(c.laptop._price, c.laptop.currency)}</span>
+          <span class="pill">${priceHtml(c.laptop).main}</span>
         </div>
         <p>${escapeHtml(c.why)}</p>
       </article>`
@@ -427,8 +541,14 @@
   }
 
   function placeholderPhoto(laptop, angle, index) {
-    const screen = index === 0 ? laptop.shortName : angle === "side" ? (displayVal(laptop.display && laptop.display.sizeInches) + '" display') : laptop.gpu.model;
-    const label = laptop.name + " · example photo placeholder";
+    const screen = index === 0
+      ? laptop.shortName
+      : isMiniPc(laptop)
+        ? displayVal(laptop.cpu && laptop.cpu.model, laptop.shortName)
+        : angle === "side"
+          ? (displayVal(laptop.display && laptop.display.sizeInches) + '" display')
+          : displayVal(laptop.gpu && laptop.gpu.model, laptop.shortName);
+    const label = laptop.name + " · photo placeholder";
     return `
       <div class="ph-photo" data-angle="${escapeHtml(angle)}">
         <p class="ph-brand">${escapeHtml(laptop.brand)}</p>
@@ -486,8 +606,7 @@
 
   function renderLaptopCard(laptop, index, total) {
     const m = laptop._metrics;
-    const priceLabel = formatMoney(laptop._price, laptop.currency);
-    const sale = laptop.onSale && !isUnknown(laptop.salePrice) ? `<span class="pill">On sale</span>` : "";
+    const pr = priceHtml(laptop);
     return `
       <article class="laptop-card ${index === showcaseIndex ? "active" : ""}" data-id="${escapeHtml(laptop.id)}">
         ${renderPhotoStage(laptop, 0)}
@@ -495,11 +614,10 @@
           <div class="reco-meta">
             <span class="pill">Rank #${laptop._rank}</span>
             <span class="pill score-orb">${laptop._aiScore ?? "—"} / 100</span>
-            ${laptop.example ? `<span class="pill">Example data</span>` : ""}
-            ${sale}
+            ${flagPills(laptop)}
           </div>
           <h3>${escapeHtml(laptop.headline || laptop.name)}</h3>
-          <p class="perfect"><strong>${escapeHtml(laptop.name)}</strong> — ${escapeHtml(laptop.perfectFor || "")}</p>
+          <p class="perfect"><strong>${escapeHtml(laptop.name)}</strong>${!isUnknown(laptop.seller) ? " · " + escapeHtml(laptop.seller) : ""} — ${escapeHtml(laptop.perfectFor || laptop.hermesFit || "")}</p>
           <ul class="qualities">
             ${(laptop.bestQualities || []).map((q) => `<li>${escapeHtml(q)}</li>`).join("")}
           </ul>
@@ -526,14 +644,15 @@
             <ul>${((laptop.preinstalled && laptop.preinstalled.apps) || []).map((a) => `<li>${escapeHtml(a)}</li>`).join("")}</ul>
           </div>
         </div>
+        ${laptop.hermesFit ? `<p class="perfect"><strong>Hermes fit:</strong> ${escapeHtml(laptop.hermesFit)}</p>` : ""}
         <div class="card-footer">
           <div class="price-block">
-            <span class="price">${priceLabel}</span>
-            <span class="price-note">${escapeHtml(laptop.priceNote || "")}</span>
+            <span class="price">${pr.main}</span>
+            ${pr.meta}
           </div>
           <div style="display:flex;gap:.5rem;flex-wrap:wrap">
             <button type="button" class="btn btn-ghost" data-open="${escapeHtml(laptop.id)}">Full specs</button>
-            <a class="btn btn-primary buy-link" href="${escapeHtml(laptop.buyUrl)}" target="_blank" rel="noopener noreferrer">Buy / product page</a>
+            ${buyButton(laptop)}
           </div>
         </div>
       </article>`;
@@ -549,13 +668,17 @@
         </div>
         <div class="swipe-controls">
           <button type="button" class="icon-btn" data-swipe="-1" aria-label="Previous laptop">‹</button>
-          <div class="progress-dots" role="tablist" aria-label="Laptops">
+          <div class="progress-dots" role="tablist" aria-label="Machines">
             ${laptops.map((l, i) => `<button type="button" class="${i === showcaseIndex ? "on" : ""}" data-go="${i}" aria-label="${escapeHtml(l.shortName)}"></button>`).join("")}
           </div>
+          <span class="muted">${showcaseIndex + 1} / ${total}</span>
           <button type="button" class="icon-btn" data-swipe="1" aria-label="Next laptop">›</button>
         </div>
       </div>`;
-    bindShowcase(into);
+    if (!into.dataset.boundShowcase) {
+      bindShowcase(into);
+      into.dataset.boundShowcase = "1";
+    }
     activateShowcaseCard(into);
   }
 
@@ -575,11 +698,9 @@
       if (!root.querySelector(".laptop-card")) return;
       activateShowcaseCard(root);
     });
-    const fs = document.getElementById("swipe-fs");
-    if (!fs.hidden) {
-      const label = fs.querySelector(".swipe-controls .muted");
-      if (label) label.textContent = `${showcaseIndex + 1} / ${laptops.length}`;
-    }
+    document.querySelectorAll(".showcase-stage .muted, #swipe-fs .muted").forEach((label) => {
+      if (label && label.closest(".swipe-controls")) label.textContent = `${showcaseIndex + 1} / ${laptops.length}`;
+    });
   }
 
   function stepPhoto(wrap, step, to) {
@@ -713,20 +834,23 @@
     }
   }
 
-  function barChart(canvasId, label, values) {
+  function barChart(canvasId, label, items, valueFn) {
     destroyChart(canvasId);
     const el = document.getElementById(canvasId);
     if (!el || !window.Chart) return;
+    const rows = items.filter((l) => valueFn(l) != null);
+    const wrap = el.parentElement;
+    if (wrap) wrap.style.height = Math.max(280, 48 + rows.length * 22) + "px";
     CHARTS[canvasId] = new Chart(el, {
       type: "bar",
       data: {
-        labels: laptops.map((l) => l.shortName),
+        labels: rows.map((l) => l.shortName),
         datasets: [
           {
             label,
-            data: values,
-            backgroundColor: laptops.map((l) => l._color + "cc"),
-            borderColor: laptops.map((l) => l._color),
+            data: rows.map(valueFn),
+            backgroundColor: rows.map((l) => l._color + "cc"),
+            borderColor: rows.map((l) => l._color),
             borderWidth: 1.5,
             borderRadius: 8,
           },
@@ -740,14 +864,16 @@
           tooltip: {
             callbacks: {
               label(ctx) {
-                return ctx.parsed.y == null ? "unknown" : `${ctx.dataset.label}: ${ctx.parsed.y}`;
+                const v = ctx.parsed.x;
+                return v == null ? "unknown" : `${ctx.dataset.label}: ${v}`;
               },
             },
           },
         },
+        indexAxis: "y",
         scales: {
-          x: { ticks: { maxRotation: 40, minRotation: 0, autoSkip: false, font: { size: 10 } } },
-          y: { beginAtZero: true, grid: { color: "rgba(255,255,255,0.06)" } },
+          y: { ticks: { autoSkip: false, font: { size: 10 } } },
+          x: { beginAtZero: true, grid: { color: "rgba(255,255,255,0.06)" } },
         },
       },
     });
@@ -756,39 +882,21 @@
   function renderCharts() {
     if (!window.Chart) return;
     chartDefaults();
-    barChart(
-      "chart-price",
-      "Price (USD)",
-      laptops.map((l) => l._price)
-    );
-    barChart(
-      "chart-vram",
-      "GPU memory (GB)",
-      laptops.map((l) => l._metrics.gpuMemoryGB)
-    );
-    barChart(
-      "chart-ram",
-      "RAM (GB)",
-      laptops.map((l) => l._metrics.ramGB)
-    );
-    barChart(
-      "chart-storage",
-      "Storage (GB)",
-      laptops.map((l) => l._metrics.storageGB)
-    );
-    barChart(
-      "chart-tops",
-      "NPU TOPS",
-      laptops.map((l) => l._metrics.npuTops)
-    );
+    barChart("chart-price", "Price (USD)", laptops.filter((l) => l._price != null), (l) => l._price);
+    barChart("chart-vram", "GPU memory (GB)", laptops, (l) => l._metrics.gpuMemoryGB);
+    barChart("chart-ram", "RAM (GB)", laptops, (l) => l._metrics.ramGB);
+    barChart("chart-storage", "Storage (GB)", laptops, (l) => l._metrics.storageGB);
+    barChart("chart-tops", "NPU TOPS", laptops, (l) => l._metrics.npuTops);
 
     destroyChart("chart-radar");
     const radar = document.getElementById("chart-radar");
+    let radarSet = laptops.filter(isScoredCandidate).sort((a, b) => (b._aiScore || 0) - (a._aiScore || 0));
+    if (radarSet.length > 12) radarSet = radarSet.slice(0, 12);
     CHARTS["chart-radar"] = new Chart(radar, {
       type: "radar",
       data: {
         labels: ["GPU memory", "CPU", "RAM", "Storage", "Battery", "Portability"],
-        datasets: laptops.map((l) => ({
+        datasets: radarSet.map((l) => ({
           label: l.shortName,
           data: [
             l._parts.gpuMemoryGB,
@@ -823,10 +931,11 @@
 
     destroyChart("chart-value");
     const value = document.getElementById("chart-value");
+    const valued = laptops.filter((l) => l._price != null && l._aiScore != null);
     CHARTS["chart-value"] = new Chart(value, {
       type: "scatter",
       data: {
-        datasets: laptops.map((l) => ({
+        datasets: valued.map((l) => ({
           label: l.shortName,
           data: [{ x: l._price, y: l._aiScore }],
           backgroundColor: l._color,
@@ -843,7 +952,7 @@
           tooltip: {
             callbacks: {
               label(ctx) {
-                const l = laptops[ctx.datasetIndex];
+                const l = valued[ctx.datasetIndex];
                 return `${l.shortName}: ${formatMoney(l._price, l.currency)}, score ${l._aiScore ?? "—"}`;
               },
             },
@@ -868,8 +977,11 @@
   const TABLE_COLS = [
     { key: "rank", label: "Rank", sort: (l) => l._rank },
     { key: "score", label: "AI score", sort: (l) => l._aiScore ?? -1, render: (l) => cellScore(l._aiScore) },
-    { key: "name", label: "Laptop", sort: (l) => l.name.toLowerCase(), render: (l) => `<strong>${escapeHtml(l.shortName)}</strong><div class="muted">${escapeHtml(l.brand)}</div>` },
-    { key: "price", label: "Price", sort: (l) => l._price ?? Infinity, render: (l) => `${formatMoney(l._price, l.currency)}${l.onSale ? "<div class='muted'>On sale</div>" : ""}${l.priceNote ? `<div class='muted'>${escapeHtml(l.priceNote)}</div>` : ""}` },
+    { key: "flags", label: "Flags", sort: (l) => (flagsOf(l).doNotBuy ? 0 : flagsOf(l).barebone ? 1 : l.topPick ? 3 : 2), render: (l) => flagPills(l) },
+    { key: "form", label: "Form", sort: (l) => l.formFactor || "", render: (l) => escapeHtml(l.formFactor === "mini-pc" ? "Mini PC" : l.formFactor === "laptop" ? "Laptop" : displayVal(l.formFactor)) },
+    { key: "name", label: "Machine", sort: (l) => l.name.toLowerCase(), render: (l) => `<strong>${escapeHtml(l.shortName)}</strong><div class="muted">${escapeHtml(l.brand)}${!isUnknown(l.seller) ? " · " + escapeHtml(l.seller) : ""}</div>` },
+    { key: "price", label: "Price", sort: (l) => l._price ?? (num(l.priceMin) ?? Infinity), render: (l) => { const pr = priceHtml(l); return `${pr.main}${pr.meta}`; } },
+    { key: "priceStatus", label: "Price type", sort: (l) => l.priceStatus || "", render: (l) => escapeHtml((l.priceStatus || "unknown") + (l.priceDateLabel ? " · " + l.priceDateLabel : "")) },
     { key: "cpu", label: "CPU", sort: (l) => (l.cpu && l.cpu.model) || "", render: (l) => escapeHtml(displayVal(l.cpu && l.cpu.model)) },
     { key: "cores", label: "Cores / threads", sort: (l) => cpuCores(l) ?? -1, metric: "cpuCores", render: (l) => `${displayVal(l.cpu && l.cpu.cores)} / ${displayVal(l.cpu && l.cpu.threads)}` },
     { key: "boost", label: "Boost", sort: (l) => num(l.cpu && l.cpu.boostClockGHz) ?? -1, render: (l) => (isUnknown(l.cpu && l.cpu.boostClockGHz) ? "<span class='cell-unknown'>unknown</span>" : l.cpu.boostClockGHz + " GHz") },
@@ -889,7 +1001,7 @@
   ];
 
   function gpuMemLabel(l) {
-    if (l.platform === "mac") {
+    if (isUnified(l)) {
       const g = gpuMemoryGB(l);
       return g == null ? "unknown" : `${formatGb(g)} unified (shared)`;
     }
@@ -903,7 +1015,7 @@
     const g = ramGB(l);
     if (g == null) return "unknown";
     const typ = l.ram && !isUnknown(l.ram.type) ? " " + l.ram.type : "";
-    const shared = l.platform === "mac" ? " (shared)" : "";
+    const shared = isUnified(l) ? " (shared)" : "";
     return formatGb(g) + typ + shared;
   }
 
@@ -915,11 +1027,14 @@
   }
 
   function displayLabel(l) {
+    if (isMiniPc(l)) return "n/a";
     const d = l.display || {};
+    if (isUnknown(d.sizeInches) && isUnknown(d.resolution)) return "unknown";
     return `${displayVal(d.sizeInches)}" ${displayVal(d.resolution)} ${isUnknown(d.refreshHz) ? "" : d.refreshHz + "Hz"} ${displayVal(d.colorAccuracy, "")}`.trim();
   }
 
   function batteryLabel(l) {
+    if (isMiniPc(l)) return "n/a";
     const b = l.battery || {};
     const wh = isUnknown(b.sizeWh) ? "unknown Wh" : b.sizeWh + " Wh";
     const life = isUnknown(b.ratedLife) ? "" : " · " + b.ratedLife;
@@ -932,12 +1047,13 @@
   }
 
   function cellScore(score) {
-    if (score == null) return `<span class="cell-unknown">unknown</span>`;
+    if (score == null) return `<span class="cell-unknown" title="An overall score is only published when at least three of the five metrics are known">—</span>`;
     const cls = score >= 75 ? "cell-green" : score >= 50 ? "cell-yellow" : "cell-red";
     return `<span class="${cls}">${score}</span>`;
   }
 
   function cellClassFor(col, laptop) {
+    if ((col.key === "display" || col.key === "battery") && isMiniPc(laptop)) return "cell-na";
     if (col.metric) {
       const spec = TIERS[col.metric];
       const v = laptop._metrics[col.metric];
@@ -952,7 +1068,7 @@
       <span><i class="swatch green"></i>Meets recommended or better</span>
       <span><i class="swatch yellow"></i>Meets minimum, below recommended</span>
       <span><i class="swatch red"></i>Below minimum</span>
-      <span><i class="swatch gray"></i>Unknown (excluded from score)</span>`;
+      <span><i class="swatch gray"></i>Unknown (excluded from score) or n/a on mini PCs</span>`;
 
     const rows = [...laptops].sort((a, b) => {
       const col = TABLE_COLS.find((c) => c.key === sortState.key) || TABLE_COLS[0];
@@ -989,7 +1105,7 @@
   }
 
   function openDetail(id) {
-    const laptop = laptops.find((l) => l.id === id);
+    const laptop = allLaptops.find((l) => l.id === id) || laptops.find((l) => l.id === id);
     if (!laptop) return;
     const m = laptop._metrics;
     const el = document.getElementById("detail");
@@ -1001,23 +1117,28 @@
       <div class="detail-shell">
         <div class="detail-head">
           <div>
-            ${laptop.example ? `<p class="reco-kicker">Example data</p>` : ""}
             <p class="reco-kicker">Rank #${laptop._rank} · AI score ${laptop._aiScore ?? "—"} / 100</p>
             <h2>${escapeHtml(laptop.name)}</h2>
+            <div class="reco-meta">${flagPills(laptop)}</div>
             <p class="perfect">${escapeHtml(laptop.perfectFor || "")}</p>
+            ${laptop.hermesFit ? `<p class="perfect"><strong>Hermes fit:</strong> ${escapeHtml(laptop.hermesFit)}</p>` : ""}
+            ${laptop.researchNotes ? `<p class="perfect">${escapeHtml(laptop.researchNotes)}</p>` : ""}
           </div>
           <button type="button" class="btn btn-ghost close-btn" data-close-detail>Close</button>
         </div>
         ${renderPhotoStage(laptop, 0)}
         <div class="card-footer" style="margin-top:0">
           <div class="price-block">
-            <span class="price">${formatMoney(laptop._price, laptop.currency)}</span>
-            <span class="price-note">${escapeHtml(laptop.priceNote || "")}${laptop.onSale ? " · On sale" : ""}</span>
+            <span class="price">${priceHtml(laptop).main}</span>
+            ${priceHtml(laptop).meta}
           </div>
-          <a class="btn btn-primary buy-link" href="${escapeHtml(laptop.buyUrl)}" target="_blank" rel="noopener noreferrer">Buy / product page</a>
+          ${buyButton(laptop)}
         </div>
         <h3>All specs</h3>
         <dl class="spec-grid">
+          ${specItem("Form factor", laptop.formFactor === "mini-pc" ? "Mini PC" : laptop.formFactor === "laptop" ? "Laptop" : displayVal(laptop.formFactor))}
+          ${specItem("Condition", displayVal(laptop.condition))}
+          ${specItem("Seller", displayVal(laptop.seller, "—"))}
           ${specItem("CPU", laptop.cpu.model)}
           ${specItem("Cores / threads", cpuThreads)}
           ${specItem("Clock", clocks)}
@@ -1032,9 +1153,9 @@
           ${specItem("Storage", storageLabel(laptop), "cell-" + tierClass(m.storageGB, TIERS.storageGB))}
           ${specItem("Storage upgradable", yesNo(laptop.storage.upgradeable))}
           ${specItem("NPU", `${displayVal(laptop.npu.model)} · ${m.npuTops == null ? "unknown" : m.npuTops + " TOPS"}`, "cell-" + tierClass(m.npuTops, TIERS.npuTops))}
-          ${specItem("Display", displayLabel(laptop))}
-          ${specItem("Panel", displayVal(laptop.display.panel))}
-          ${specItem("Battery", batteryLabel(laptop))}
+          ${specItem("Display", displayLabel(laptop), isMiniPc(laptop) ? "cell-na" : "")}
+          ${specItem("Panel", isMiniPc(laptop) ? "n/a" : displayVal(laptop.display && laptop.display.panel), isMiniPc(laptop) ? "cell-na" : "")}
+          ${specItem("Battery", batteryLabel(laptop), isMiniPc(laptop) ? "cell-na" : "")}
           ${specItem("Weight", isUnknown(laptop.weightLbs) ? "unknown" : `${laptop.weightLbs} lb / ${displayVal(laptop.weightKg)} kg`)}
           ${specItem("Thunderbolt / USB4", displayVal(laptop.ports.thunderboltUsb4))}
           ${specItem("HDMI", displayVal(laptop.ports.hdmi))}
@@ -1051,7 +1172,7 @@
         <ul>${(laptop.preinstalled.apps || []).map((a) => `<li>${escapeHtml(a)}</li>`).join("")}</ul>
         <h3>Versus AI tiers</h3>
         <div class="chart-wrap"><canvas id="chart-detail-tiers"></canvas></div>
-        <h3>Versus the other laptops</h3>
+        <h3>Versus the other machines in this view</h3>
         <div class="chart-wrap"><canvas id="chart-detail-vs"></canvas></div>
         <div class="procon">
           <div class="pros"><h3>Pros for AI work</h3><ul>${(laptop.pros || []).map((p) => `<li>${escapeHtml(p)}</li>`).join("")}</ul></div>
@@ -1150,6 +1271,12 @@
   }
 
   function bindGlobal() {
+    document.querySelectorAll(".chip[data-filter]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        formFilter = btn.dataset.filter;
+        applyFilter();
+      });
+    });
     document.getElementById("btn-fullscreen").addEventListener("click", openFullscreen);
 
     document.body.addEventListener("click", (e) => {
@@ -1206,17 +1333,15 @@
       if (!res.ok) throw new Error("Failed to load laptops.json (" + res.status + ")");
       const data = await res.json();
       if (!Array.isArray(data)) throw new Error("laptops.json must be a JSON array");
-      laptops = assignRanks(enrich(data));
+      allLaptops = assignRanks(enrich(data));
+      laptops = allLaptops;
     } catch (err) {
-      document.getElementById("reco-grid").innerHTML = `<p class="section-lead">Could not load laptop data. Serve this folder over HTTP (for example <code>python3 -m http.server</code>) so <code>laptops.json</code> can be fetched. ${escapeHtml(err.message)}</p>`;
+      document.getElementById("reco-grid").innerHTML = `<p class="section-lead">Could not load machine data. Serve this folder over HTTP (for example <code>python3 -m http.server</code>) so <code>laptops.json</code> can be fetched. ${escapeHtml(err.message)}</p>`;
       return;
     }
-    renderBanner(laptops);
-    renderRecos(laptops);
-    renderShowcase(document.getElementById("showcase-stage"), false);
-    renderCharts();
-    renderTable();
+    renderShortlist();
     bindGlobal();
+    applyFilter();
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);

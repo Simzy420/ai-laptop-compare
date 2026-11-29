@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#07070c" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="description" content="Compare laptops for local AI models, AI agents, and AI video work — Windows NVIDIA and Mac Apple Silicon, side by side." />
-  <title>AI Laptop Compare</title>
+  <meta name="description" content="Compare laptops and mini PCs for local AI models, Hermes agents, and AI video work — Windows and Mac, side by side." />
+  <title>AI Computer Compare</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -23,16 +23,12 @@
     <div class="bg-glow bg-glow-b"></div>
   </div>
 
-  <div id="example-banner" class="example-banner" hidden>
-    Example laptops — real list coming soon
-  </div>
-
   <header class="topbar">
     <div class="brand">
       <span class="brand-mark" aria-hidden="true">AI</span>
       <div>
-        <h1>AI Laptop Compare</h1>
-        <p class="tagline">Agents, local models, and AI video — Windows vs Mac, fairly scored.</p>
+        <h1>AI Computer Compare</h1>
+        <p class="tagline">Hermes, local models, and AI video — laptops and mini PCs, scored on the same tiers.</p>
       </div>
     </div>
     <nav class="toc" aria-label="Page sections">
@@ -45,15 +41,26 @@
   </header>
 
   <main>
+    <div class="filter-bar" role="group" aria-label="Form factor filter">
+      <span class="filter-label">Show</span>
+      <button type="button" class="chip on" data-filter="all">All</button>
+      <button type="button" class="chip" data-filter="laptop">Laptops</button>
+      <button type="button" class="chip" data-filter="mini-pc">Mini PCs</button>
+      <span id="filter-count" class="filter-count"></span>
+    </div>
+
     <section id="picks" class="section">
-      <h2>Recommendations</h2>
-      <p class="section-lead">Scores are computed from the JSON specs against the AI requirement tiers. Unknown values are left out of a laptop’s score so they don’t invent performance.</p>
+      <h2>Shortlist top picks</h2>
+      <p class="section-lead">Marked from Casey’s Nov 26–28, 2026 research (America/Boise): the cheap Hermes sweet spot, the 16GB floor, the mid-budget 32GB Windows box, and the top laptop pick. Prices below are as recorded on those dates — nothing was added to a cart.</p>
+      <div id="shortlist-grid" class="reco-grid"></div>
+      <h2 class="subhead">Highest AI scores in this view</h2>
+      <p class="section-lead">These are computed from the JSON specs against the AI requirement tiers. Barebones, do-not-buy listings, and machines with no installed RAM are left out. Unknown values are left out of a machine’s score so they don’t invent performance.</p>
       <div id="reco-grid" class="reco-grid"></div>
     </section>
 
     <section id="needs" class="section">
       <h2>What you need for AI</h2>
-      <p class="section-lead">Three tiers for running AI agents, local models, and AI video. Color coding on the dashboard uses the same thresholds.</p>
+      <p class="section-lead">Three tiers for running AI agents, local models, and AI video. Color coding on the dashboard uses the same thresholds. For Hermes plus Cursor specifically, official Nous docs list 8GB RAM and 4 CPU cores as the minimum for 3B-class models, and 32GB RAM with 8-plus cores as recommended for 27B-plus models. A GPU is not required, but an Nvidia card with 8GB-plus VRAM helps a lot.</p>
       <div id="tier-panel" class="tier-panel"></div>
     </section>
 
@@ -61,7 +68,7 @@
       <div class="section-head">
         <div>
           <h2>Swipe showcase</h2>
-          <p class="section-lead">Swipe the card, use the arrows, or press ← →. Tap a card or “Full specs” for the drill-down.</p>
+          <p class="section-lead">Swipe the card, use the arrows, or press ← →. Tap a card or “Full specs” for the drill-down. The filter above limits which machines appear here.</p>
         </div>
         <button type="button" id="btn-fullscreen" class="btn btn-ghost">Full screen</button>
       </div>
@@ -70,13 +77,13 @@
 
     <section id="charts" class="section">
       <h2>Charts</h2>
-      <p class="section-lead">Bars use the same numbers as the table. Macs show unified memory in both the VRAM and RAM charts, labeled as shared.</p>
+      <p class="section-lead">Bars follow the current filter. Macs show unified memory in both the VRAM and RAM charts, labeled as shared. Mini PCs have no built-in display or battery — those fields are n/a, not guessed. Listings with only a price range are omitted from the price and value charts. The radar shows up to the 12 highest-scoring machines in the current filter (barebones and do-not-buy listings are left out).</p>
       <div class="chart-grid">
-        <figure class="chart-card"><figcaption>Price</figcaption><div class="chart-wrap"><canvas id="chart-price"></canvas></div></figure>
-        <figure class="chart-card"><figcaption>GPU VRAM / unified memory (GB)</figcaption><div class="chart-wrap"><canvas id="chart-vram"></canvas></div></figure>
-        <figure class="chart-card"><figcaption>System RAM / unified memory (GB)</figcaption><div class="chart-wrap"><canvas id="chart-ram"></canvas></div></figure>
-        <figure class="chart-card"><figcaption>Storage (GB)</figcaption><div class="chart-wrap"><canvas id="chart-storage"></canvas></div></figure>
-        <figure class="chart-card"><figcaption>NPU / AI TOPS</figcaption><div class="chart-wrap"><canvas id="chart-tops"></canvas></div></figure>
+        <figure class="chart-card"><figcaption>Price</figcaption><div class="chart-wrap chart-wrap-tall"><canvas id="chart-price"></canvas></div></figure>
+        <figure class="chart-card"><figcaption>GPU VRAM / unified memory (GB)</figcaption><div class="chart-wrap chart-wrap-tall"><canvas id="chart-vram"></canvas></div></figure>
+        <figure class="chart-card"><figcaption>System RAM / unified memory (GB)</figcaption><div class="chart-wrap chart-wrap-tall"><canvas id="chart-ram"></canvas></div></figure>
+        <figure class="chart-card"><figcaption>Storage (GB)</figcaption><div class="chart-wrap chart-wrap-tall"><canvas id="chart-storage"></canvas></div></figure>
+        <figure class="chart-card"><figcaption>NPU / AI TOPS</figcaption><div class="chart-wrap chart-wrap-tall"><canvas id="chart-tops"></canvas></div></figure>
       </div>
       <div class="chart-grid chart-grid-wide">
         <figure class="chart-card"><figcaption>Balance radar — GPU, CPU, RAM, storage, battery, portability</figcaption><div class="chart-wrap chart-wrap-radar"><canvas id="chart-radar"></canvas></div></figure>
@@ -88,7 +95,7 @@
       <div class="section-head">
         <div>
           <h2>Comparison table</h2>
-          <p class="section-lead">Click any column to sort. Green meets recommended or better, yellow meets minimum, red is below minimum, gray is unknown. Click a row for full details.</p>
+          <p class="section-lead">Click any column to sort. Green meets recommended or better, yellow meets minimum, red is below minimum, gray is unknown, and n/a is used for display and battery on mini PCs. Click a row for full details. Live prices were read on the product page on the date shown; catalog means a store index listed the price but the product-page fetch hid it.</p>
         </div>
       </div>
       <div id="legend" class="legend"></div>
@@ -99,10 +106,10 @@
   </main>
 
   <footer class="footer">
-    <p>Data lives in <code>laptops.json</code>. Add a laptop there — scores, colors, charts, and ranks update automatically. Unconfirmed specs must be the string <code>unknown</code>, never a guess.</p>
+    <p>Data lives in <code>laptops.json</code>. Add a machine there — scores, colors, charts, and ranks update automatically. Unconfirmed specs must be the string <code>unknown</code>, never a guess. Shortlist compiled Nov 26–28, 2026 (America/Boise). Nothing was purchased or added to a cart.</p>
   </footer>
 
-  <div id="swipe-fs" class="overlay" hidden role="dialog" aria-modal="true" aria-label="Laptop showcase"></div>
-  <div id="detail" class="overlay" hidden role="dialog" aria-modal="true" aria-label="Laptop details"></div>
+  <div id="swipe-fs" class="overlay" hidden role="dialog" aria-modal="true" aria-label="Computer showcase"></div>
+  <div id="detail" class="overlay" hidden role="dialog" aria-modal="true" aria-label="Computer details"></div>
 </body>
 </html>

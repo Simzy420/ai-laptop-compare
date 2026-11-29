@@ -1,0 +1,622 @@
+[
+  {
+    "id": "asus-rog-strix-scar-18-2026-rtx5090",
+    "example": true,
+    "name": "ASUS ROG Strix SCAR 18 (2026)",
+    "shortName": "SCAR 18 5090",
+    "brand": "ASUS",
+    "platform": "windows",
+    "buyUrl": "https://rog.asus.com/us/laptops/rog-strix/rog-strix-scar-18-2026/",
+    "price": 4499,
+    "currency": "USD",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceNote": "Example price — not a live listing",
+    "cpu": {
+      "model": "Intel Core Ultra 9 Processor 290HX Plus",
+      "cores": 24,
+      "threads": 24,
+      "performanceCores": 8,
+      "efficiencyCores": 16,
+      "baseClockGHz": 2.7,
+      "boostClockGHz": 5.5,
+      "notes": "36MB cache; 8 P-cores + 16 E-cores"
+    },
+    "gpu": {
+      "model": "NVIDIA GeForce RTX 5090 Laptop GPU",
+      "type": "discrete",
+      "vramGB": 24,
+      "vramType": "GDDR7",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": 175,
+      "gpuAiTops": 1824,
+      "notes": "ROG Boost 1647MHz at 175W max TGP (150W + 25W Dynamic Boost, +50MHz OC)"
+    },
+    "ram": {
+      "amountGB": 64,
+      "type": "DDR5-6400 SO-DIMM",
+      "upgradeable": true,
+      "maxGB": 128,
+      "notes": "32GB × 2; two SO-DIMM slots, tool-less access"
+    },
+    "storage": {
+      "sizeGB": 4096,
+      "type": "PCIe 4.0 NVMe M.2 SSD (RAID 0)",
+      "upgradeable": true,
+      "notes": "2TB + 2TB; manufacturer lists up to 8TB (4TB + 4TB) PCIe 5.0 RAID 0"
+    },
+    "npu": {
+      "model": "Intel AI Boost",
+      "tops": 13,
+      "notes": "CPU NPU only. GPU separately advertises 1824 AI TOPS."
+    },
+    "display": {
+      "sizeInches": 18,
+      "resolution": "3840 x 2400",
+      "refreshHz": 240,
+      "colorAccuracy": "100% DCI-P3, Pantone Validated",
+      "panel": "ROG Nebula HDR Mini LED, 500 nits SDR / 1600 nits HDR peak, 2000+ dimming zones, 3ms, G-SYNC, Dolby Vision",
+      "notes": ""
+    },
+    "battery": {
+      "sizeWh": 90,
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "90WHrs, 4S1P 4-cell Li-ion; USB-C Power Delivery up to 100W"
+    },
+    "weightLbs": 8.22,
+    "weightKg": 3.73,
+    "ports": {
+      "thunderboltUsb4": "2x Thunderbolt 5 USB-C (DisplayPort 2.1, Power Delivery 3.1, G-SYNC)",
+      "hdmi": "1x HDMI 2.1 FRL",
+      "sdCard": "none",
+      "other": "3x USB 3.2 Gen 2 Type-A, 1x 2.5G LAN, 1x DC-in, 1x audio combo jack",
+      "wifi": "Wi-Fi 7"
+    },
+    "cooling": "Manufacturer rates 320W sustained maximum total system power. Independent review thermal measurements: unknown.",
+    "inBox": {
+      "charger": "450W AC adapter",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "Windows 11 (Home or Pro, varies by region and SKU)",
+      "apps": ["Armoury Crate", "Microsoft Copilot (Copilot key)"]
+    },
+    "images": [],
+    "headline": "The desktop-class AI workhorse",
+    "bestQualities": [
+      "24GB GDDR7 on a 175W RTX 5090 — ideal-tier VRAM for large local models",
+      "64GB DDR5-6400, upgradeable to 128GB without tools",
+      "4TB of fast SSD storage (RAID 0), expandable up to 8TB",
+      "18-inch 4K 240Hz Mini LED panel, 100% DCI-P3",
+      "Flagship 24-core Intel Core Ultra 9 290HX Plus"
+    ],
+    "perfectFor": "People who want to run 70B-class local models, multi-agent stacks, and heavy 4K AI video on Windows CUDA tools — and don't mind a big chassis and a 450W brick.",
+    "pros": [
+      "24GB dedicated VRAM meets the ideal AI tier",
+      "Huge, upgradeable RAM and storage headroom",
+      "Stunning 18-inch 4K Mini LED display for color-critical work",
+      "Maximum GPU power (175W TGP) for CUDA AI tools and rendering",
+      "Tool-less upgrades for RAM and SSDs"
+    ],
+    "cons": [
+      "Very heavy at 8.22 lbs and bulky to travel with",
+      "450W charger; official battery life in hours is unpublished",
+      "CPU NPU is only 13 TOPS, well below the 40 TOPS recommended tier",
+      "No SD card reader",
+      "Example price sits at the top of this list"
+    ],
+    "sources": [
+      "https://rog.asus.com/us/laptops/rog-strix/rog-strix-scar-18-2026/",
+      "https://press.asus.com/news/press-releases/rog-strix-scar-18-gaming-laptop-4k-240hz-mini-led/",
+      "https://www.asus.com/ca-en/news/asus-rog-strix-scar-18-canada-launch-2026/"
+    ]
+  },
+  {
+    "id": "lenovo-legion-5i-gen11-rtx5060",
+    "example": true,
+    "name": "Lenovo Legion 5i Gen 11 (15\")",
+    "shortName": "Legion 5i 5060",
+    "brand": "Lenovo",
+    "platform": "windows",
+    "buyUrl": "https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-series/legion-5i-gen-11-15-inch-intel-laptop/83vk0003us",
+    "price": 1699,
+    "currency": "USD",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceNote": "Example price — not a live listing",
+    "cpu": {
+      "model": "Intel Core Ultra 7 251HX",
+      "cores": 18,
+      "threads": 18,
+      "performanceCores": 6,
+      "efficiencyCores": 12,
+      "baseClockGHz": 2.9,
+      "boostClockGHz": 5.1,
+      "notes": "30MB Intel Smart Cache; P-cores 2.9–5.1 GHz, E-cores 2.5–4.5 GHz"
+    },
+    "gpu": {
+      "model": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "type": "discrete",
+      "vramGB": 8,
+      "vramType": "GDDR7",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": 115,
+      "gpuAiTops": 572,
+      "notes": "115W TGP including 15W Dynamic Boost; 2497 MHz boost clock"
+    },
+    "ram": {
+      "amountGB": 32,
+      "type": "DDR5-5600 SO-DIMM",
+      "upgradeable": true,
+      "maxGB": 32,
+      "notes": "2× 16GB; two SODIMM slots but manufacturer max offering is 32GB"
+    },
+    "storage": {
+      "sizeGB": 1024,
+      "type": "PCIe 4.0 NVMe M.2 2242 SSD",
+      "upgradeable": true,
+      "notes": "Second M.2 2280 PCIe 4.0 slot available for user expansion"
+    },
+    "npu": {
+      "model": "Intel AI Boost",
+      "tops": 13,
+      "notes": "CPU NPU only. GPU separately advertises 572 AI TOPS. Lenovo AI Engine+ (LA1) is also onboard."
+    },
+    "display": {
+      "sizeInches": 15.3,
+      "resolution": "2560 x 1600",
+      "refreshHz": 165,
+      "colorAccuracy": "100% DCI-P3, Pantone and X-Rite validated, TÜV Rheinland certified",
+      "panel": "PureSight OLED, 500 nits typical, up to VESA True Black 1000, 1ms, G-SYNC, 16:10",
+      "notes": ""
+    },
+    "battery": {
+      "sizeWh": 80,
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "80WHr rechargeable Li-ion"
+    },
+    "weightLbs": 4.25,
+    "weightKg": 1.93,
+    "ports": {
+      "thunderboltUsb4": "1x Thunderbolt 4 USB-C (40Gbps, PD 65–100W, DisplayPort 2.1) plus 1x USB-C 10Gbps (PD 65–100W, DisplayPort 2.1)",
+      "hdmi": "1x HDMI 2.1",
+      "sdCard": "none",
+      "other": "3x USB-A 3.2 5Gbps (one always-on), 1x RJ-45, 1x audio combo jack, 1x DC-in",
+      "wifi": "Wi-Fi 7 (802.11be) 2x2 160MHz, Bluetooth 5.4"
+    },
+    "cooling": "Legion Coldfront: Hyper — manufacturer describes Falcon Fans, 3D copper heat pipes, and a hyperchamber. Independent review thermal measurements: unknown.",
+    "inBox": {
+      "charger": "245W slim adapter (rectangle / slim-tip connector)",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "Windows 11 Home (Pro available on some SKUs)",
+      "apps": [
+        "Legion Space",
+        "Lenovo AI Now",
+        "X-Rite Color Assistant",
+        "Microsoft 365 trial",
+        "Xbox Game Pass 2-month trial",
+        "McAfee LiveSafe 30-day trial",
+        "Dropbox"
+      ]
+    },
+    "images": [],
+    "headline": "The balanced mid-range creator",
+    "bestQualities": [
+      "15.3-inch 165Hz OLED with 100% DCI-P3, Pantone validated",
+      "32GB DDR5 and a second M.2 slot for more storage",
+      "Relatively light for a discrete-GPU laptop, starting at 4.25 lbs",
+      "Wi-Fi 7 and Thunderbolt 4 plus USB-C charging",
+      "RTX 5060 8GB GDDR7 — hits the minimum AI VRAM tier"
+    ],
+    "perfectFor": "Everyday AI tools, 7B–13B local models, and 1080p or light 4K AI-assisted editing without flagship spending.",
+    "pros": [
+      "Excellent OLED display for color work",
+      "32GB RAM in a mid-range chassis",
+      "Upgradeable storage via a second M.2 slot",
+      "Lighter and more portable than desktop-replacement flagships",
+      "Strong official cooling design (Coldfront: Hyper)"
+    ],
+    "cons": [
+      "8GB VRAM is only the minimum AI tier — tight for larger local models",
+      "RAM is officially capped at 32GB, so no recommended-tier upgrade path",
+      "NPU is 13 TOPS, below the 40 TOPS recommended tier",
+      "No SD card reader",
+      "Rated battery life in hours is unpublished"
+    ],
+    "sources": [
+      "https://psrefstuff.lenovo.com/syspool/Sys/PDF/datasheet/Legion_5_15IAX11_Datasheet_EN.pdf",
+      "https://psref.lenovo.com/syspool/Sys/PDF/Legion/Legion_5_15IAX11/Legion_5_15IAX11_Spec.pdf",
+      "https://www.bhphotovideo.com/c/product/1976537-REG/lenovo_83vk0004us_15_3_wqxga_legion_5.html",
+      "https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-series/legion-5i-gen-11-15-inch-intel-laptop/83vk0003us"
+    ]
+  },
+  {
+    "id": "asus-tuf-gaming-f16-2024-rtx4050",
+    "example": true,
+    "name": "ASUS TUF Gaming F16 (2024)",
+    "shortName": "TUF F16 4050",
+    "brand": "ASUS",
+    "platform": "windows",
+    "buyUrl": "https://www.asus.com/us/laptops/for-gaming/tuf-gaming/asus-tuf-gaming-f16-2024/",
+    "price": 1099,
+    "currency": "USD",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceNote": "Example price — not a live listing",
+    "cpu": {
+      "model": "Intel Core 5 Processor 210H",
+      "cores": 8,
+      "threads": 12,
+      "performanceCores": "unknown",
+      "efficiencyCores": "unknown",
+      "baseClockGHz": 2.2,
+      "boostClockGHz": 4.8,
+      "notes": "12MB cache; FX607VU configuration"
+    },
+    "gpu": {
+      "model": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "type": "discrete",
+      "vramGB": 6,
+      "vramType": "GDDR6",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": 140,
+      "gpuAiTops": 194,
+      "notes": "2420MHz at 140W (115W + 25W Dynamic Boost, +50MHz OC)"
+    },
+    "ram": {
+      "amountGB": 16,
+      "type": "DDR5-5600 SO-DIMM",
+      "upgradeable": true,
+      "maxGB": 64,
+      "notes": "Two DDR5 SO-DIMM slots; dual-channel supported"
+    },
+    "storage": {
+      "sizeGB": 512,
+      "type": "PCIe 4.0 NVMe M.2 SSD",
+      "upgradeable": true,
+      "notes": "Two M.2 PCIe slots (one occupied)"
+    },
+    "npu": {
+      "model": "unknown",
+      "tops": "unknown",
+      "notes": "Not listed on the official FX607VU tech spec."
+    },
+    "display": {
+      "sizeInches": 16,
+      "resolution": "1920 x 1200",
+      "refreshHz": 144,
+      "colorAccuracy": "NTSC 45% (Value IPS-level panel)",
+      "panel": "16:10 FHD+ anti-glare, 7ms, G-SYNC, MUX switch + NVIDIA Advanced Optimus",
+      "notes": "This FX607VU SKU uses the lower-gamut 144Hz panel, not the 165Hz 100% sRGB option."
+    },
+    "battery": {
+      "sizeWh": 56,
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "56WHrs, 4S1P 4-cell Li-ion (FX607VU). A different F16 SKU uses a 90Wh pack — do not mix them up."
+    },
+    "weightLbs": 4.85,
+    "weightKg": 2.2,
+    "ports": {
+      "thunderboltUsb4": "1x Thunderbolt 4 (DisplayPort, up to 40Gbps) plus 1x USB-C 3.2 Gen 2 (DisplayPort, Power Delivery, G-SYNC, 10Gbps)",
+      "hdmi": "1x HDMI 2.1 FRL",
+      "sdCard": "none",
+      "other": "2x USB 3.2 Gen 1 Type-A, 1x RJ45, 1x 3.5mm combo audio jack",
+      "wifi": "Wi-Fi 6 (802.11ax) 2x2, Bluetooth 5.2"
+    },
+    "cooling": "Manufacturer describes dual Arc Flow Fans and a full-width heatsink on the F16 line. Independent review thermal measurements: unknown.",
+    "inBox": {
+      "charger": "240W AC adapter (ø6.0, 20V 12A). Inclusion can vary by country and SKU.",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "Windows 11 Home",
+      "apps": [
+        "Microsoft 365 1-month trial (credit card required)",
+        "McAfee 30-day trial",
+        "Microsoft Copilot (Copilot key on some SKUs)"
+      ]
+    },
+    "images": [],
+    "headline": "A starting point, not the finish line",
+    "bestQualities": [
+      "The lowest example price on this list",
+      "RAM upgradeable to 64GB and a second M.2 slot",
+      "Thunderbolt 4 plus USB-C charging and HDMI 2.1",
+      "16-inch 144Hz 16:10 display in a tougher TUF chassis",
+      "240W adapter in the box on typical SKUs"
+    ],
+    "perfectFor": "Trying cloud or hybrid AI agents and light AI tools before spending more — not for comfortable local LLMs or 4K AI video.",
+    "pros": [
+      "Most affordable example in the set",
+      "Upgradeable RAM (to 64GB) and storage",
+      "Thunderbolt 4 is uncommon at this price",
+      "Military-grade TUF durability messaging",
+      "Discrete NVIDIA GPU still helps some CUDA tools vs. iGPU-only machines"
+    ],
+    "cons": [
+      "6GB VRAM is below the 8GB AI minimum — tight even for small local models",
+      "16GB starting RAM is only the minimum tier",
+      "56Wh battery is small; rated life in hours is unpublished",
+      "Value IPS panel is only NTSC 45% — poor color accuracy for creative work",
+      "NPU TOPS are unlisted, so they are scored as unknown"
+    ],
+    "sources": [
+      "https://www.asus.com/uk/laptops/for-gaming/tuf-gaming/asus-tuf-gaming-f16-2024/techspec/",
+      "https://au.store.asus.com/asus-tuf-gaming-f16-fx607vu-rl102w.html"
+    ]
+  },
+  {
+    "id": "macbook-pro-16-m4-max",
+    "example": true,
+    "name": "MacBook Pro 16-inch (M4 Max)",
+    "shortName": "MacBook Pro M4 Max",
+    "brand": "Apple",
+    "platform": "mac",
+    "buyUrl": "https://www.apple.com/shop/buy-mac/macbook-pro/16-inch",
+    "price": 3899,
+    "currency": "USD",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceNote": "Example price — not a live listing",
+    "cpu": {
+      "model": "Apple M4 Max (16-core CPU)",
+      "cores": 16,
+      "threads": 16,
+      "performanceCores": 12,
+      "efficiencyCores": 4,
+      "baseClockGHz": "unknown",
+      "boostClockGHz": "unknown",
+      "notes": "Apple does not publish official clock speeds. 546GB/s memory bandwidth on the 16-core / 40-core GPU configuration."
+    },
+    "gpu": {
+      "model": "Apple M4 Max 40-core GPU",
+      "type": "unified",
+      "vramGB": "unknown",
+      "vramType": "Unified LPDDR5X",
+      "gpuCores": 40,
+      "unifiedMemoryGB": 48,
+      "memoryBandwidthGBps": 546,
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "Unified memory is shared with the CPU and Neural Engine. Hardware-accelerated ray tracing; dual ProRes encode/decode engines; AV1 decode."
+    },
+    "ram": {
+      "amountGB": 48,
+      "type": "Unified LPDDR5X (soldered)",
+      "upgradeable": false,
+      "maxGB": 48,
+      "notes": "48GB unified memory in this example configuration. The 16-core M4 Max can be configured up to 128GB at purchase, but it is not upgradeable later."
+    },
+    "storage": {
+      "sizeGB": 1024,
+      "type": "Apple SSD",
+      "upgradeable": false,
+      "notes": "1TB starting SSD for M4 Max; configurable at purchase up to 8TB, not upgradeable later."
+    },
+    "npu": {
+      "model": "16-core Apple Neural Engine",
+      "tops": 38,
+      "notes": "38 TOPS is the widely published figure for the M4 family Neural Engine (e.g. Notebookcheck). Apple’s own tech specs page lists the 16-core Neural Engine but does not print a TOPS number."
+    },
+    "display": {
+      "sizeInches": 16.2,
+      "resolution": "3456 x 2234",
+      "refreshHz": 120,
+      "colorAccuracy": "Wide color (P3), 1 billion colors, True Tone",
+      "panel": "Liquid Retina XDR (Mini LED), 1000 nits sustained / 1600 nits peak HDR, 1000 nits SDR outdoor, 1,000,000:1 contrast, ProMotion up to 120Hz",
+      "notes": "Nano-texture display is a configure-to-order option."
+    },
+    "battery": {
+      "sizeWh": 100,
+      "ratedLife": "Up to 21 hours video streaming; up to 14 hours wireless web",
+      "ratedLifeHours": 21,
+      "notes": "Official rating is 99.6Wh. 140W USB-C Power Adapter, fast-charge capable. USB-C to MagSafe 3 cable included."
+    },
+    "weightLbs": 4.7,
+    "weightKg": 2.14,
+    "ports": {
+      "thunderboltUsb4": "3x Thunderbolt 5 (USB-C) up to 120Gb/s, charging and DisplayPort",
+      "hdmi": "1x HDMI",
+      "sdCard": "1x SDXC card slot",
+      "other": "MagSafe 3 charging port, 3.5mm headphone jack",
+      "wifi": "Wi-Fi 6E (802.11ax), Bluetooth 5.3"
+    },
+    "cooling": "Active cooling. Reviews commonly describe the 16-inch M4 Max as staying quiet under sustained creative and on-device AI workloads.",
+    "inBox": {
+      "charger": "140W USB-C Power Adapter",
+      "cables": "USB-C to MagSafe 3 Cable (2m)",
+      "accessories": "Polishing cloth included only with the nano-texture display option"
+    },
+    "preinstalled": {
+      "os": "macOS",
+      "apps": [
+        "Apple Intelligence",
+        "Safari",
+        "Photos",
+        "iMovie",
+        "GarageBand",
+        "Final Cut Pro and Logic Pro are not included (sold separately)",
+        "Pages, Numbers, Keynote",
+        "Preview, QuickTime Player, Shortcuts, FaceTime, Messages, Notes, Freeform, iPhone Mirroring"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/mbp16-2024.png",
+        "alt": "16-inch MacBook Pro (2024) official product image, front view",
+        "angle": "front"
+      }
+    ],
+    "headline": "The all-day AI studio",
+    "bestQualities": [
+      "48GB of unified memory — ideal-tier capacity for large local models",
+      "40-core GPU plus a dual ProRes media engine for 4K/ProRes work",
+      "38 TOPS Neural Engine and Apple Intelligence",
+      "Up to 21 hours of official video-streaming battery life",
+      "Thunderbolt 5, HDMI, and an SDXC slot in a 4.7 lb body"
+    ],
+    "perfectFor": "Running large local models, Apple-native AI agents, and serious 4K / ProRes AI video — including on battery — if your tools run well on Apple Silicon.",
+    "pros": [
+      "48GB unified memory is enough for large on-device models (Apple cites nearly 200B parameters at 128GB)",
+      "Class-leading efficiency, display, and battery life in this set",
+      "Full pro I/O: three Thunderbolt 5 ports, HDMI, and SDXC",
+      "Quiet under sustained loads compared with 175W GPU laptops",
+      "Strong built-in creative and Apple Intelligence software"
+    ],
+    "cons": [
+      "RAM and SSD are soldered — buy the configuration you need the first time",
+      "Example price is high",
+      "Windows-only or CUDA-only AI tools will not run natively",
+      "38 TOPS NPU is just shy of the 40 TOPS 'recommended' Copilot+ style mark",
+      "Official CPU clock speeds are unpublished"
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/121554",
+      "https://www.apple.com/newsroom/2024/10/new-macbook-pro-features-m4-family-of-chips-and-apple-intelligence/",
+      "https://www.notebookcheck.net/Apple-M4-Max-16-cores-Processor-Benchmarks-and-Specs.920458.0.html"
+    ]
+  },
+  {
+    "id": "macbook-air-15-m4",
+    "example": true,
+    "name": "MacBook Air 15-inch (M4)",
+    "shortName": "MacBook Air M4",
+    "brand": "Apple",
+    "platform": "mac",
+    "buyUrl": "https://www.apple.com/shop/buy-mac/macbook-air/15-inch-m4",
+    "price": 1499,
+    "currency": "USD",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceNote": "Example price — not a live listing",
+    "cpu": {
+      "model": "Apple M4 (10-core CPU)",
+      "cores": 10,
+      "threads": 10,
+      "performanceCores": 4,
+      "efficiencyCores": 6,
+      "baseClockGHz": "unknown",
+      "boostClockGHz": "unknown",
+      "notes": "Apple does not publish official clock speeds. 120GB/s memory bandwidth."
+    },
+    "gpu": {
+      "model": "Apple M4 10-core GPU",
+      "type": "unified",
+      "vramGB": "unknown",
+      "vramType": "Unified memory",
+      "gpuCores": 10,
+      "unifiedMemoryGB": 16,
+      "memoryBandwidthGBps": 120,
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "15-inch M4 Air uses the 10-core GPU. Unified memory is shared with the CPU and Neural Engine."
+    },
+    "ram": {
+      "amountGB": 16,
+      "type": "Unified memory (soldered)",
+      "upgradeable": false,
+      "maxGB": 16,
+      "notes": "16GB unified in this example configuration. Configurable at purchase to 24GB or 32GB, not upgradeable later."
+    },
+    "storage": {
+      "sizeGB": 512,
+      "type": "Apple SSD",
+      "upgradeable": false,
+      "notes": "512GB example configuration (base 15-inch Air starts at 256GB). Configurable at purchase up to 2TB, not upgradeable later."
+    },
+    "npu": {
+      "model": "16-core Apple Neural Engine",
+      "tops": 38,
+      "notes": "Same 38 TOPS M4-family Neural Engine figure as the MacBook Pro. Apple’s tech specs page does not print a TOPS number."
+    },
+    "display": {
+      "sizeInches": 15.3,
+      "resolution": "2880 x 1864",
+      "refreshHz": 60,
+      "colorAccuracy": "Wide color (P3), 1 billion colors, True Tone",
+      "panel": "Liquid Retina LED-backlit IPS, 500 nits",
+      "notes": "No ProMotion; 60Hz."
+    },
+    "battery": {
+      "sizeWh": 66.5,
+      "ratedLife": "Up to 18 hours video streaming; up to 15 hours wireless web",
+      "ratedLifeHours": 18,
+      "notes": "Built-in 66.5Wh lithium-polymer battery. Fast-charge capable with a 70W USB-C adapter (sold as a configure option)."
+    },
+    "weightLbs": 3.3,
+    "weightKg": 1.51,
+    "ports": {
+      "thunderboltUsb4": "2x Thunderbolt 4 (USB-C) up to 40Gb/s, charging and DisplayPort",
+      "hdmi": "none",
+      "sdCard": "none",
+      "other": "MagSafe 3 charging port, 3.5mm headphone jack",
+      "wifi": "Wi-Fi 6E (802.11ax), Bluetooth 5.3"
+    },
+    "cooling": "Fanless. Reviews commonly note thermal throttling under sustained heavy loads because there is no fan.",
+    "inBox": {
+      "charger": "35W Dual USB-C Port Compact Power Adapter",
+      "cables": "USB-C to MagSafe 3 Cable (2m)",
+      "accessories": "none listed"
+    },
+    "preinstalled": {
+      "os": "macOS",
+      "apps": [
+        "Apple Intelligence",
+        "Safari",
+        "Photos",
+        "iMovie",
+        "GarageBand",
+        "Pages, Numbers, Keynote",
+        "Preview, QuickTime Player, Shortcuts, FaceTime, Messages, Notes, Freeform, iPhone Mirroring"
+      ]
+    },
+    "images": [
+      {
+        "url": "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/mba-13inch-15inch.png",
+        "alt": "MacBook Air 13-inch and 15-inch official product image, front view",
+        "angle": "front"
+      }
+    ],
+    "headline": "The ultra-portable AI companion",
+    "bestQualities": [
+      "Lightest machine here at 3.3 lbs, and completely silent",
+      "Up to 18 hours of official video-streaming battery life",
+      "38 TOPS Neural Engine with Apple Intelligence",
+      "Beautiful 15.3-inch Liquid Retina display in a thin chassis",
+      "The most affordable Mac example on this list"
+    ],
+    "perfectFor": "On-the-go AI agents that call the cloud or run small on-device models, writing, and light 1080p AI-assisted editing — not heavy local LLMs or 4K AI video.",
+    "pros": [
+      "Best portability and battery life in this set",
+      "Silent fanless design for travel and everyday work",
+      "38 TOPS NPU is close to the recommended 40 TOPS tier",
+      "Strong everyday display and built-in Apple Intelligence software",
+      "Lower example price than the other Mac"
+    ],
+    "cons": [
+      "Only 16GB of unified memory, and it is shared — tight for local models and video at the same time",
+      "RAM and SSD are soldered",
+      "No HDMI and no SD card slot (dongles required)",
+      "Fanless design can throttle under sustained heavy AI or export loads",
+      "60Hz display; official CPU clocks are unpublished"
+    ],
+    "sources": [
+      "https://support.apple.com/en-us/122210",
+      "https://www.apple.com/newsroom/2025/03/apple-introduces-the-new-macbook-air-with-the-m4-chip-and-a-sky-blue-color/"
+    ]
+  }
+]

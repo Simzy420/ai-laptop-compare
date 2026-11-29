@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#07070c" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="description" content="Compare laptops for local AI models, AI agents, and AI video work — Windows NVIDIA and Mac Apple Silicon, side by side." />
+  <title>AI Laptop Compare</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="bg" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow-a"></div>
+    <div class="bg-glow bg-glow-b"></div>
+  </div>
+
+  <div id="example-banner" class="example-banner" hidden>
+    Example laptops — real list coming soon
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">AI</span>
+      <div>
+        <h1>AI Laptop Compare</h1>
+        <p class="tagline">Agents, local models, and AI video — Windows vs Mac, fairly scored.</p>
+      </div>
+    </div>
+    <nav class="toc" aria-label="Page sections">
+      <a href="#picks">Picks</a>
+      <a href="#needs">AI needs</a>
+      <a href="#showcase">Swipe</a>
+      <a href="#charts">Charts</a>
+      <a href="#table">Table</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="picks" class="section">
+      <h2>Recommendations</h2>
+      <p class="section-lead">Scores are computed from the JSON specs against the AI requirement tiers. Unknown values are left out of a laptop’s score so they don’t invent performance.</p>
+      <div id="reco-grid" class="reco-grid"></div>
+    </section>
+
+    <section id="needs" class="section">
+      <h2>What you need for AI</h2>
+      <p class="section-lead">Three tiers for running AI agents, local models, and AI video. Color coding on the dashboard uses the same thresholds.</p>
+      <div id="tier-panel" class="tier-panel"></div>
+    </section>
+
+    <section id="showcase" class="section">
+      <div class="section-head">
+        <div>
+          <h2>Swipe showcase</h2>
+          <p class="section-lead">Swipe the card, use the arrows, or press ← →. Tap a card or “Full specs” for the drill-down.</p>
+        </div>
+        <button type="button" id="btn-fullscreen" class="btn btn-ghost">Full screen</button>
+      </div>
+      <div id="showcase-stage" class="showcase-stage"></div>
+    </section>
+
+    <section id="charts" class="section">
+      <h2>Charts</h2>
+      <p class="section-lead">Bars use the same numbers as the table. Macs show unified memory in both the VRAM and RAM charts, labeled as shared.</p>
+      <div class="chart-grid">
+        <figure class="chart-card"><figcaption>Price</figcaption><div class="chart-wrap"><canvas id="chart-price"></canvas></div></figure>
+        <figure class="chart-card"><figcaption>GPU VRAM / unified memory (GB)</figcaption><div class="chart-wrap"><canvas id="chart-vram"></canvas></div></figure>
+        <figure class="chart-card"><figcaption>System RAM / unified memory (GB)</figcaption><div class="chart-wrap"><canvas id="chart-ram"></canvas></div></figure>
+        <figure class="chart-card"><figcaption>Storage (GB)</figcaption><div class="chart-wrap"><canvas id="chart-storage"></canvas></div></figure>
+        <figure class="chart-card"><figcaption>NPU / AI TOPS</figcaption><div class="chart-wrap"><canvas id="chart-tops"></canvas></div></figure>
+      </div>
+      <div class="chart-grid chart-grid-wide">
+        <figure class="chart-card"><figcaption>Balance radar — GPU, CPU, RAM, storage, battery, portability</figcaption><div class="chart-wrap chart-wrap-radar"><canvas id="chart-radar"></canvas></div></figure>
+        <figure class="chart-card"><figcaption>Value — AI score vs price</figcaption><div class="chart-wrap"><canvas id="chart-value"></canvas></div></figure>
+      </div>
+    </section>
+
+    <section id="table" class="section">
+      <div class="section-head">
+        <div>
+          <h2>Comparison table</h2>
+          <p class="section-lead">Click any column to sort. Green meets recommended or better, yellow meets minimum, red is below minimum, gray is unknown. Click a row for full details.</p>
+        </div>
+      </div>
+      <div id="legend" class="legend"></div>
+      <div class="table-scroll">
+        <table id="compare-table" class="compare-table"></table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Data lives in <code>laptops.json</code>. Add a laptop there — scores, colors, charts, and ranks update automatically. Unconfirmed specs must be the string <code>unknown</code>, never a guess.</p>
+  </footer>
+
+  <div id="swipe-fs" class="overlay" hidden role="dialog" aria-modal="true" aria-label="Laptop showcase"></div>
+  <div id="detail" class="overlay" hidden role="dialog" aria-modal="true" aria-label="Laptop details"></div>
+</body>
+</html>

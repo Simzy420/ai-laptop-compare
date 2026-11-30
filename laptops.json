@@ -105,7 +105,38 @@
       "os": "Windows 11 (a reviewer wanted Pro; edition not confirmed as Pro on the official page)",
       "apps": []
     },
-    "images": [],
+    "images": [
+      {
+        "url": "./assets/top5/acemagic-am08-pro/01.jpg",
+        "alt": "ACEMAGIC AM08 Pro front three-quarter view",
+        "angle": "front"
+      },
+      {
+        "url": "./assets/top5/acemagic-am08-pro/02.jpg",
+        "alt": "ACEMAGIC AM08 Pro rear and side ports",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/acemagic-am08-pro/03.jpg",
+        "alt": "ACEMAGIC AM08 Pro dual-fan cooling graphic from the official gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/acemagic-am08-pro/04.jpg",
+        "alt": "ACEMAGIC AM08 Pro RGB lighting lifestyle shots from the official gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/acemagic-am08-pro/05.jpg",
+        "alt": "ACEMAGIC AM08 Pro three power modes graphic from the official gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/acemagic-am08-pro/06.jpg",
+        "alt": "ACEMAGIC AM08 Pro on a desk with an 8K display graphic from the official gallery",
+        "angle": "other"
+      }
+    ],
     "headline": "The cheap Hermes sweet spot",
     "bestQualities": [
       "32GB DDR5 and 1TB SSD in a complete box at $299",
@@ -649,7 +680,38 @@
       "os": "Windows 11 Pro (reviewers described a clean Windows 11 Pro install)",
       "apps": []
     },
-    "images": [],
+    "images": [
+      {
+        "url": "./assets/top5/gmktec-m6-ultra/01.jpg",
+        "alt": "GMKtec M6 Ultra front and rear product views",
+        "angle": "front"
+      },
+      {
+        "url": "./assets/top5/gmktec-m6-ultra/02.jpg",
+        "alt": "GMKtec M6 Ultra feature overview graphic from the Amazon gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/gmktec-m6-ultra/03.jpg",
+        "alt": "GMKtec M6 Ultra Ryzen 5 7640HS graphic from the Amazon gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/gmktec-m6-ultra/04.jpg",
+        "alt": "GMKtec M6 Ultra Radeon 760M graphic from the Amazon gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/gmktec-m6-ultra/05.jpg",
+        "alt": "GMKtec M6 Ultra opened to show RAM and SSD slots",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/gmktec-m6-ultra/06.jpg",
+        "alt": "GMKtec M6 Ultra labeled port diagram",
+        "angle": "other"
+      }
+    ],
     "headline": "The first-list mid-budget 32GB box",
     "bestQualities": [
       "32GB DDR5 / 1TB complete system at $679.99",
@@ -1447,7 +1509,38 @@
       "os": "unknown",
       "apps": []
     },
-    "images": [],
+    "images": [
+      {
+        "url": "./assets/top5/acer-aspire-16-ai/01.jpg",
+        "alt": "Acer Aspire 16 AI front open view",
+        "angle": "front"
+      },
+      {
+        "url": "./assets/top5/acer-aspire-16-ai/02.jpg",
+        "alt": "Acer Aspire 16 AI angled open view",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/acer-aspire-16-ai/03.jpg",
+        "alt": "Acer Aspire 16 AI 16-inch 120Hz display graphic from the Amazon gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/acer-aspire-16-ai/04.jpg",
+        "alt": "Acer Aspire 16 AI Intel Core Ultra 5 graphic from the Amazon gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/acer-aspire-16-ai/05.jpg",
+        "alt": "Acer Aspire 16 AI Intel Arc 130V graphic from the Amazon gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/acer-aspire-16-ai/06.jpg",
+        "alt": "Acer Aspire 16 AI lifestyle photo at a desk",
+        "angle": "other"
+      }
+    ],
     "headline": "The 40 TOPS NPU laptop at $599.99",
     "bestQualities": [
       "Live $599.99 on Nov 27",
@@ -2886,7 +2979,38 @@
       "os": "unknown",
       "apps": []
     },
-    "images": [],
+    "images": [
+      {
+        "url": "./assets/top5/acer-nitro-v15-r2y3-bestbuy/01.jpg",
+        "alt": "Acer Nitro V 15 open front three-quarter view",
+        "angle": "front"
+      },
+      {
+        "url": "./assets/top5/acer-nitro-v15-r2y3-bestbuy/02.jpg",
+        "alt": "Acer Nitro V 15 front view with RTX 4050 callout",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/acer-nitro-v15-r2y3-bestbuy/03.jpg",
+        "alt": "Acer Nitro V 15 facing forward with 15.6-inch 144Hz display on",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/acer-nitro-v15-r2y3-bestbuy/04.jpg",
+        "alt": "Acer Nitro V 15 angled front view",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/acer-nitro-v15-r2y3-bestbuy/05.jpg",
+        "alt": "Acer Nitro V 15 lid and open views",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/acer-nitro-v15-r2y3-bestbuy/06.jpg",
+        "alt": "Acer Nitro V 15 closed lid",
+        "angle": "other"
+      }
+    ],
     "headline": "Laptop top pick — refurbished RTX 4050 for $606.66",
     "bestQualities": [
       "RTX 4050 6GB",
@@ -4066,7 +4190,38 @@
       "os": "unknown",
       "apps": []
     },
-    "images": [],
+    "images": [
+      {
+        "url": "./assets/top5/msi-cyborg-15-rtx5050-walmart/01.jpg",
+        "alt": "MSI Cyborg 15 front view on a green background",
+        "angle": "front"
+      },
+      {
+        "url": "./assets/top5/msi-cyborg-15-rtx5050-walmart/02.jpg",
+        "alt": "MSI Cyborg 15 front view on a white background",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/msi-cyborg-15-rtx5050-walmart/03.jpg",
+        "alt": "MSI Cyborg 15 C13W feature collage from the Walmart gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/msi-cyborg-15-rtx5050-walmart/04.jpg",
+        "alt": "MSI Cyborg 15 left three-quarter view",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/msi-cyborg-15-rtx5050-walmart/05.jpg",
+        "alt": "MSI Cyborg 15 right three-quarter view",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/msi-cyborg-15-rtx5050-walmart/06.jpg",
+        "alt": "MSI Cyborg 15 keyboard and screen from above",
+        "angle": "other"
+      }
+    ],
     "headline": "New RTX 5050 8GB Cyborg at $943",
     "bestQualities": [
       "RTX 5050 8GB",

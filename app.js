@@ -1314,9 +1314,260 @@
         return;
       }
       if (e.target.matches("input, textarea, select")) return;
+      if (e.target.closest(".top5-gallery")) return;
       if (e.key === "ArrowRight") goShowcase(1);
       if (e.key === "ArrowLeft") goShowcase(-1);
     });
+  }
+
+
+  const TOP5_URL = "./top5.json";
+  const TOP5_COLORS = ["#3df0ff", "#7dff6b", "#b56bff", "#ff8a3d", "#ffd84d"];
+  let top5Picks = [];
+
+  function top5ValueRaw(laptop) {
+    return (laptop._aiScore != null && laptop._price) ? laptop._aiScore / (laptop._price / 1000) : null;
+  }
+
+  function top5MaxValue(list) {
+    const vals = (list || top5Picks).map((p) => top5ValueRaw(p.laptop || p)).filter((v) => v != null);
+    return vals.length ? Math.max.apply(null, vals) : null;
+  }
+
+  function top5StatParts(laptop) {
+    const m = laptop._metrics || {};
+    const value = top5ValueRaw(laptop);
+    const maxValue = top5MaxValue();
+    return [
+      { key: "score", label: "AI score", raw: laptop._aiScore, norm: laptop._aiScore, format: laptop._aiScore == null ? "N/A" : String(laptop._aiScore) },
+      { key: "vram", label: "VRAM / unified", raw: m.gpuMemoryGB, norm: laptop._parts && laptop._parts.gpuMemoryGB, format: m.gpuMemoryGB == null ? "N/A" : formatGb(m.gpuMemoryGB) },
+      { key: "ram", label: "RAM", raw: m.ramGB, norm: laptop._parts && laptop._parts.ramGB, format: m.ramGB == null ? "N/A" : formatGb(m.ramGB) },
+      { key: "cpu", label: "CPU cores", raw: m.cpuCores, norm: laptop._parts && laptop._parts.cpuCores, format: m.cpuCores == null ? "N/A" : String(m.cpuCores) },
+      { key: "storage", label: "Storage", raw: m.storageGB, norm: laptop._parts && laptop._parts.storageGB, format: m.storageGB == null ? "N/A" : formatGb(m.storageGB) },
+      { key: "npu", label: "NPU TOPS", raw: m.npuTops, norm: laptop._parts && laptop._parts.npuTops, format: m.npuTops == null ? "N/A" : String(m.npuTops) },
+      { key: "value", label: "Value (score / $1k)", raw: value, norm: value == null || !maxValue ? null : 100 * value / maxValue, format: value == null ? "N/A" : value.toFixed(1) },
+    ];
+  }
+
+  function renderTop5Gallery(pick) {
+    const photos = pick.photos || [];
+    if (!photos.length) {
+      return `<div class="top5-gallery"><p class="ph-label">No product photo found</p></div>`;
+    }
+    const slides = photos.map((ph, i) => `
+      <div class="top5-slide" data-slide="${i}">
+        <img src="${escapeHtml(ph.src)}" alt="${escapeHtml(ph.alt || pick.id)}" onerror="window.__imgFallback(this)" />
+      </div>`).join("");
+    const dots = photos.map((ph, i) => `<button type="button" class="${i === 0 ? "on" : ""}" data-top5-dot="${i}" aria-label="Photo ${i + 1} of ${photos.length}"></button>`).join("");
+    return `
+      <div class="top5-gallery" data-top5-gal="${escapeHtml(pick.id)}">
+        <div class="top5-track">${slides}</div>
+        <button type="button" class="top5-gal-btn prev" data-top5-step="-1" aria-label="Previous photo">‹</button>
+        <button type="button" class="top5-gal-btn next" data-top5-step="1" aria-label="Next photo">›</button>
+        <div class="top5-dots" role="tablist" aria-label="Product photos">${dots}</div>
+      </div>
+      <p class="top5-photo-src">${photos.length} photos · ${escapeHtml(pick.photoSource || "")}</p>`;
+  }
+
+  function bindTop5Gallery(gal) {
+    const track = gal.querySelector(".top5-track");
+    if (!track) return;
+    function currentIndex() {
+      const w = track.clientWidth || 1;
+      return Math.round(track.scrollLeft / w);
+    }
+    function go(i, smooth) {
+      const n = track.querySelectorAll(".top5-slide").length;
+      if (!n) return;
+      const idx = ((i % n) + n) % n;
+      track.scrollTo({ left: idx * track.clientWidth, behavior: smooth ? "smooth" : "instant" });
+      gal.querySelectorAll(".top5-dots button").forEach((b, j) => b.classList.toggle("on", j === idx));
+    }
+    gal.addEventListener("click", (e) => {
+      const step = e.target.closest("[data-top5-step]");
+      if (step) {
+        e.preventDefault();
+        go(currentIndex() + Number(step.dataset.top5Step), true);
+        return;
+      }
+      const dot = e.target.closest("[data-top5-dot]");
+      if (dot) {
+        e.preventDefault();
+        go(Number(dot.dataset.top5Dot), true);
+      }
+    });
+    track.addEventListener("scroll", () => {
+      const idx = currentIndex();
+      gal.querySelectorAll(".top5-dots button").forEach((b, j) => b.classList.toggle("on", j === idx));
+    }, { passive: true });
+  }
+
+  function renderTop5CardChart(canvasId, laptop, color) {
+    if (!window.Chart) return;
+    const stats = top5StatParts(laptop).filter((s) => s.norm != null);
+    destroyChart(canvasId);
+    const el = document.getElementById(canvasId);
+    if (!el) return;
+    CHARTS[canvasId] = new Chart(el, {
+      type: "bar",
+      data: {
+        labels: stats.map((s) => s.label),
+        datasets: [{
+          label: laptop.shortName,
+          data: stats.map((s) => Math.round(s.norm)),
+          backgroundColor: (color || laptop._color || "#3df0ff") + "cc",
+          borderColor: color || laptop._color || "#3df0ff",
+          borderWidth: 1.5,
+          borderRadius: 8,
+        }],
+      },
+      options: {
+        indexAxis: "y",
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: {
+              label(ctx) {
+                const s = stats[ctx.dataIndex];
+                return s ? `${s.label}: ${s.format} (normalized ${Math.round(s.norm)})` : "";
+              },
+            },
+          },
+        },
+        scales: {
+          x: { min: 0, max: 100, title: { display: true, text: "Normalized 0–100" }, grid: { color: "rgba(255,255,255,0.06)" } },
+          y: { ticks: { autoSkip: false, font: { size: 11 } } },
+        },
+      },
+    });
+  }
+
+  function renderTop5Compare(picks) {
+    if (!window.Chart) return;
+    const labels = ["AI score", "VRAM / unified", "RAM", "CPU cores", "Storage", "NPU TOPS", "Value"];
+    const keys = ["score", "vram", "ram", "cpu", "storage", "npu", "value"];
+    destroyChart("chart-top5-compare");
+    const el = document.getElementById("chart-top5-compare");
+    if (!el) return;
+    CHARTS["chart-top5-compare"] = new Chart(el, {
+      type: "bar",
+      data: {
+        labels,
+        datasets: picks.map((p) => {
+          const stats = top5StatParts(p.laptop);
+          const byKey = Object.fromEntries(stats.map((s) => [s.key, s]));
+          return {
+            label: p.laptop.shortName,
+            data: keys.map((k) => {
+              const s = byKey[k];
+              return s && s.norm != null ? Math.round(s.norm) : null;
+            }),
+            backgroundColor: (p.color || p.laptop._color || "#3df0ff") + "cc",
+            borderColor: p.color || p.laptop._color || "#3df0ff",
+            borderWidth: 1.5,
+            borderRadius: 6,
+          };
+        }),
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { position: "bottom", labels: { boxWidth: 12, padding: 10 } },
+          tooltip: {
+            callbacks: {
+              label(ctx) {
+                const p = picks[ctx.datasetIndex];
+                const s = top5StatParts(p.laptop).find((x) => x.key === keys[ctx.dataIndex]);
+                if (!s) return p.laptop.shortName;
+                return `${p.laptop.shortName}: ${s.format}${s.norm == null ? "" : " (norm " + Math.round(s.norm) + ")"}`;
+              },
+            },
+          },
+        },
+        scales: {
+          x: { ticks: { autoSkip: false, maxRotation: 40, minRotation: 0, font: { size: 10 } }, grid: { display: false } },
+          y: { min: 0, max: 100, title: { display: true, text: "Normalized 0–100" }, grid: { color: "rgba(255,255,255,0.06)" } },
+        },
+      },
+    });
+
+    const table = document.getElementById("top5-table");
+    if (!table) return;
+    const head = `<thead><tr><th>Rank</th><th>Machine</th><th>Price</th>${labels.map((l) => `<th>${escapeHtml(l)}</th>`).join("")}</tr></thead>`;
+    const body = picks.map((p) => {
+      const stats = top5StatParts(p.laptop);
+      const byKey = Object.fromEntries(stats.map((s) => [s.key, s]));
+      const pr = priceHtml(p.laptop);
+      return `<tr>
+        <td>${p.rank}</td>
+        <td><strong>${escapeHtml(p.laptop.shortName)}</strong><div class="muted">${escapeHtml(p.role || "")}</div></td>
+        <td>${pr.main}${pr.meta}</td>
+        ${keys.map((k) => `<td class="${byKey[k] && byKey[k].raw == null ? "cell-unknown" : ""}">${escapeHtml(byKey[k] ? byKey[k].format : "N/A")}</td>`).join("")}
+      </tr>`;
+    }).join("");
+    table.innerHTML = head + `<tbody>${body}</tbody>`;
+  }
+
+  function renderTop5() {
+    const host = document.getElementById("top5-cards");
+    if (!host) return;
+    if (!top5Picks.length) {
+      host.innerHTML = "<p class='section-lead'>Top 5 recommendations could not be loaded.</p>";
+      return;
+    }
+    host.innerHTML = top5Picks.map((p) => {
+      const l = p.laptop;
+      const pr = priceHtml(l);
+      const canvasId = "chart-top5-" + l.id;
+      return `
+        <article class="top5-card" id="top5-${escapeHtml(l.id)}">
+          <div class="top5-card-head">
+            <span class="top5-rank">#${p.rank}</span>
+            <div>
+              <p class="top5-role">${escapeHtml(p.role || "")}</p>
+              <h3>${escapeHtml(l.name)}</h3>
+            </div>
+          </div>
+          <p class="top5-reason">${escapeHtml(p.reason)}</p>
+          <div class="card-footer" style="margin-bottom:0.85rem">
+            <div class="price-block">
+              <span class="price">${pr.main}</span>
+              ${pr.meta}
+            </div>
+            <div style="display:flex;gap:.5rem;flex-wrap:wrap">
+              <button type="button" class="btn btn-ghost" data-open="${escapeHtml(l.id)}">Full specs</button>
+              ${buyButton(l)}
+            </div>
+          </div>
+          <div class="top5-grid">
+            <div>${renderTop5Gallery(p)}</div>
+            <div class="top5-stats">
+              <div class="chart-wrap"><canvas id="${canvasId}"></canvas></div>
+            </div>
+          </div>
+        </article>`;
+    }).join("");
+    host.querySelectorAll(".top5-gallery").forEach(bindTop5Gallery);
+    top5Picks.forEach((p) => renderTop5CardChart("chart-top5-" + p.laptop.id, p.laptop, p.color));
+    renderTop5Compare(top5Picks);
+    if (location.hash === "#top5" || location.hash.startsWith("#top5-")) {
+      const el = document.getElementById(location.hash.slice(1));
+      if (el) el.scrollIntoView({ block: "start", behavior: "instant" });
+    }
+  }
+
+  async function loadTop5() {
+    const res = await fetch(TOP5_URL, { cache: "no-store" });
+    if (!res.ok) throw new Error("Failed to load top5.json (" + res.status + ")");
+    const rows = await res.json();
+    top5Picks = (Array.isArray(rows) ? rows : []).map((row) => {
+      const laptop = allLaptops.find((l) => l.id === row.id);
+      return laptop ? { ...row, laptop, color: TOP5_COLORS[(row.rank - 1) % TOP5_COLORS.length] } : null;
+    }).filter(Boolean).sort((a, b) => a.rank - b.rank);
+    renderTop5();
   }
 
   window.__imgFallback = function (img) {
@@ -1342,6 +1593,12 @@
     renderShortlist();
     bindGlobal();
     applyFilter();
+    try {
+      await loadTop5();
+    } catch (err) {
+      const host = document.getElementById("top5-cards");
+      if (host) host.innerHTML = `<p class="section-lead">Could not load the Top 5 tab. ${escapeHtml(err.message)}</p>`;
+    }
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);

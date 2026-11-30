@@ -1,0 +1,77 @@
+[
+  {
+    "id": "acemagic-am08-pro",
+    "rank": 1,
+    "role": "Best cheap 32GB mini PC",
+    "reason": "The cheapest complete 32GB/1TB box on the shortlist, live in stock at $299 on Nov 28 (was $499), and the research pick for Hermes 8B / 14B Q4 — no CUDA, so not for LoRA training.",
+    "photoSource": "ACEMAGIC official product page (acemagic.com). The Nov 28 shortlist URL /products/am08-pro-mini-pc returned 404; these six photos come from the current official product page /products/acemagic-am08-pro-mini-pc.",
+    "photos": [
+      {"src": "assets/top5/acemagic-am08-pro/01.jpg", "alt": "ACEMAGIC AM08 Pro front three-quarter view"},
+      {"src": "assets/top5/acemagic-am08-pro/02.jpg", "alt": "ACEMAGIC AM08 Pro rear and side ports"},
+      {"src": "assets/top5/acemagic-am08-pro/03.jpg", "alt": "ACEMAGIC AM08 Pro dual-fan cooling graphic from the official gallery"},
+      {"src": "assets/top5/acemagic-am08-pro/04.jpg", "alt": "ACEMAGIC AM08 Pro RGB lighting lifestyle shots from the official gallery"},
+      {"src": "assets/top5/acemagic-am08-pro/05.jpg", "alt": "ACEMAGIC AM08 Pro three power modes graphic from the official gallery"},
+      {"src": "assets/top5/acemagic-am08-pro/06.jpg", "alt": "ACEMAGIC AM08 Pro on a desk with an 8K display graphic from the official gallery"}
+    ]
+  },
+  {
+    "id": "acer-nitro-v15-r2y3-bestbuy",
+    "rank": 2,
+    "role": "Best budget CUDA laptop",
+    "reason": "Best-value buyable CUDA laptop: RTX 4050 6GB for light LoRA, 16GB DDR5 upgradable to 32GB, and a verified Best Buy refurbished price of $606.66 on Nov 28.",
+    "photoSource": "Best Buy product listing for refurbished SKU 13183368 (the Nov 28 shopper link).",
+    "photos": [
+      {"src": "assets/top5/acer-nitro-v15-r2y3-bestbuy/01.jpg", "alt": "Acer Nitro V 15 open front three-quarter view"},
+      {"src": "assets/top5/acer-nitro-v15-r2y3-bestbuy/02.jpg", "alt": "Acer Nitro V 15 front view with RTX 4050 callout"},
+      {"src": "assets/top5/acer-nitro-v15-r2y3-bestbuy/03.jpg", "alt": "Acer Nitro V 15 facing forward with 15.6-inch 144Hz display on"},
+      {"src": "assets/top5/acer-nitro-v15-r2y3-bestbuy/04.jpg", "alt": "Acer Nitro V 15 angled front view"},
+      {"src": "assets/top5/acer-nitro-v15-r2y3-bestbuy/05.jpg", "alt": "Acer Nitro V 15 lid and open views"},
+      {"src": "assets/top5/acer-nitro-v15-r2y3-bestbuy/06.jpg", "alt": "Acer Nitro V 15 closed lid"}
+    ]
+  },
+  {
+    "id": "gmktec-m6-ultra",
+    "rank": 3,
+    "role": "Best mid-range mini PC",
+    "reason": "The mid-budget 32GB Windows mini PC with a path to 128GB RAM, USB4, and a live Nov 26 price of $679.99 — stronger upgrade headroom than the AM08 Pro, still no NVIDIA CUDA.",
+    "photoSource": "Amazon product listing B0FLJQW1RD (the Nov 26 shortlist link).",
+    "photos": [
+      {"src": "assets/top5/gmktec-m6-ultra/01.jpg", "alt": "GMKtec M6 Ultra front and rear product views"},
+      {"src": "assets/top5/gmktec-m6-ultra/02.jpg", "alt": "GMKtec M6 Ultra feature overview graphic from the Amazon gallery"},
+      {"src": "assets/top5/gmktec-m6-ultra/03.jpg", "alt": "GMKtec M6 Ultra Ryzen 5 7640HS graphic from the Amazon gallery"},
+      {"src": "assets/top5/gmktec-m6-ultra/04.jpg", "alt": "GMKtec M6 Ultra Radeon 760M graphic from the Amazon gallery"},
+      {"src": "assets/top5/gmktec-m6-ultra/05.jpg", "alt": "GMKtec M6 Ultra opened to show RAM and SSD slots"},
+      {"src": "assets/top5/gmktec-m6-ultra/06.jpg", "alt": "GMKtec M6 Ultra labeled port diagram"}
+    ]
+  },
+  {
+    "id": "msi-cyborg-15-rtx5050-walmart",
+    "rank": 4,
+    "role": "Best 8GB VRAM laptop for light LoRA",
+    "reason": "The best buyable laptop with a verified live price and 8GB of RTX 5050 VRAM — more comfortable for light LoRA than the 6GB RTX 4050 units, new at $943 on Nov 28.",
+    "photoSource": "Walmart product listing 20071300256 (the Nov 28 shopper link).",
+    "photos": [
+      {"src": "assets/top5/msi-cyborg-15-rtx5050-walmart/01.jpg", "alt": "MSI Cyborg 15 front view on a green background"},
+      {"src": "assets/top5/msi-cyborg-15-rtx5050-walmart/02.jpg", "alt": "MSI Cyborg 15 front view on a white background"},
+      {"src": "assets/top5/msi-cyborg-15-rtx5050-walmart/03.jpg", "alt": "MSI Cyborg 15 C13W feature collage from the Walmart gallery"},
+      {"src": "assets/top5/msi-cyborg-15-rtx5050-walmart/04.jpg", "alt": "MSI Cyborg 15 left three-quarter view"},
+      {"src": "assets/top5/msi-cyborg-15-rtx5050-walmart/05.jpg", "alt": "MSI Cyborg 15 right three-quarter view"},
+      {"src": "assets/top5/msi-cyborg-15-rtx5050-walmart/06.jpg", "alt": "MSI Cyborg 15 keyboard and screen from above"}
+    ]
+  },
+  {
+    "id": "acer-aspire-16-ai",
+    "rank": 5,
+    "role": "Best portable 40 TOPS NPU laptop",
+    "reason": "The only live-priced Copilot+ laptop in the shortlist at $599.99 on Nov 27, with a 40 TOPS NPU — 16GB LPDDR5X is soldered and there is no CUDA, so it is not for LoRA training.",
+    "photoSource": "Amazon product listing B0GZ8KCPJL (the Nov 27 shortlist link).",
+    "photos": [
+      {"src": "assets/top5/acer-aspire-16-ai/01.jpg", "alt": "Acer Aspire 16 AI front open view"},
+      {"src": "assets/top5/acer-aspire-16-ai/02.jpg", "alt": "Acer Aspire 16 AI angled open view"},
+      {"src": "assets/top5/acer-aspire-16-ai/03.jpg", "alt": "Acer Aspire 16 AI 16-inch 120Hz display graphic from the Amazon gallery"},
+      {"src": "assets/top5/acer-aspire-16-ai/04.jpg", "alt": "Acer Aspire 16 AI Intel Core Ultra 5 graphic from the Amazon gallery"},
+      {"src": "assets/top5/acer-aspire-16-ai/05.jpg", "alt": "Acer Aspire 16 AI Intel Arc 130V graphic from the Amazon gallery"},
+      {"src": "assets/top5/acer-aspire-16-ai/06.jpg", "alt": "Acer Aspire 16 AI lifestyle photo at a desk"}
+    ]
+  }
+]

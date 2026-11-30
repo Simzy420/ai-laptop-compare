@@ -1937,7 +1937,33 @@
       "os": "unknown",
       "apps": []
     },
-    "images": [],
+    "images": [
+      {
+        "url": "./assets/top5/lenovo-legion-5i-oled-walmart/01.jpg",
+        "alt": "Lenovo Legion 5i OLED open front view with RGB keyboard",
+        "angle": "front"
+      },
+      {
+        "url": "./assets/top5/lenovo-legion-5i-oled-walmart/02.jpg",
+        "alt": "Lenovo Legion 5i OLED feature collage from the Walmart gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/lenovo-legion-5i-oled-walmart/03.jpg",
+        "alt": "Lenovo Legion 5i OLED open front view with a colorful wallpaper",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/lenovo-legion-5i-oled-walmart/04.jpg",
+        "alt": "Lenovo Legion 5i OLED open three-quarter view",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/lenovo-legion-5i-oled-walmart/05.jpg",
+        "alt": "Lenovo Legion 5i OLED left-side ports",
+        "angle": "other"
+      }
+    ],
     "headline": "OLED Legion with a 20-core HX chip",
     "bestQualities": [
       "15.1-inch WQXGA 165Hz OLED",
@@ -3539,7 +3565,38 @@
       "os": "unknown",
       "apps": []
     },
-    "images": [],
+    "images": [
+      {
+        "url": "./assets/top5/hp-victus-15-walmart/01.jpg",
+        "alt": "HP Victus 15 open front view with Windows 11 and an Intel Core badge",
+        "angle": "front"
+      },
+      {
+        "url": "./assets/top5/hp-victus-15-walmart/02.jpg",
+        "alt": "HP Victus 15 open front view",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/hp-victus-15-walmart/03.jpg",
+        "alt": "HP Victus 15 left-side ports",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/hp-victus-15-walmart/04.jpg",
+        "alt": "HP Victus 15 right-side ports",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/hp-victus-15-walmart/05.jpg",
+        "alt": "HP Victus 15 feature graphic from the Walmart gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/hp-victus-15-walmart/06.jpg",
+        "alt": "HP Victus 15 closed lid, three-quarter rear view",
+        "angle": "other"
+      }
+    ],
     "headline": "Same Victus 15, new at $1,025",
     "bestQualities": [
       "New condition",

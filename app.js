@@ -1515,7 +1515,7 @@
     const host = document.getElementById("top5-cards");
     if (!host) return;
     if (!top5Picks.length) {
-      host.innerHTML = "<p class='section-lead'>Top 5 recommendations could not be loaded.</p>";
+      host.innerHTML = "<p class='section-lead'>Top 5 Laptops recommendations could not be loaded.</p>";
       return;
     }
     host.innerHTML = top5Picks.map((p) => {
@@ -1597,7 +1597,7 @@
       await loadTop5();
     } catch (err) {
       const host = document.getElementById("top5-cards");
-      if (host) host.innerHTML = `<p class="section-lead">Could not load the Top 5 tab. ${escapeHtml(err.message)}</p>`;
+      if (host) host.innerHTML = `<p class="section-lead">Could not load the Top 5 Laptops tab. ${escapeHtml(err.message)}</p>`;
     }
   }
 

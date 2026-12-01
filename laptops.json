@@ -5028,5 +5028,174 @@
       "https://a.co/d/05q2sfKN",
       "https://www.amazon.com/dp/B0HN71CW6S"
     ]
+  },
+  {
+    "id": "hp-17-cp3077nr-hp",
+    "name": "HP 17-cp3077nr 17.3\" Touch HD+ (Ryzen 5 7530U, 8GB/128GB) — HP.com",
+    "shortName": "HP 17-cp3077nr HP.com",
+    "brand": "HP",
+    "seller": "HP",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": true,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.hp.com/us-en/shop/pdp/hp-laptop-17-cp3077nr",
+    "price": 749.99,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": "unknown",
+    "onSale": false,
+    "salePrice": "unknown",
+    "priceStatus": "live",
+    "priceDate": "2026-11-30",
+    "priceDateLabel": "Nov 30, 2026",
+    "priceConfidence": "live",
+    "priceConfidenceNote": "Live price $749.99 confirmed on the HP.com US product page on Nov 30, 2026 (America/Boise). The sale price and regular price were both $749.99. The page marked this SKU out of stock.",
+    "priceNote": "Official touchscreen Ryzen 5 7530U SKU B6RX3UA#ABA (17-cp3077nr).",
+    "cpu": {
+      "model": "AMD Ryzen 5 7530U",
+      "cores": 6,
+      "threads": 12,
+      "performanceCores": "unknown",
+      "efficiencyCores": "unknown",
+      "baseClockGHz": "unknown",
+      "boostClockGHz": 4.5,
+      "notes": "HP.com Technical Specs for 17-cp3077nr: AMD Ryzen 5 7530U, up to 4.5 GHz max boost, 16 MB L3 cache, 6 cores, 12 threads. The official 17-cp3000 series support document lists the same 7530U option."
+    },
+    "gpu": {
+      "model": "AMD Radeon Graphics",
+      "type": "integrated",
+      "vramGB": "unknown",
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "HP.com: Integrated AMD Radeon Graphics. No dedicated GPU or VRAM amount is stated. The series support document notes AMD Radeon FreeSync is supported on FHD panels only; this SKU is HD+."
+    },
+    "ram": {
+      "amountGB": 8,
+      "type": "DDR4-3200 (2 x 4 GB)",
+      "upgradeable": true,
+      "maxGB": 16,
+      "notes": "This official SKU ships with 8 GB DDR4-3200 MT/s (2 x 4 GB) per the HP.com Technical Specs. The HP 17 Laptop PC 17-cp3000 series support document lists dual-channel support and a maximum memory of 16 GB, with 16 GB as 2 x 8 GB. That official 16GB ceiling is why the Amazon third-party listing's 32GB configuration is not an HP-supported memory amount."
+    },
+    "storage": {
+      "sizeGB": 128,
+      "type": "PCIe NVMe TLC M.2 SSD",
+      "upgradeable": "unknown",
+      "notes": "128 GB PCIe NVMe TLC M.2 SSD as listed on the official 17-cp3077nr product page. The series support document also lists 256 GB, 512 GB, and 1 TB SSD options on other configurations."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "Ryzen 5 7530U has no NPU. The HP.com page lists a Copilot key, which is a keyboard key, not an NPU rating."
+    },
+    "display": {
+      "sizeInches": 17.3,
+      "resolution": "1600x900 HD+",
+      "refreshHz": "unknown",
+      "colorAccuracy": "60% NTSC",
+      "panel": "BrightView touchscreen",
+      "notes": "HP.com Technical Specs: 17.3-inch diagonal, HD+ (1600 x 900), touch, BrightView, 250 nits, 60% NTSC. The series support document describes this same touchscreen option as flicker-free, 16:9. BrightView is a glossy panel. Refresh rate was not stated."
+    },
+    "battery": {
+      "sizeWh": 41,
+      "ratedLife": "Up to 9 hours and 15 minutes (HP.com Technical Specs); up to 9 hours video playback",
+      "ratedLifeHours": 9.25,
+      "notes": "HP.com Technical Specs: 3-cell, 41 Wh Li-ion; battery life up to 9 hours and 15 minutes; video playback up to 9 hours; HP Fast Charge approximately 50% in 45 minutes. The series support document also lists a 3-cell Li-ion polymer 41 Wh battery and Fast Charge to 50% in 45 minutes with the system off. 45 W Smart AC adapter."
+    },
+    "weightLbs": 4.58,
+    "weightKg": 2.08,
+    "ports": {
+      "thunderboltUsb4": "1x USB Type-C 5 Gbps (data transfer only; does not support charging or external monitors). Thunderbolt/USB4 not stated.",
+      "hdmi": "HDMI 1.4b",
+      "sdCard": "unknown",
+      "other": "2x USB Type-A 5 Gbps, AC Smart pin, headphone/microphone combo, HP True Vision 720p HD camera with dual-array mics, dual speakers, full-size soft gray keyboard with numeric keypad, HP Imagepad, camera privacy shutter, firmware TPM. Backlit keyboard is not listed on this official SKU (the series document says backlit is available on select models only).",
+      "wifi": "Realtek Wi-Fi 6 (1x1) and Bluetooth 5.3"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "45 W Smart AC power adapter (listed in Technical Specs)",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "Windows 11 Home",
+      "apps": [
+        "Copilot in Windows with Copilot key",
+        "1 month trial for new Microsoft 365 customers"
+      ]
+    },
+    "images": [
+      {
+        "url": "./assets/top5/hp-17-cp3077nr-hp/01.jpg",
+        "alt": "HP 17-cp3077nr open front view, official HP.com photo",
+        "angle": "front"
+      },
+      {
+        "url": "./assets/top5/hp-17-cp3077nr-hp/02.jpg",
+        "alt": "HP 17-cp3077nr open three-quarter view, official HP.com photo",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/hp-17-cp3077nr-hp/03.jpg",
+        "alt": "HP 17-cp3077nr open three-quarter view from the right, official HP.com photo",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/hp-17-cp3077nr-hp/04.jpg",
+        "alt": "HP 17-cp3077nr closed lid, official HP.com photo",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/hp-17-cp3077nr-hp/05.jpg",
+        "alt": "HP 17-cp3077nr left-side ports, official HP.com photo",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/hp-17-cp3077nr-hp/06.jpg",
+        "alt": "HP 17-cp3077nr right-side ports, official HP.com photo",
+        "angle": "other"
+      }
+    ],
+    "headline": "Official HP.com touch 7530U SKU — $749.99, out of stock, 8GB / 128GB",
+    "bestQualities": [
+      "Official HP.com photos and spec sheet",
+      "17.3-inch HD+ BrightView touch, 250 nits, 60% NTSC",
+      "41 Wh battery with rated life listed on HP.com"
+    ],
+    "perfectFor": "Seeing what HP actually sells for this 17-cp3000-series touchscreen 7530U, versus the Amazon third-party listing. Not a CUDA machine, and official RAM tops out at 16GB.",
+    "pros": [
+      "Official HP.com listing with a full spec sheet, including the 41 Wh battery and rated life",
+      "RAM is upgradable within HP's official 16GB maximum",
+      "Listed at $749.99 — well under the Amazon third-party $1,099.99 ask — though it was out of stock on Nov 30"
+    ],
+    "cons": [
+      "Out of stock on HP.com on Nov 30, 2026",
+      "Only 8GB RAM and 128GB SSD on this official SKU; HP's official series maximum is 16GB, not the 32GB on the Amazon listing",
+      "Integrated Radeon only — no NVIDIA CUDA for LoRA — and a low-res 1600x900 glossy BrightView panel"
+    ],
+    "hermesFit": "Official SKU has only 8GB RAM, which is tight for Hermes. HP's official maximum for the series is 16GB, so this is not a 32GB machine. No CUDA for LoRA.",
+    "researchNotes": "Featured official HP.com listing, added Nov 30, 2026 (America/Boise) after Casey asked for HP's own photos, price, and specs for the same 17z-cp3000 / 17-cp3000-series touchscreen Ryzen 5 7530U as Amazon listing B0HN71CW6S ($1,099.99, advertised 32GB / 1TB / Windows 11 Pro). The current official US touchscreen 7530U product is HP Laptop 17-cp3077nr, SKU B6RX3UA#ABA, Natural silver, Windows 11 Home, 8GB / 128GB, 17.3-inch HD+ BrightView touch, live price $749.99 and out of stock. Specs were taken from that product page's Technical Specs (https://www.hp.com/us-en/shop/pdp/hp-laptop-17-cp3077nr) and from the official HP 17 Laptop PC 17-cp3000 series support document (https://support.hp.com/ca-en/document/ish_7694556-7694600-16), which states maximum memory supported: 16 GB. The 17z-cp300 configurator URL returned HTTP 404 on Nov 30, so a live price for a touch + 16GB + 1TB build could not be confirmed; indexed copies of that configurator showed anti-glare HD+ or FHD IPS options (no touch) when it was previously available.",
+    "rounds": [
+      "Casey HP.com lookup Nov 30, 2026"
+    ],
+    "sources": [
+      "https://www.hp.com/us-en/shop/pdp/hp-laptop-17-cp3077nr",
+      "https://support.hp.com/ca-en/document/ish_7694556-7694600-16",
+      "https://support.hp.com/lt-en/document/ish_7694556-7694600-16"
+    ]
   }
 ]

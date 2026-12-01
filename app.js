@@ -1322,7 +1322,7 @@
 
 
   const TOP5_URL = "./top5.json";
-  const TOP5_COLORS = ["#3df0ff", "#7dff6b", "#b56bff", "#ff8a3d", "#ffd84d", "#ff5ea8", "#6bb8ff"];
+  const TOP5_COLORS = ["#3df0ff", "#7dff6b", "#b56bff", "#ff8a3d", "#ffd84d", "#ff5ea8", "#6bb8ff", "#e8c547"];
   let top5Picks = [];
 
   function top5ValueRaw(laptop) {
@@ -1502,13 +1502,64 @@
       const byKey = Object.fromEntries(stats.map((s) => [s.key, s]));
       const pr = priceHtml(p.laptop);
       return `<tr>
-        <td>${p.caseyPick ? "Casey's pick" : p.rank}</td>
+        <td>${p.featuredHero || p.officialHp ? "HP.com" : p.caseyPick ? "Casey's pick" : p.rank}</td>
         <td><strong>${escapeHtml(p.laptop.shortName)}</strong><div class="muted">${escapeHtml(p.role || "")}</div></td>
         <td>${pr.main}${pr.meta}</td>
         ${keys.map((k) => `<td class="${byKey[k] && byKey[k].raw == null ? "cell-unknown" : ""}">${escapeHtml(byKey[k] ? byKey[k].format : "N/A")}</td>`).join("")}
       </tr>`;
     }).join("");
     table.innerHTML = head + `<tbody>${body}</tbody>`;
+  }
+
+
+  function renderFeaturedHero(pick) {
+    const host = document.getElementById("featured-hero");
+    if (!host) return;
+    if (!pick || !pick.laptop) {
+      host.innerHTML = "<p class='section-lead'>The official HP.com listing could not be loaded.</p>";
+      return;
+    }
+    const l = pick.laptop;
+    const pr = priceHtml(l);
+    const canvasId = "chart-featured-" + l.id;
+    const amazon = (typeof allLaptops !== "undefined" ? allLaptops : []).find((x) => x.id === "hp-17z-7530u-amazon");
+    const amazonPrice = amazon && amazon._price != null ? formatMoney(amazon._price, amazon.currency) : "$1,099.99";
+    host.innerHTML = `
+      <article class="top5-card featured-hero" id="featured-${escapeHtml(l.id)}">
+        <div class="top5-card-head">
+          <span class="top5-rank casey" style="background:#e8c547;color:#140418;box-shadow:0 0 12px #e8c547aa">Official HP.com</span>
+          <div>
+            <h3>${escapeHtml(l.name)}</h3>
+          </div>
+        </div>
+        <div style="margin-bottom:0.75rem">${flagPills(l)}</div>
+        <p class="top5-reason">${escapeHtml(pick.reason || "")}</p>
+        <div class="card-footer" style="margin-bottom:0.85rem">
+          <div class="price-block">
+            <span class="price">${pr.main}</span>
+            ${pr.meta}
+          </div>
+          <div style="display:flex;gap:.5rem;flex-wrap:wrap">
+            <button type="button" class="btn btn-ghost" data-open="${escapeHtml(l.id)}">Full specs</button>
+            ${buyButton(l, "HP.com product page")}
+          </div>
+        </div>
+        <div class="top5-grid">
+          <div>${renderTop5Gallery(pick)}</div>
+          <div class="top5-stats">
+            <div class="chart-wrap"><canvas id="${canvasId}"></canvas></div>
+          </div>
+        </div>
+        <aside class="featured-compare">
+          <h3>Price vs the Amazon listing Casey sent</h3>
+          <p><strong>HP.com today:</strong> ${pr.main} for this official 17-cp3077nr SKU — Ryzen 5 7530U, 8GB DDR4, 128GB SSD, 17.3-inch HD+ BrightView touch, Windows 11 Home. Out of stock on Nov 30, 2026. Link: hp.com/us-en/shop/pdp/hp-laptop-17-cp3077nr.</p>
+          <p><strong>Amazon (B0HN71CW6S):</strong> ${amazonPrice} on Nov 30 for a third-party listing of the same 17-cp3000-series touchscreen 7530U, advertised as 32GB / 1TB and Windows 11 Pro. HP’s official maximum RAM for this series is 16GB, so that 32GB figure is a seller upgrade or a listing error above what HP supports.</p>
+          <p>The 17z-cp300 configurator on HP.com returned 404 on Nov 30, so a live official price for a touchscreen + 16GB (HP’s maximum) + 1TB build could not be confirmed.</p>
+        </aside>
+        <p class="featured-notes"><strong>Honest notes:</strong> no NVIDIA CUDA (integrated Radeon only), so this is not a LoRA-training machine; the panel is a low-res 1600×900 glossy BrightView touchscreen (250 nits, 60% NTSC); and HP’s official memory ceiling is 16GB, not 32GB.</p>
+      </article>`;
+    host.querySelectorAll(".top5-gallery").forEach(bindTop5Gallery);
+    renderTop5CardChart(canvasId, l, pick.color || "#e8c547");
   }
 
   function renderTop5() {
@@ -1518,7 +1569,8 @@
       host.innerHTML = "<p class='section-lead'>Top Laptops recommendations could not be loaded.</p>";
       return;
     }
-    host.innerHTML = top5Picks.map((p) => {
+    const cardPicks = top5Picks.filter((p) => !p.featuredHero);
+    host.innerHTML = cardPicks.map((p) => {
       const l = p.laptop;
       const pr = priceHtml(l);
       const canvasId = "chart-top5-" + l.id;
@@ -1551,7 +1603,7 @@
         </article>`;
     }).join("");
     host.querySelectorAll(".top5-gallery").forEach(bindTop5Gallery);
-    top5Picks.forEach((p) => renderTop5CardChart("chart-top5-" + p.laptop.id, p.laptop, p.color));
+    cardPicks.forEach((p) => renderTop5CardChart("chart-top5-" + p.laptop.id, p.laptop, p.color));
     renderTop5Compare(top5Picks);
     if (location.hash === "#top5" || location.hash.startsWith("#top5-")) {
       const el = document.getElementById(location.hash.slice(1));
@@ -1565,8 +1617,14 @@
     const rows = await res.json();
     top5Picks = (Array.isArray(rows) ? rows : []).map((row) => {
       const laptop = allLaptops.find((l) => l.id === row.id);
-      return laptop ? { ...row, laptop, color: TOP5_COLORS[(row.rank - 1) % TOP5_COLORS.length] } : null;
+      if (!laptop) return null;
+      const color = row.officialHp || row.featuredHero
+        ? "#e8c547"
+        : TOP5_COLORS[Math.max(0, (row.rank || 1) - 1) % TOP5_COLORS.length];
+      return { ...row, laptop, color };
     }).filter(Boolean).sort((a, b) => a.rank - b.rank);
+    const hero = top5Picks.find((p) => p.featuredHero);
+    if (hero) renderFeaturedHero(hero);
     renderTop5();
   }
 

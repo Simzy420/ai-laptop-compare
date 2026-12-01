@@ -227,5 +227,40 @@
         "alt": "HP 17z-cp3000 dimensions, ports, and weight graphic from the Amazon gallery"
       }
     ]
+  },
+  {
+    "id": "hp-17-cp3077nr-hp",
+    "rank": 8,
+    "featuredHero": true,
+    "officialHp": true,
+    "role": "Official HP.com listing",
+    "reason": "The official HP.com touchscreen 7530U SKU (17-cp3077nr, 8GB / 128GB) at $749.99 on Nov 30 — out of stock. Same 17-cp3000-series machine as Casey's Amazon pick, but HP's official max RAM is 16GB, the panel is a low-res glossy 1600x900 BrightView, and there is no CUDA.",
+    "photoSource": "Official HP.com product page for SKU 17-cp3077nr (B6RX3UA#ABA).",
+    "photos": [
+      {
+        "src": "assets/top5/hp-17-cp3077nr-hp/01.jpg",
+        "alt": "HP 17-cp3077nr open front view, official HP.com photo"
+      },
+      {
+        "src": "assets/top5/hp-17-cp3077nr-hp/02.jpg",
+        "alt": "HP 17-cp3077nr open three-quarter view, official HP.com photo"
+      },
+      {
+        "src": "assets/top5/hp-17-cp3077nr-hp/03.jpg",
+        "alt": "HP 17-cp3077nr open three-quarter view from the right, official HP.com photo"
+      },
+      {
+        "src": "assets/top5/hp-17-cp3077nr-hp/04.jpg",
+        "alt": "HP 17-cp3077nr closed lid, official HP.com photo"
+      },
+      {
+        "src": "assets/top5/hp-17-cp3077nr-hp/05.jpg",
+        "alt": "HP 17-cp3077nr left-side ports, official HP.com photo"
+      },
+      {
+        "src": "assets/top5/hp-17-cp3077nr-hp/06.jpg",
+        "alt": "HP 17-cp3077nr right-side ports, official HP.com photo"
+      }
+    ]
   }
 ]

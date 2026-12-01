@@ -6,12 +6,17 @@ A single-page app that compares **laptops and mini PCs** for AI agents, local mo
 
 The data is Casey’s Nov 26–28, 2026 shortlist from My Shopper Bot (America/Boise): every complete machine from four research rounds, plus the full Nov 28 laptop list. Each seller listing is kept as its own row, with its own price and link. Prices are marked **live**, **catalog**, or **earlier**, with the date they were seen and a price-confidence note (verified link, search snippet only, out of stock, page 404, unverified, and so on). Nothing was purchased or added to a cart.
 
+## Featured official HP listing
+
+On load, a **Featured** card (`#featured`) sits at the very top of the page with the official HP.com listing for the HP 17-cp3077nr (the current US touchscreen Ryzen 5 7530U SKU in the 17-cp3000 series). It has official HP photos, the live HP.com price and date, a stats chart, the AI score, and a short price comparison against the Amazon third-party 17z-cp3000 listing. That official machine is also included in the Top Laptops side-by-side chart and table.
+
 ## Top Laptops
 
 The **Top Laptops** tab (`#top5`) starts with a curated set of five buyable laptops for Hermes, local models, and light LoRA work on a budget, and can also show extra machines Casey adds, labeled **Casey's pick**. Mini PCs are not included in this tab unless Casey adds one here. Each card has a one-line reason, the recorded price and seller link, a swipeable photo gallery (images saved under `assets/top5/`), and a normalized stats chart. A grouped bar chart and a table compare the whole set side by side. The picks themselves live in `top5.json`.
 
 ## What’s on the page
 
+- A featured official HP.com card at the very top of the page (`#featured`)
 - A Top Laptops tab (`#top5`) with photos, per-laptop charts, Casey's picks, and a side-by-side comparison
 - Form-factor filter: All / Laptops / Mini PCs
 - Research shortlist picks (marked in the JSON, not computed): ACEMAGIC AM08 Pro, GMKtec G10, GMKtec M6 Ultra, and the Acer Nitro V 15 Best Buy refurbished unit

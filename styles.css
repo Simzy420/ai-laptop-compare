@@ -498,6 +498,16 @@ main { max-width: 1280px; margin: 0 auto; padding: 0 1.25rem 4rem; }
   box-shadow: var(--shadow);
 }
 .top5-card-head { display: flex; flex-wrap: wrap; gap: 0.5rem 0.85rem; align-items: flex-start; margin-bottom: 0.65rem; }
+.top5-rank.casey {
+  width: auto;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  letter-spacing: 0.03em;
+  background: #ff5ea8;
+  color: #140418;
+  box-shadow: 0 0 12px #ff5ea8aa;
+}
 .top5-rank {
   font-family: var(--display);
   font-weight: 800;
@@ -575,12 +585,12 @@ main { max-width: 1280px; margin: 0 auto; padding: 0 1.25rem 4rem; }
 .top5-photo-src { font-size: 0.75rem; color: var(--muted); margin: 0.35rem 0 0; }
 .top5-stats { min-height: 260px; }
 .top5-stats .chart-wrap { height: 260px; }
-.chart-wrap-top5 { height: 380px; }
+.chart-wrap-top5 { height: 460px; }
 .top5-table { margin-top: 0.75rem; }
 @media (max-width: 839px) {
   .top5-grid { grid-template-columns: 1fr; }
   .top5-slide { height: 220px; }
-  .chart-wrap-top5 { height: 420px; }
+  .chart-wrap-top5 { height: 540px; }
 }
 @media (max-width: 639px) {
   .top5-gal-btn { width: 44px; height: 44px; }

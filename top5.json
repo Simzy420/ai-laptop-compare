@@ -6,12 +6,30 @@
     "reason": "Best-value buyable CUDA laptop: RTX 4050 6GB for light LoRA, 16GB DDR5 upgradable to 32GB, and a verified Best Buy refurbished price of $606.66 on Nov 28.",
     "photoSource": "Best Buy product listing for refurbished SKU 13183368 (the Nov 28 shopper link).",
     "photos": [
-      {"src": "assets/top5/acer-nitro-v15-r2y3-bestbuy/01.jpg", "alt": "Acer Nitro V 15 open front three-quarter view"},
-      {"src": "assets/top5/acer-nitro-v15-r2y3-bestbuy/02.jpg", "alt": "Acer Nitro V 15 front view with RTX 4050 callout"},
-      {"src": "assets/top5/acer-nitro-v15-r2y3-bestbuy/03.jpg", "alt": "Acer Nitro V 15 facing forward with 15.6-inch 144Hz display on"},
-      {"src": "assets/top5/acer-nitro-v15-r2y3-bestbuy/04.jpg", "alt": "Acer Nitro V 15 angled front view"},
-      {"src": "assets/top5/acer-nitro-v15-r2y3-bestbuy/05.jpg", "alt": "Acer Nitro V 15 lid and open views"},
-      {"src": "assets/top5/acer-nitro-v15-r2y3-bestbuy/06.jpg", "alt": "Acer Nitro V 15 closed lid"}
+      {
+        "src": "assets/top5/acer-nitro-v15-r2y3-bestbuy/01.jpg",
+        "alt": "Acer Nitro V 15 open front three-quarter view"
+      },
+      {
+        "src": "assets/top5/acer-nitro-v15-r2y3-bestbuy/02.jpg",
+        "alt": "Acer Nitro V 15 front view with RTX 4050 callout"
+      },
+      {
+        "src": "assets/top5/acer-nitro-v15-r2y3-bestbuy/03.jpg",
+        "alt": "Acer Nitro V 15 facing forward with 15.6-inch 144Hz display on"
+      },
+      {
+        "src": "assets/top5/acer-nitro-v15-r2y3-bestbuy/04.jpg",
+        "alt": "Acer Nitro V 15 angled front view"
+      },
+      {
+        "src": "assets/top5/acer-nitro-v15-r2y3-bestbuy/05.jpg",
+        "alt": "Acer Nitro V 15 lid and open views"
+      },
+      {
+        "src": "assets/top5/acer-nitro-v15-r2y3-bestbuy/06.jpg",
+        "alt": "Acer Nitro V 15 closed lid"
+      }
     ]
   },
   {
@@ -21,12 +39,30 @@
     "reason": "The best buyable laptop with a verified live price and 8GB of RTX 5050 VRAM — more comfortable for light LoRA than the 6GB RTX 4050 units, new at $943 on Nov 28.",
     "photoSource": "Walmart product listing 20071300256 (the Nov 28 shopper link).",
     "photos": [
-      {"src": "assets/top5/msi-cyborg-15-rtx5050-walmart/01.jpg", "alt": "MSI Cyborg 15 front view on a green background"},
-      {"src": "assets/top5/msi-cyborg-15-rtx5050-walmart/02.jpg", "alt": "MSI Cyborg 15 front view on a white background"},
-      {"src": "assets/top5/msi-cyborg-15-rtx5050-walmart/03.jpg", "alt": "MSI Cyborg 15 C13W feature collage from the Walmart gallery"},
-      {"src": "assets/top5/msi-cyborg-15-rtx5050-walmart/04.jpg", "alt": "MSI Cyborg 15 left three-quarter view"},
-      {"src": "assets/top5/msi-cyborg-15-rtx5050-walmart/05.jpg", "alt": "MSI Cyborg 15 right three-quarter view"},
-      {"src": "assets/top5/msi-cyborg-15-rtx5050-walmart/06.jpg", "alt": "MSI Cyborg 15 keyboard and screen from above"}
+      {
+        "src": "assets/top5/msi-cyborg-15-rtx5050-walmart/01.jpg",
+        "alt": "MSI Cyborg 15 front view on a green background"
+      },
+      {
+        "src": "assets/top5/msi-cyborg-15-rtx5050-walmart/02.jpg",
+        "alt": "MSI Cyborg 15 front view on a white background"
+      },
+      {
+        "src": "assets/top5/msi-cyborg-15-rtx5050-walmart/03.jpg",
+        "alt": "MSI Cyborg 15 C13W feature collage from the Walmart gallery"
+      },
+      {
+        "src": "assets/top5/msi-cyborg-15-rtx5050-walmart/04.jpg",
+        "alt": "MSI Cyborg 15 left three-quarter view"
+      },
+      {
+        "src": "assets/top5/msi-cyborg-15-rtx5050-walmart/05.jpg",
+        "alt": "MSI Cyborg 15 right three-quarter view"
+      },
+      {
+        "src": "assets/top5/msi-cyborg-15-rtx5050-walmart/06.jpg",
+        "alt": "MSI Cyborg 15 keyboard and screen from above"
+      }
     ]
   },
   {
@@ -36,12 +72,30 @@
     "reason": "The only new 16GB RTX 4050 laptop with a verified live price — same CUDA class as the Nitro V 15, at $1,025 on Nov 28, if you'd rather skip a refurbished unit.",
     "photoSource": "Walmart product listing 13987763030 (the Nov 28 shopper link).",
     "photos": [
-      {"src": "assets/top5/hp-victus-15-walmart/01.jpg", "alt": "HP Victus 15 open front view with Windows 11 and an Intel Core badge"},
-      {"src": "assets/top5/hp-victus-15-walmart/02.jpg", "alt": "HP Victus 15 open front view"},
-      {"src": "assets/top5/hp-victus-15-walmart/03.jpg", "alt": "HP Victus 15 left-side ports"},
-      {"src": "assets/top5/hp-victus-15-walmart/04.jpg", "alt": "HP Victus 15 right-side ports"},
-      {"src": "assets/top5/hp-victus-15-walmart/05.jpg", "alt": "HP Victus 15 feature graphic from the Walmart gallery"},
-      {"src": "assets/top5/hp-victus-15-walmart/06.jpg", "alt": "HP Victus 15 closed lid, three-quarter rear view"}
+      {
+        "src": "assets/top5/hp-victus-15-walmart/01.jpg",
+        "alt": "HP Victus 15 open front view with Windows 11 and an Intel Core badge"
+      },
+      {
+        "src": "assets/top5/hp-victus-15-walmart/02.jpg",
+        "alt": "HP Victus 15 open front view"
+      },
+      {
+        "src": "assets/top5/hp-victus-15-walmart/03.jpg",
+        "alt": "HP Victus 15 left-side ports"
+      },
+      {
+        "src": "assets/top5/hp-victus-15-walmart/04.jpg",
+        "alt": "HP Victus 15 right-side ports"
+      },
+      {
+        "src": "assets/top5/hp-victus-15-walmart/05.jpg",
+        "alt": "HP Victus 15 feature graphic from the Walmart gallery"
+      },
+      {
+        "src": "assets/top5/hp-victus-15-walmart/06.jpg",
+        "alt": "HP Victus 15 closed lid, three-quarter rear view"
+      }
     ]
   },
   {
@@ -51,11 +105,26 @@
     "reason": "The strongest remaining live-priced CUDA laptop: a 20-core i7-14700HX, RTX 5060 (VRAM was not stated on the listing), 16GB DDR5, 1TB storage, and a 165Hz OLED, at $1,499 on Nov 27.",
     "photoSource": "Walmart product listing 14618706354 (the Nov 27 shortlist link).",
     "photos": [
-      {"src": "assets/top5/lenovo-legion-5i-oled-walmart/01.jpg", "alt": "Lenovo Legion 5i OLED open front view with RGB keyboard"},
-      {"src": "assets/top5/lenovo-legion-5i-oled-walmart/02.jpg", "alt": "Lenovo Legion 5i OLED feature collage from the Walmart gallery"},
-      {"src": "assets/top5/lenovo-legion-5i-oled-walmart/03.jpg", "alt": "Lenovo Legion 5i OLED open front view with a colorful wallpaper"},
-      {"src": "assets/top5/lenovo-legion-5i-oled-walmart/04.jpg", "alt": "Lenovo Legion 5i OLED open three-quarter view"},
-      {"src": "assets/top5/lenovo-legion-5i-oled-walmart/05.jpg", "alt": "Lenovo Legion 5i OLED left-side ports"}
+      {
+        "src": "assets/top5/lenovo-legion-5i-oled-walmart/01.jpg",
+        "alt": "Lenovo Legion 5i OLED open front view with RGB keyboard"
+      },
+      {
+        "src": "assets/top5/lenovo-legion-5i-oled-walmart/02.jpg",
+        "alt": "Lenovo Legion 5i OLED feature collage from the Walmart gallery"
+      },
+      {
+        "src": "assets/top5/lenovo-legion-5i-oled-walmart/03.jpg",
+        "alt": "Lenovo Legion 5i OLED open front view with a colorful wallpaper"
+      },
+      {
+        "src": "assets/top5/lenovo-legion-5i-oled-walmart/04.jpg",
+        "alt": "Lenovo Legion 5i OLED open three-quarter view"
+      },
+      {
+        "src": "assets/top5/lenovo-legion-5i-oled-walmart/05.jpg",
+        "alt": "Lenovo Legion 5i OLED left-side ports"
+      }
     ]
   },
   {
@@ -65,12 +134,98 @@
     "reason": "The only live-priced Copilot+ laptop in the shortlist at $599.99 on Nov 27, with a 40 TOPS NPU — 16GB LPDDR5X is soldered and there is no CUDA, so it is not for LoRA training.",
     "photoSource": "Amazon product listing B0GZ8KCPJL (the Nov 27 shortlist link).",
     "photos": [
-      {"src": "assets/top5/acer-aspire-16-ai/01.jpg", "alt": "Acer Aspire 16 AI front open view"},
-      {"src": "assets/top5/acer-aspire-16-ai/02.jpg", "alt": "Acer Aspire 16 AI angled open view"},
-      {"src": "assets/top5/acer-aspire-16-ai/03.jpg", "alt": "Acer Aspire 16 AI 16-inch 120Hz display graphic from the Amazon gallery"},
-      {"src": "assets/top5/acer-aspire-16-ai/04.jpg", "alt": "Acer Aspire 16 AI Intel Core Ultra 5 graphic from the Amazon gallery"},
-      {"src": "assets/top5/acer-aspire-16-ai/05.jpg", "alt": "Acer Aspire 16 AI Intel Arc 130V graphic from the Amazon gallery"},
-      {"src": "assets/top5/acer-aspire-16-ai/06.jpg", "alt": "Acer Aspire 16 AI lifestyle photo at a desk"}
+      {
+        "src": "assets/top5/acer-aspire-16-ai/01.jpg",
+        "alt": "Acer Aspire 16 AI front open view"
+      },
+      {
+        "src": "assets/top5/acer-aspire-16-ai/02.jpg",
+        "alt": "Acer Aspire 16 AI angled open view"
+      },
+      {
+        "src": "assets/top5/acer-aspire-16-ai/03.jpg",
+        "alt": "Acer Aspire 16 AI 16-inch 120Hz display graphic from the Amazon gallery"
+      },
+      {
+        "src": "assets/top5/acer-aspire-16-ai/04.jpg",
+        "alt": "Acer Aspire 16 AI Intel Core Ultra 5 graphic from the Amazon gallery"
+      },
+      {
+        "src": "assets/top5/acer-aspire-16-ai/05.jpg",
+        "alt": "Acer Aspire 16 AI Intel Arc 130V graphic from the Amazon gallery"
+      },
+      {
+        "src": "assets/top5/acer-aspire-16-ai/06.jpg",
+        "alt": "Acer Aspire 16 AI lifestyle photo at a desk"
+      }
+    ]
+  },
+  {
+    "id": "hp-17-7430u-amazon",
+    "rank": 6,
+    "caseyPick": true,
+    "role": "Casey's pick",
+    "reason": "Casey's pick: 32GB DDR4 and 1TB on a 17.3-inch FHD Ryzen 5 7430U at $949.99 on Nov 30 — strong system RAM for Hermes, but only integrated Radeon graphics, so no CUDA for LoRA. The listing also has conflicting gallery graphics for RAM, weight, and battery.",
+    "photoSource": "Amazon product listing B0HJZ78W72, resolved from Casey's short link https://a.co/d/08cMJYuZ.",
+    "photos": [
+      {
+        "src": "assets/top5/hp-17-7430u-amazon/01.jpg",
+        "alt": "HP 17.3-inch FHD laptop open front view in silver"
+      },
+      {
+        "src": "assets/top5/hp-17-7430u-amazon/02.jpg",
+        "alt": "HP 17.3-inch FHD 1920x1080 display graphic from the Amazon gallery"
+      },
+      {
+        "src": "assets/top5/hp-17-7430u-amazon/03.jpg",
+        "alt": "AMD Ryzen 5 7430U feature graphic from the Amazon gallery"
+      },
+      {
+        "src": "assets/top5/hp-17-7430u-amazon/04.jpg",
+        "alt": "HP 17.3-inch laptop lifestyle photo from the Amazon gallery"
+      },
+      {
+        "src": "assets/top5/hp-17-7430u-amazon/05.jpg",
+        "alt": "HP 17.3-inch full-size keyboard with numeric keypad graphic from the Amazon gallery"
+      },
+      {
+        "src": "assets/top5/hp-17-7430u-amazon/06.jpg",
+        "alt": "HP 17.3-inch laptop lifestyle photo at a desk from the Amazon gallery"
+      }
+    ]
+  },
+  {
+    "id": "hp-17z-7530u-amazon",
+    "rank": 7,
+    "caseyPick": true,
+    "role": "Casey's pick",
+    "reason": "Casey's pick: 32GB DDR4 and 1TB on an HP 17z-cp3000 with a Ryzen 5 7530U at $1,099.99 on Nov 30 — the same 32GB RAM story for Hermes, no CUDA, and only a 17.3-inch HD+ (1600x900) touchscreen, so the cheaper FHD sibling is the better screen.",
+    "photoSource": "Amazon product listing B0HN71CW6S, resolved from Casey's short link https://a.co/d/05q2sfKN.",
+    "photos": [
+      {
+        "src": "assets/top5/hp-17z-7530u-amazon/01.jpg",
+        "alt": "HP 17z-cp3000 17.3-inch touchscreen laptop open front view, with a mouse and clicker shown in the listing photo"
+      },
+      {
+        "src": "assets/top5/hp-17z-7530u-amazon/02.jpg",
+        "alt": "AMD Ryzen 5 7530U feature graphic from the Amazon gallery"
+      },
+      {
+        "src": "assets/top5/hp-17z-7530u-amazon/03.jpg",
+        "alt": "32GB RAM and 1TB SSD feature graphic from the Amazon gallery"
+      },
+      {
+        "src": "assets/top5/hp-17z-7530u-amazon/04.jpg",
+        "alt": "HP 17z-cp3000 17.3-inch HD+ touchscreen graphic from the Amazon gallery"
+      },
+      {
+        "src": "assets/top5/hp-17z-7530u-amazon/05.jpg",
+        "alt": "HP 17z-cp3000 lifestyle photo at a desk from the Amazon gallery"
+      },
+      {
+        "src": "assets/top5/hp-17z-7530u-amazon/06.jpg",
+        "alt": "HP 17z-cp3000 dimensions, ports, and weight graphic from the Amazon gallery"
+      }
     ]
   }
 ]

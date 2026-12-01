@@ -6,13 +6,13 @@ A single-page app that compares **laptops and mini PCs** for AI agents, local mo
 
 The data is Casey’s Nov 26–28, 2026 shortlist from My Shopper Bot (America/Boise): every complete machine from four research rounds, plus the full Nov 28 laptop list. Each seller listing is kept as its own row, with its own price and link. Prices are marked **live**, **catalog**, or **earlier**, with the date they were seen and a price-confidence note (verified link, search snippet only, out of stock, page 404, unverified, and so on). Nothing was purchased or added to a cart.
 
-## Top 5 Laptops
+## Top Laptops
 
-The **Top 5 Laptops** tab (`#top5`) is a curated set of five buyable laptops for Hermes, local models, and light LoRA work on a budget. Mini PCs are not included in this tab. Each card has a one-line reason, the recorded price and seller link, a swipeable photo gallery (images saved under `assets/top5/`), and a normalized stats chart. A grouped bar chart and a table compare all five side by side. The picks themselves live in `top5.json`.
+The **Top Laptops** tab (`#top5`) starts with a curated set of five buyable laptops for Hermes, local models, and light LoRA work on a budget, and can also show extra machines Casey adds, labeled **Casey's pick**. Mini PCs are not included in this tab unless Casey adds one here. Each card has a one-line reason, the recorded price and seller link, a swipeable photo gallery (images saved under `assets/top5/`), and a normalized stats chart. A grouped bar chart and a table compare the whole set side by side. The picks themselves live in `top5.json`.
 
 ## What’s on the page
 
-- A Top 5 Laptops tab (`#top5`) with photos, per-laptop charts, and a side-by-side comparison
+- A Top Laptops tab (`#top5`) with photos, per-laptop charts, Casey's picks, and a side-by-side comparison
 - Form-factor filter: All / Laptops / Mini PCs
 - Research shortlist picks (marked in the JSON, not computed): ACEMAGIC AM08 Pro, GMKtec G10, GMKtec M6 Ultra, and the Acer Nitro V 15 Best Buy refurbished unit
 - Computed “Highest AI scores in this view” (excludes barebones, do-not-buy listings, and machines with no installed RAM)

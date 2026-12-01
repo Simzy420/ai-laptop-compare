@@ -1322,7 +1322,7 @@
 
 
   const TOP5_URL = "./top5.json";
-  const TOP5_COLORS = ["#3df0ff", "#7dff6b", "#b56bff", "#ff8a3d", "#ffd84d"];
+  const TOP5_COLORS = ["#3df0ff", "#7dff6b", "#b56bff", "#ff8a3d", "#ffd84d", "#ff5ea8", "#6bb8ff"];
   let top5Picks = [];
 
   function top5ValueRaw(laptop) {
@@ -1502,7 +1502,7 @@
       const byKey = Object.fromEntries(stats.map((s) => [s.key, s]));
       const pr = priceHtml(p.laptop);
       return `<tr>
-        <td>${p.rank}</td>
+        <td>${p.caseyPick ? "Casey's pick" : p.rank}</td>
         <td><strong>${escapeHtml(p.laptop.shortName)}</strong><div class="muted">${escapeHtml(p.role || "")}</div></td>
         <td>${pr.main}${pr.meta}</td>
         ${keys.map((k) => `<td class="${byKey[k] && byKey[k].raw == null ? "cell-unknown" : ""}">${escapeHtml(byKey[k] ? byKey[k].format : "N/A")}</td>`).join("")}
@@ -1515,7 +1515,7 @@
     const host = document.getElementById("top5-cards");
     if (!host) return;
     if (!top5Picks.length) {
-      host.innerHTML = "<p class='section-lead'>Top 5 Laptops recommendations could not be loaded.</p>";
+      host.innerHTML = "<p class='section-lead'>Top Laptops recommendations could not be loaded.</p>";
       return;
     }
     host.innerHTML = top5Picks.map((p) => {
@@ -1525,9 +1525,9 @@
       return `
         <article class="top5-card" id="top5-${escapeHtml(l.id)}">
           <div class="top5-card-head">
-            <span class="top5-rank">#${p.rank}</span>
+            <span class="top5-rank${p.caseyPick ? " casey" : ""}">${p.caseyPick ? "Casey's pick" : "#" + p.rank}</span>
             <div>
-              <p class="top5-role">${escapeHtml(p.role || "")}</p>
+              ${p.caseyPick && (p.role || "").toLowerCase() === "casey's pick" ? "" : `<p class="top5-role">${escapeHtml(p.role || "")}</p>`}
               <h3>${escapeHtml(l.name)}</h3>
             </div>
           </div>
@@ -1597,7 +1597,7 @@
       await loadTop5();
     } catch (err) {
       const host = document.getElementById("top5-cards");
-      if (host) host.innerHTML = `<p class="section-lead">Could not load the Top 5 Laptops tab. ${escapeHtml(err.message)}</p>`;
+      if (host) host.innerHTML = `<p class="section-lead">Could not load the Top Laptops tab. ${escapeHtml(err.message)}</p>`;
     }
   }
 

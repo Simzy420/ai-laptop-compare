@@ -4698,5 +4698,335 @@
     "sources": [
       "https://www.walmart.com/ip/1640006826"
     ]
+  },
+  {
+    "id": "hp-17-7430u-amazon",
+    "name": "HP 17.3\" FHD (Ryzen 5 7430U, 32GB/1TB) — Amazon",
+    "shortName": "HP 17 7430U Amazon",
+    "brand": "HP",
+    "seller": "Amazon",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.amazon.com/dp/B0HJZ78W72",
+    "price": 949.99,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": 1499.99,
+    "onSale": true,
+    "salePrice": 949.99,
+    "priceStatus": "live",
+    "priceDate": "2026-11-30",
+    "priceDateLabel": "Nov 30, 2026",
+    "priceConfidence": "live",
+    "priceConfidenceNote": "Live price $949.99 confirmed on the Amazon product page on Nov 30, 2026 (America/Boise). A $1,499.99 strike price also appeared on the page. Sold by third-party seller General Hardware Story. The listing was in stock.",
+    "priceNote": "Resolved from Casey's short link https://a.co/d/08cMJYuZ to ASIN B0HJZ78W72.",
+    "cpu": {
+      "model": "AMD Ryzen 5 7430U",
+      "cores": 6,
+      "threads": 12,
+      "performanceCores": "unknown",
+      "efficiencyCores": "unknown",
+      "baseClockGHz": "unknown",
+      "boostClockGHz": 4.3,
+      "notes": "Title, bullets, product description, and the CPU model number field all identify a Ryzen 5 7430U with 6 cores / 12 threads and a 4.3 GHz boost. The Amazon overview table incorrectly says Processor Series 'AMD Ryzen 7'. The product description also once calls it a 'quad-core' processor, which conflicts with the 6-core figure used everywhere else."
+    },
+    "gpu": {
+      "model": "AMD Radeon Graphics",
+      "type": "integrated",
+      "vramGB": "unknown",
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "Listing: integrated AMD Radeon Graphics. No dedicated GPU or VRAM amount is stated."
+    },
+    "ram": {
+      "amountGB": 32,
+      "type": "DDR4-3200",
+      "upgradeable": "unknown",
+      "maxGB": 32,
+      "notes": "Title, bullets, and the product details table list 32GB DDR4 at 3200 MHz, with a maximum of 32GB. One Amazon gallery graphic on this same listing shows 16GB DDR4 / 512GB SSD, which conflicts with the configured 32GB / 1TB listing; the 32GB / 1TB figures from the title and details table are the ones recorded here. Upgrade path is otherwise unknown."
+    },
+    "storage": {
+      "sizeGB": 1024,
+      "type": "PCIe NVMe SSD",
+      "upgradeable": "unknown",
+      "notes": "1TB PCIe NVMe SSD as listed on the title, bullets, and details table. A gallery graphic on the same page shows 512GB."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "Ryzen 5 7430U has no NPU. The listing's Copilot AI Key is a keyboard key, not an NPU rating."
+    },
+    "display": {
+      "sizeInches": 17.3,
+      "resolution": "1920x1080 FHD",
+      "refreshHz": 60,
+      "colorAccuracy": "unknown",
+      "panel": "IPS anti-glare",
+      "notes": "Bullets: 17.3-inch Full HD IPS anti-glare, 1920x1080, 300 nits, 178° viewing angles, flicker-free, micro-edge bezels. Details table also lists LED and a 60 Hz refresh rate."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "The feature bullets claim up to 9 hours 45 minutes of everyday battery life and HP Fast Charge to 50% in about 45 minutes. A gallery graphic on the same listing says up to 8 hours. Because those figures conflict, rated life is left unknown. Capacity in Wh was not stated."
+    },
+    "weightLbs": "unknown",
+    "weightKg": "unknown",
+    "ports": {
+      "thunderboltUsb4": "1x USB-C (USB 3.2 Type-C listed; Thunderbolt/USB4 branding not stated)",
+      "hdmi": "HDMI 1.4b",
+      "sdCard": "unknown",
+      "other": "2x USB-A (USB 3.2 Type-A), headphone/microphone combo jack, dedicated power jack, full-size keyboard with numeric keypad, HD webcam with privacy shutter",
+      "wifi": "Wi-Fi 6 (802.11ax), Bluetooth 5.4"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "unknown",
+      "cables": "unknown",
+      "accessories": "unknown"
+    },
+    "preinstalled": {
+      "os": "Windows 11 Pro",
+      "apps": []
+    },
+    "images": [
+      {
+        "url": "./assets/top5/hp-17-7430u-amazon/01.jpg",
+        "alt": "HP 17.3-inch FHD laptop open front view in silver",
+        "angle": "front"
+      },
+      {
+        "url": "./assets/top5/hp-17-7430u-amazon/02.jpg",
+        "alt": "HP 17.3-inch FHD 1920x1080 display graphic from the Amazon gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/hp-17-7430u-amazon/03.jpg",
+        "alt": "AMD Ryzen 5 7430U feature graphic from the Amazon gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/hp-17-7430u-amazon/04.jpg",
+        "alt": "HP 17.3-inch laptop lifestyle photo from the Amazon gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/hp-17-7430u-amazon/05.jpg",
+        "alt": "HP 17.3-inch full-size keyboard with numeric keypad graphic from the Amazon gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/hp-17-7430u-amazon/06.jpg",
+        "alt": "HP 17.3-inch laptop lifestyle photo at a desk from the Amazon gallery",
+        "angle": "other"
+      }
+    ],
+    "headline": "Casey's pick — 32GB / 1TB 17.3-inch FHD, no CUDA",
+    "bestQualities": [
+      "32GB DDR4 and 1TB SSD",
+      "17.3-inch FHD 1920x1080 IPS anti-glare",
+      "Live $949.99 on Nov 30"
+    ],
+    "perfectFor": "A large-screen 32GB Windows laptop for Hermes and other local models on the CPU/iGPU. Not a CUDA machine for LoRA training.",
+    "pros": [
+      "32GB of system RAM, double the 16GB floor on the other recommended laptops",
+      "1TB SSD and a 17.3-inch FHD panel",
+      "Live in-stock price of $949.99 on Nov 30"
+    ],
+    "cons": [
+      "Integrated AMD Radeon graphics only — no NVIDIA CUDA for LoRA",
+      "No NPU",
+      "The Amazon listing mixes conflicting gallery graphics (16GB/512GB, 8-hour battery, 4.18 lb / ~14-inch dimensions) with the 32GB/1TB 17.3-inch claims in the title and details table"
+    ],
+    "hermesFit": "32GB system RAM helps local CPU/iGPU models; no CUDA for LoRA. Listing inconsistencies are noted.",
+    "researchNotes": "Casey's pick, added from https://a.co/d/08cMJYuZ on Nov 30, 2026 (America/Boise). That short link resolved to https://www.amazon.com/dp/B0HJZ78W72 (canonical: /HP-Laptop-Computer-Bluetooth-Business/dp/B0HJZ78W72). New, in stock, $949.99 live (strike $1,499.99), sold by General Hardware Story. Official HP SKU (such as 17-cnxxxx) was not stated; the model name on the page is 'HP 17.3 Business Laptop'. Weight and chassis dimensions are left unknown because the product description (4.58 lb, 15.78 x 10.15 x 0.78 in) conflicts with a gallery graphic (4.18 lb, and two different ~14-inch measurement sets). Battery life is left unknown because the bullets (up to 9 hours 45 minutes) conflict with a gallery graphic (up to 8 hours).",
+    "rounds": [
+      "Casey Amazon link Nov 30, 2026"
+    ],
+    "sources": [
+      "https://a.co/d/08cMJYuZ",
+      "https://www.amazon.com/dp/B0HJZ78W72"
+    ]
+  },
+  {
+    "id": "hp-17z-7530u-amazon",
+    "name": "HP 17z-cp3000 17.3\" Touch HD+ (Ryzen 5 7530U, 32GB/1TB) — Amazon",
+    "shortName": "HP 17z 7530U Amazon",
+    "brand": "HP",
+    "seller": "Amazon",
+    "formFactor": "laptop",
+    "platform": "windows",
+    "condition": "new",
+    "flags": {
+      "doNotBuy": false,
+      "barebone": false,
+      "refurbished": false,
+      "soldOut": false,
+      "preorder": false,
+      "mislabeled": false
+    },
+    "topPick": false,
+    "topPickLabel": "",
+    "buyUrl": "https://www.amazon.com/dp/B0HN71CW6S",
+    "price": 1099.99,
+    "priceMin": "unknown",
+    "priceMax": "unknown",
+    "currency": "USD",
+    "wasPrice": 1999.99,
+    "onSale": true,
+    "salePrice": 1099.99,
+    "priceStatus": "live",
+    "priceDate": "2026-11-30",
+    "priceDateLabel": "Nov 30, 2026",
+    "priceConfidence": "live",
+    "priceConfidenceNote": "Live price $1,099.99 confirmed on the Amazon product page on Nov 30, 2026 (America/Boise). A $1,999.99 strike price also appeared on the page. Sold by third-party seller Tropical Lightning Tech. The listing said only 5 left in stock.",
+    "priceNote": "Resolved from Casey's short link https://a.co/d/05q2sfKN to ASIN B0HN71CW6S.",
+    "cpu": {
+      "model": "AMD Ryzen 5 7530U",
+      "cores": 6,
+      "threads": 12,
+      "performanceCores": "unknown",
+      "efficiencyCores": "unknown",
+      "baseClockGHz": 2.0,
+      "boostClockGHz": 4.5,
+      "notes": "Listing technical specs and bullets: Ryzen 5 7530U, 6 cores / 12 threads, up to 4.5 GHz. The details table also lists a 2 GHz processor speed, recorded here as the base clock."
+    },
+    "gpu": {
+      "model": "AMD Radeon Graphics",
+      "type": "integrated",
+      "vramGB": "unknown",
+      "vramType": "unknown",
+      "gpuCores": "unknown",
+      "unifiedMemoryGB": "unknown",
+      "memoryBandwidthGBps": "unknown",
+      "tgpWatts": "unknown",
+      "gpuAiTops": "unknown",
+      "notes": "Listing: integrated AMD Radeon Graphics. No dedicated GPU or VRAM amount is stated."
+    },
+    "ram": {
+      "amountGB": 32,
+      "type": "DDR4",
+      "upgradeable": "unknown",
+      "maxGB": 64,
+      "notes": "32GB DDR4 as listed. The details table lists a maximum of 64GB, so there may be an upgrade path, but upgradeability was not otherwise confirmed. RAM speed was not stated."
+    },
+    "storage": {
+      "sizeGB": 1024,
+      "type": "PCIe NVMe SSD",
+      "upgradeable": "unknown",
+      "notes": "1TB PCIe NVMe SSD as listed in the title and technical specifications. The details table also has a 'Memory Storage Capacity: 32 GB' field that matches the RAM figure and is treated as a mis-tagged RAM value, not a 32GB drive."
+    },
+    "npu": {
+      "model": "none",
+      "tops": 0,
+      "notes": "Ryzen 5 7530U has no NPU."
+    },
+    "display": {
+      "sizeInches": 17.3,
+      "resolution": "1600x900 HD+",
+      "refreshHz": "unknown",
+      "colorAccuracy": "unknown",
+      "panel": "BrightView touchscreen",
+      "notes": "Title and technical specifications: 17.3-inch HD+ (1600x900) BrightView touchscreen, 250 nits, capacitive touch. The Amazon overview table lists the screen size as 17 inches and includes 'Anti Glare Coating' among special features, which conflicts with the BrightView (typically glossy) description; 17.3-inch HD+ BrightView touch at 250 nits is what the title and tech specs say."
+    },
+    "battery": {
+      "sizeWh": "unknown",
+      "ratedLife": "unknown",
+      "ratedLifeHours": "unknown",
+      "notes": "Battery capacity and rated life were not stated on this listing."
+    },
+    "weightLbs": 4.58,
+    "weightKg": 2.08,
+    "ports": {
+      "thunderboltUsb4": "1x USB 3.2 Gen 1 Type-C (5 Gbps, data transfer only; Thunderbolt/USB4 not stated)",
+      "hdmi": "HDMI 1.4b",
+      "sdCard": "unknown",
+      "other": "2x USB 3.2 Gen 1 Type-A (5 Gbps), headphone/microphone combo jack, backlit keyboard, integrated webcam",
+      "wifi": "Wi-Fi 6 (802.11ax), Bluetooth 5.3"
+    },
+    "cooling": "unknown",
+    "inBox": {
+      "charger": "HP AC Smart Pin Adapter (listed under Built-In Media / technical specs)",
+      "cables": "unknown",
+      "accessories": "Product details list the laptop, AC adapter, and user guide. The Amazon gallery advertises a Redragon wireless mouse and an HP presentation clicker; whether those accessories are actually included is unconfirmed."
+    },
+    "preinstalled": {
+      "os": "Windows 11 Pro",
+      "apps": []
+    },
+    "images": [
+      {
+        "url": "./assets/top5/hp-17z-7530u-amazon/01.jpg",
+        "alt": "HP 17z-cp3000 17.3-inch touchscreen laptop open front view, with a mouse and clicker shown in the listing photo",
+        "angle": "front"
+      },
+      {
+        "url": "./assets/top5/hp-17z-7530u-amazon/02.jpg",
+        "alt": "AMD Ryzen 5 7530U feature graphic from the Amazon gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/hp-17z-7530u-amazon/03.jpg",
+        "alt": "32GB RAM and 1TB SSD feature graphic from the Amazon gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/hp-17z-7530u-amazon/04.jpg",
+        "alt": "HP 17z-cp3000 17.3-inch HD+ touchscreen graphic from the Amazon gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/hp-17z-7530u-amazon/05.jpg",
+        "alt": "HP 17z-cp3000 lifestyle photo at a desk from the Amazon gallery",
+        "angle": "other"
+      },
+      {
+        "url": "./assets/top5/hp-17z-7530u-amazon/06.jpg",
+        "alt": "HP 17z-cp3000 dimensions, ports, and weight graphic from the Amazon gallery",
+        "angle": "other"
+      }
+    ],
+    "headline": "Casey's pick — 32GB / 1TB 17z touchscreen, HD+ only, no CUDA",
+    "bestQualities": [
+      "32GB DDR4 and 1TB SSD",
+      "Details table lists a 64GB RAM maximum",
+      "Backlit keyboard and 17.3-inch touchscreen"
+    ],
+    "perfectFor": "A large-screen 32GB Windows laptop for Hermes and other local models on the CPU/iGPU. Not a CUDA machine for LoRA training, and the panel is only HD+.",
+    "pros": [
+      "32GB of system RAM, with a 64GB maximum listed in the details table",
+      "1TB SSD, backlit keyboard, and a 17.3-inch touchscreen",
+      "Live price of $1,099.99 on Nov 30 (5 left as of that check)"
+    ],
+    "cons": [
+      "Integrated AMD Radeon graphics only — no NVIDIA CUDA for LoRA",
+      "HD+ 1600x900 panel, well below the FHD screen on the similar $949 HP 17",
+      "No NPU, and battery life was not stated"
+    ],
+    "hermesFit": "32GB system RAM helps local CPU/iGPU models; no CUDA for LoRA. Display is only 1600x900.",
+    "researchNotes": "Casey's pick, added from https://a.co/d/05q2sfKN on Nov 30, 2026 (America/Boise). That short link resolved to https://www.amazon.com/dp/B0HN71CW6S (canonical: /HP-Touchscreen-Backlit-Bluetooth-Business/dp/B0HN71CW6S). New, $1,099.99 live (strike $1,999.99), sold by Tropical Lightning Tech, 'only 5 left in stock - order soon.' Model is listed as HP 17z-cp3000 / HP 17z. Weight is recorded as 4.58 lb from the technical specifications and the dimensions graphic; the Item Weight field says 4.6 pounds. Color is listed as Natural Silver / Silver.",
+    "rounds": [
+      "Casey Amazon link Nov 30, 2026"
+    ],
+    "sources": [
+      "https://a.co/d/05q2sfKN",
+      "https://www.amazon.com/dp/B0HN71CW6S"
+    ]
   }
 ]
